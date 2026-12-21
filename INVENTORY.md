@@ -145,8 +145,8 @@ File này do `build.py` sinh ra, không sửa tay.
 | 3 | Job attitudes | 0 | 4 | 0 | 4 |
 | 3 | Organizational commitment | 0 | 0 | 2 | 2 |
 | 4 | Response to dissatisfaction | 1 | 1 | 1 | 3 |
-| 4 | Motivation theories: Vroom | 0 | 1 | 0 | 1 |
-| 4 | Goal-setting theory | 1 | 0 | 0 | 1 |
+| 4 | Vroom | 0 | 2 | 2 | 4 |
+| 4 | Goal-setting theory | 1 | 1 | 0 | 2 |
 | 4 | Job characteristics model | 1 | 0 | 3 | 4 |
 | 4 | McClelland | 1 | 0 | 1 | 2 |
 | 4 | Job satisfaction | 1 | 1 | 1 | 3 |
@@ -156,10 +156,8 @@ File này do `build.py` sinh ra, không sửa tay.
 | 4 | McGregor | 0 | 1 | 0 | 1 |
 | 4 | Herzberg | 0 | 3 | 1 | 4 |
 | 4 | Reinforcement theory | 0 | 2 | 1 | 3 |
-| 4 | Vroom | 0 | 1 | 2 | 3 |
 | 4 | Self-determination theory | 0 | 2 | 2 | 4 |
 | 4 | Self-concordance | 0 | 1 | 0 | 1 |
-| 4 | Goal-setting and self-efficacy | 0 | 1 | 0 | 1 |
 | 4 | MBO | 0 | 1 | 0 | 1 |
 | 4 | Equity theory | 0 | 1 | 1 | 2 |
 | 4 | Organizational justice | 0 | 1 | 1 | 2 |
@@ -167,16 +165,14 @@ File này do `build.py` sinh ra, không sửa tay.
 | 4 | Alternative work arrangements | 0 | 1 | 0 | 1 |
 | 4 | Relational job design | 0 | 1 | 0 | 1 |
 | 4 | Implications for managers | 0 | 0 | 1 | 1 |
-| 5 | Norms | 1 | 0 | 0 | 1 |
+| 5 | Norms and conformity | 1 | 1 | 1 | 3 |
 | 5 | Social identity and groups | 0 | 1 | 1 | 2 |
 | 5 | Group development | 2 | 3 | 1 | 6 |
-| 5 | Social loafing | 1 | 0 | 2 | 3 |
+| 5 | Social loafing | 1 | 0 | 3 | 4 |
 | 5 | Roles | 0 | 3 | 2 | 5 |
 | 5 | Defining and classifying groups | 1 | 1 | 0 | 2 |
 | 5 | Group properties | 0 | 1 | 1 | 2 |
-| 5 | Norms and conformity | 0 | 1 | 1 | 2 |
 | 5 | Status | 1 | 1 | 0 | 2 |
-| 5 | Size and social loafing | 0 | 0 | 1 | 1 |
 | 5 | Cohesiveness | 1 | 1 | 1 | 3 |
 | 5 | Diversity | 0 | 1 | 0 | 1 |
 | 5 | Work group vs work team | 0 | 2 | 1 | 3 |
@@ -212,14 +208,12 @@ File này do `build.py` sinh ra, không sửa tay.
 | 6.2 | Conflict definition | 1 | 0 | 0 | 1 |
 | 6.2 | Functional vs dysfunctional conflict | 0 | 1 | 0 | 1 |
 | 6.2 | Conflict and unit performance | 0 | 0 | 1 | 1 |
-| 6.2 | Negotiation | 1 | 2 | 2 | 5 |
+| 6.2 | Negotiation | 1 | 3 | 2 | 6 |
 | 6.2 | BATNA | 1 | 0 | 0 | 1 |
-| 6.2 | The negotiation process | 0 | 1 | 0 | 1 |
 | 6.2 | Individual differences in negotiation | 0 | 1 | 0 | 1 |
 | 6.2 | Third-party negotiations | 0 | 1 | 1 | 2 |
-| 6.2 | Communication | 1 | 0 | 0 | 1 |
+| 6.2 | Communication process | 1 | 1 | 0 | 2 |
 | 6.2 | Functions of communication | 0 | 1 | 0 | 1 |
-| 6.2 | Communication process | 0 | 1 | 0 | 1 |
 | 6.2 | Modes of communication | 0 | 1 | 0 | 1 |
 | 6.2 | Channel richness | 0 | 1 | 1 | 2 |
 | 6.2 | Barriers to communication | 1 | 2 | 0 | 3 |
