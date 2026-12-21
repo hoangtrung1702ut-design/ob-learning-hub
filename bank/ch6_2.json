@@ -1,0 +1,1294 @@
+[
+{
+"id": "C62-01",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 1,
+"cog": "K",
+"pg": [
+12,
+13
+],
+"src": "lecturer",
+"ln": 16,
+"q": "The conflict-handling intention of collaborating is ______.",
+"ty": "mcq",
+"o": [
+"Unassertive and cooperative",
+"Assertive and cooperative",
+"Assertive and uncooperative",
+"Unassertive and uncooperative"
+],
+"a": 1,
+"w": [
+"Đây là accommodating.",
+"Đúng – xem phần Giải thích.",
+"Đây là competing.",
+"Đây là avoiding."
+],
+"e": "Collaborating: muốn thỏa mãn đầy đủ lợi ích của TẤT CẢ các bên → assertive cao + cooperative cao.",
+"k": "Lưới Thomas-Kilmann: 2 trục assertiveness × cooperativeness.",
+"st": "v"
+},
+{
+"id": "C62-02",
+"ch": 6.2,
+"tp": "The conflict process",
+"d": 1,
+"cog": "K",
+"pg": [
+9,
+14
+],
+"src": "lecturer",
+"ln": 17,
+"q": "In which stage of the conflict process does conflict become visible?",
+"ty": "mcq",
+"o": [
+"Intentions (Stage III)",
+"Potential opposition or incompatibility (Stage I)",
+"Cognition and personalization (Stage II)",
+"Behavior (Stage IV)"
+],
+"a": 3,
+"w": [
+"Ý định còn nằm trong đầu, chưa thành hành động.",
+"Chỉ là điều kiện tiền đề.",
+"Nhận thức và cảm nhận, chưa thể hiện ra ngoài.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Stage IV: overt conflict – hành vi của một bên và phản ứng của bên kia.",
+"k": "I điều kiện – II nhận thức – III ý định – IV hành vi – V kết quả.",
+"st": "v"
+},
+{
+"id": "C62-03",
+"ch": 6.2,
+"tp": "Types of conflict",
+"d": 1,
+"cog": "K",
+"pg": [
+7
+],
+"src": "lecturer",
+"ln": 18,
+"q": "Conflicts related to how the work gets done are called ______ conflicts.",
+"ty": "mcq",
+"o": [
+"Relationship",
+"Task",
+"Process",
+"Intergroup"
+],
+"a": 2,
+"w": [
+"Relationship conflict dựa trên quan hệ cá nhân.",
+"Task conflict là về NỘI DUNG và MỤC TIÊU công việc.",
+"Đúng – xem phần Giải thích.",
+"Là phân loại theo cấp độ (giữa các nhóm), không theo nội dung."
+],
+"e": "Process conflict = cách công việc được thực hiện.",
+"k": "Task = làm gì; Process = làm thế nào; Relationship = ai với ai.",
+"st": "v"
+},
+{
+"id": "C62-04",
+"ch": 6.2,
+"tp": "Conflict-handling techniques",
+"d": 1,
+"cog": "K",
+"pg": [
+12
+],
+"src": "lecturer",
+"ln": 19,
+"q": "______ is a conflict-handling technique in which the parties in a conflict each desire to satisfy fully the concerns of all parties.",
+"ty": "mcq",
+"o": [
+"Compromising",
+"Competing",
+"Accommodating",
+"Collaborating"
+],
+"a": 3,
+"w": [
+"Compromising: mỗi bên nhường một phần.",
+"Competing: chỉ theo đuổi lợi ích của mình.",
+"Accommodating: đặt lợi ích đối phương lên trên mình.",
+"Đúng – xem phần Giải thích."
+],
+"e": "“Satisfy fully the concerns of all parties” là định nghĩa collaborating.",
+"k": "“Fully” + “all parties” → collaborating.",
+"st": "v"
+},
+{
+"id": "C62-05",
+"ch": 6.2,
+"tp": "Conflict definition",
+"d": 1,
+"cog": "K",
+"pg": [
+4
+],
+"src": "original",
+"q": "Conflict is a process that begins when one party:",
+"ty": "mcq",
+"o": [
+"Disagrees openly in a meeting and wins the vote",
+"Sends a message that is filtered by the receiver",
+"Agrees to give up its own interests completely in order to keep harmony with the other party",
+"Perceives that another party has negatively affected, or is about to affect, something it cares about"
+],
+"a": 3,
+"w": [
+"Xung đột bắt đầu từ nhận thức, không cần công khai.",
+"Thuộc rào cản giao tiếp.",
+"Đó là accommodating.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Conflict bắt đầu từ sự NHẬN THỨC về tác động tiêu cực.",
+"k": "Không nhận thức → chưa có conflict.",
+"st": "v"
+},
+{
+"id": "C62-06",
+"ch": 6.2,
+"tp": "Functional vs dysfunctional conflict",
+"d": 2,
+"cog": "U",
+"pg": [
+4,
+5
+],
+"src": "original",
+"q": "Which outcome indicates FUNCTIONAL conflict?",
+"ty": "mcq",
+"o": [
+"Discontent from uncontrolled opposition",
+"Weakened common ties among members",
+"Better decision quality and more creativity",
+"Destruction of the group over time"
+],
+"a": 2,
+"w": [
+"Dysfunctional.",
+"Là kết quả dysfunctional.",
+"Đúng – xem phần Giải thích.",
+"Dysfunctional."
+],
+"e": "Functional conflict hỗ trợ mục tiêu nhóm và cải thiện hiệu suất.",
+"k": "Functional = giúp; Dysfunctional = hại.",
+"st": "v"
+},
+{
+"id": "C62-07",
+"ch": 6.2,
+"tp": "Conflict and unit performance",
+"d": 3,
+"cog": "N",
+"pg": [
+6
+],
+"src": "original",
+"q": "According to the conflict–performance figure, unit performance is highest when conflict is:",
+"ty": "mcq",
+"o": [
+"Completely absent",
+"At a moderate level",
+"At the highest possible level",
+"Only between two individuals"
+],
+"a": 1,
+"w": [
+"Mức rất thấp cho hiệu suất thấp.",
+"Đúng – xem phần Giải thích.",
+"Quá cao cũng làm hiệu suất giảm.",
+"Đồ thị nói về MỨC độ, không về số người."
+],
+"e": "Đồ thị chữ U ngược: thấp → ì trệ; vừa → tối ưu; cao → hỗn loạn.",
+"k": "Inverted-U.",
+"st": "v"
+},
+{
+"id": "C62-08",
+"ch": 6.2,
+"tp": "Types of conflict",
+"d": 2,
+"cog": "P",
+"pg": [
+7
+],
+"src": "original",
+"q": "Which type of conflict is this?",
+"sc": "Two team members agree on the goal but argue about who should do which part and in what order.",
+"ty": "mcq",
+"o": [
+"Task conflict",
+"Relationship conflict",
+"Process conflict",
+"Intergroup conflict"
+],
+"a": 2,
+"w": [
+"Họ đã đồng ý mục tiêu/nội dung.",
+"Không phải bất hòa cá nhân.",
+"Đúng – xem phần Giải thích.",
+"Chỉ trong một nhóm."
+],
+"e": "Ai làm gì, làm thế nào → process conflict.",
+"k": "Phân công, trình tự → process.",
+"st": "v"
+},
+{
+"id": "C62-09",
+"ch": 6.2,
+"tp": "Types of conflict",
+"d": 2,
+"cog": "P",
+"pg": [
+7
+],
+"src": "original",
+"q": "This is mainly:",
+"sc": "Members debate whether the marketing campaign should target students or office workers.",
+"ty": "mcq",
+"o": [
+"Dyadic emotional conflict",
+"Relationship conflict",
+"Process conflict",
+"Task conflict"
+],
+"a": 3,
+"w": [
+"Không phải phân loại trên slide.",
+"Không mang tính công kích cá nhân.",
+"Không phải tranh cãi về cách làm hay phân công.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Nội dung và mục tiêu công việc → task conflict.",
+"k": "Nội dung/mục tiêu → task.",
+"st": "v"
+},
+{
+"id": "C62-10",
+"ch": 6.2,
+"tp": "Types of conflict",
+"d": 2,
+"cog": "U",
+"pg": [
+8
+],
+"src": "original",
+"q": "A dispute between the sales team and the production team is classified as:",
+"ty": "mcq",
+"o": [
+"Dyadic conflict",
+"Intragroup conflict",
+"Intergroup conflict",
+"Relationship conflict only"
+],
+"a": 2,
+"w": [
+"Giữa hai cá nhân.",
+"Trong nội bộ một nhóm.",
+"Đúng – xem phần Giải thích.",
+"Câu hỏi về cấp độ, không phải nội dung."
+],
+"e": "Dyadic (2 người), intragroup (trong nhóm), intergroup (giữa các nhóm).",
+"k": "Intra = trong; Inter = giữa.",
+"st": "v"
+},
+{
+"id": "C62-11",
+"ch": 6.2,
+"tp": "The conflict process",
+"d": 2,
+"cog": "K",
+"pg": [
+10
+],
+"src": "original",
+"q": "Communication, structure, and personal variables are sources of conflict found in which stage?",
+"ty": "mcq",
+"o": [
+"Stage V: outcomes",
+"Stage III: intentions",
+"Stage I: potential opposition or incompatibility",
+"Stage II: cognition and personalization"
+],
+"a": 2,
+"w": [
+"Là kết quả.",
+"Là 5 ý định xử lý.",
+"Đúng – xem phần Giải thích.",
+"Là perceived và felt conflict."
+],
+"e": "Antecedent conditions thuộc Stage I.",
+"k": "Stage I = tiền đề.",
+"st": "v"
+},
+{
+"id": "C62-12",
+"ch": 6.2,
+"tp": "The conflict process",
+"d": 3,
+"cog": "P",
+"pg": [
+11
+],
+"src": "original",
+"q": "This conflict is:",
+"sc": "Minh knows that he and his partner have opposing plans, but he feels no anxiety or hostility about it.",
+"ty": "mcq",
+"o": [
+"Already overt behavior",
+"Felt but not perceived",
+"A dysfunctional outcome",
+"Perceived but not yet felt"
+],
+"a": 3,
+"w": [
+"Chưa có hành động.",
+"Anh có nhận biết nhưng không có cảm xúc.",
+"Chưa đến giai đoạn kết quả.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Perceived = nhận biết; felt = dính líu cảm xúc (lo âu, căng thẳng, thù địch).",
+"k": "Perceived ≠ felt.",
+"st": "v"
+},
+{
+"id": "C62-13",
+"ch": 6.2,
+"tp": "The conflict process",
+"d": 2,
+"cog": "U",
+"pg": [
+9
+],
+"src": "original",
+"q": "Which sequence correctly orders the five stages of the conflict process?",
+"ty": "mcq",
+"o": [
+"Potential opposition → intentions → cognition and personalization → behavior → outcomes",
+"Cognition and personalization → potential opposition → behavior → intentions → outcomes",
+"Intentions → potential opposition → cognition and personalization → outcomes → behavior",
+"Potential opposition → cognition and personalization → intentions → behavior → outcomes"
+],
+"a": 3,
+"w": [
+"Nhận thức có trước ý định.",
+"Sai thứ tự.",
+"Sai thứ tự.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Đúng theo sơ đồ slide.",
+"k": "Opposition – Cognition – Intention – Behavior – Outcome.",
+"st": "v"
+},
+{
+"id": "C62-14",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 2,
+"cog": "P",
+"pg": [
+12,
+13
+],
+"src": "original",
+"q": "Which style is Vy using?",
+"sc": "Knowing the issue matters far more to her colleague than to herself, Vy lets the colleague have it her way.",
+"ty": "mcq",
+"o": [
+"Accommodating",
+"Avoiding",
+"Compromising",
+"Collaborating"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Avoiding: rút lui khỏi xung đột.",
+"Compromise: hai bên cùng nhường.",
+"Collaborating: tìm giải pháp thỏa mãn đủ cả hai."
+],
+"e": "Đặt lợi ích đối phương lên trên → accommodating.",
+"k": "Nhường hẳn → accommodating.",
+"st": "v"
+},
+{
+"id": "C62-15",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 2,
+"cog": "P",
+"pg": [
+12,
+13
+],
+"src": "original",
+"q": "This is:",
+"sc": "Two departments each give up part of their budget request so both receive something.",
+"ty": "mcq",
+"o": [
+"Compromising",
+"Collaborating",
+"Competing",
+"Accommodating"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Collaborating thỏa mãn đầy đủ cả hai, không ai phải bỏ bớt.",
+"Competing: một bên giành lấy.",
+"Accommodating: chỉ một bên nhường."
+],
+"e": "Mỗi bên đều nhượng một phần → compromising.",
+"k": "Cả hai cùng bỏ một phần → compromise.",
+"st": "v"
+},
+{
+"id": "C62-16",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 1,
+"cog": "K",
+"pg": [
+12
+],
+"src": "original",
+"q": "The desire to withdraw from a conflict describes:",
+"ty": "mcq",
+"o": [
+"Avoiding",
+"Compromising",
+"Competing",
+"Accommodating"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Cùng nhượng bộ.",
+"Theo đuổi lợi ích bản thân.",
+"Vẫn tham gia nhưng nhường."
+],
+"e": "Avoiding = unassertive + uncooperative.",
+"k": "Né → avoiding.",
+"st": "v"
+},
+{
+"id": "C62-17",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 3,
+"cog": "N",
+"pg": [
+13
+],
+"src": "original",
+"q": "On the assertiveness–cooperativeness grid, which style sits in the middle of both dimensions?",
+"ty": "mcq",
+"o": [
+"Competing",
+"Avoiding",
+"Collaborating",
+"Compromising"
+],
+"a": 3,
+"w": [
+"Assertive cao, cooperative thấp.",
+"Thấp cả hai.",
+"Cao cả hai.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Compromising: trung bình ở cả hai trục.",
+"k": "Compromise ở giữa lưới.",
+"st": "v"
+},
+{
+"id": "C62-18",
+"ch": 6.2,
+"tp": "Negotiation",
+"d": 1,
+"cog": "K",
+"pg": [
+16
+],
+"src": "original",
+"q": "Negotiation that seeks to divide up a fixed amount of resources in a win–lose situation is:",
+"ty": "mcq",
+"o": [
+"Distributive bargaining",
+"Arbitration",
+"Integrative bargaining",
+"Conciliation"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Bên thứ ba quyết định.",
+"Tìm giải pháp win–win.",
+"Vai trò bên thứ ba làm cầu nối."
+],
+"e": "Distributive = chia miếng bánh cố định.",
+"k": "Distributive = chia; Integrative = mở rộng.",
+"st": "v"
+},
+{
+"id": "C62-19",
+"ch": 6.2,
+"tp": "Negotiation",
+"d": 2,
+"cog": "K",
+"pg": [
+17
+],
+"src": "original",
+"q": "Which characteristic belongs to integrative bargaining?",
+"ty": "mcq",
+"o": [
+"Focus on positions and opposed interests",
+"High information sharing and a long-term relationship",
+"Getting as much of the pie as possible",
+"Low information sharing to avoid being exploited"
+],
+"a": 1,
+"w": [
+"Đặc điểm distributive.",
+"Đúng – xem phần Giải thích.",
+"Mục tiêu distributive.",
+"Distributive."
+],
+"e": "Integrative: expand the pie, win–win, focus on interests, share info, long term.",
+"k": "Interests (integrative) vs positions (distributive).",
+"st": "v"
+},
+{
+"id": "C62-20",
+"ch": 6.2,
+"tp": "Negotiation",
+"d": 3,
+"cog": "P",
+"pg": [
+17
+],
+"src": "original",
+"q": "Which approach is the buyer using?",
+"sc": "A buyer asks the seller, \"Can you explain why early payment is so important to you?\" to find a deal that benefits both.",
+"ty": "mcq",
+"o": [
+"Integrative bargaining, focusing on interests",
+"Distributive bargaining, focusing on positions",
+"Avoiding, withdrawing from the discussion",
+"Arbitration, imposing a settlement"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Câu hỏi đào sâu lợi ích, không giữ lập trường.",
+"Người mua đang chủ động tìm giải pháp.",
+"Không có bên thứ ba quyết định."
+],
+"e": "Slide dùng đúng kiểu câu hỏi này cho focus vào interests.",
+"k": "Hỏi “vì sao” → interests.",
+"st": "v"
+},
+{
+"id": "C62-21",
+"ch": 6.2,
+"tp": "BATNA",
+"d": 1,
+"cog": "K",
+"pg": [
+18
+],
+"src": "original",
+"q": "BATNA refers to:",
+"ty": "mcq",
+"o": [
+"The best agreement that both sides can sign",
+"A basic approach to notifying all parties",
+"The best alternative to a negotiated agreement",
+"The highest price the other side has offered"
+],
+"a": 2,
+"w": [
+"BATNA là phương án NGOÀI thỏa thuận.",
+"Không có nghĩa này.",
+"Đúng – xem phần Giải thích.",
+"Không đúng định nghĩa."
+],
+"e": "BATNA: phương án tốt nhất nếu không đạt thỏa thuận; mức thấp nhất chấp nhận được.",
+"k": "Biết BATNA trước khi đàm phán.",
+"st": "v"
+},
+{
+"id": "C62-22",
+"ch": 6.2,
+"tp": "The negotiation process",
+"d": 2,
+"cog": "U",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which is the correct order of the negotiation process?",
+"ty": "mcq",
+"o": [
+"Preparation and planning → ground rules → clarification and justification → bargaining and problem solving → closure and implementation",
+"Clarification and justification → preparation → ground rules → closure → bargaining",
+"Ground rules → preparation and planning → bargaining and problem solving → clarification and justification → closure",
+"Preparation and planning → bargaining and problem solving → ground rules → closure → clarification"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Sai thứ tự.",
+"Chuẩn bị phải trước; làm rõ trước mặc cả.",
+"Sai thứ tự."
+],
+"e": "5 bước trong sơ đồ.",
+"k": "Prepare – Rules – Clarify – Bargain – Close.",
+"st": "v"
+},
+{
+"id": "C62-23",
+"ch": 6.2,
+"tp": "Individual differences in negotiation",
+"d": 2,
+"cog": "P",
+"pg": [
+19
+],
+"src": "original",
+"q": "Which is listed as an individual difference that affects negotiation?",
+"ty": "mcq",
+"o": [
+"The colour of the contract",
+"Moods and emotions",
+"The job code of the position",
+"The number of pages in the agreement"
+],
+"a": 1,
+"w": [
+"Không liên quan.",
+"Đúng – xem phần Giải thích.",
+"Không được nêu.",
+"Không liên quan."
+],
+"e": "Personality, moods/emotions, culture, gender…",
+"k": "Cá nhân khác nhau đàm phán khác nhau.",
+"st": "v"
+},
+{
+"id": "C62-24",
+"ch": 6.2,
+"tp": "Third-party negotiations",
+"d": 2,
+"cog": "P",
+"pg": [
+20
+],
+"src": "original",
+"q": "This third party is:",
+"sc": "Two partners cannot agree, so they ask a third party who has the authority to dictate the final agreement.",
+"ty": "mcq",
+"o": [
+"A mediator",
+"An arbitrator",
+"A negotiator",
+"A conciliator"
+],
+"a": 1,
+"w": [
+"Mediator chỉ thuyết phục, gợi ý; không áp đặt.",
+"Đúng – xem phần Giải thích.",
+"Negotiator là một bên đàm phán.",
+"Conciliator làm cầu nối thông tin không chính thức."
+],
+"e": "Arbitrator: có quyền quyết định.",
+"k": "Arbitrator = trọng tài (có quyền); Mediator = hòa giải gợi ý.",
+"st": "v"
+},
+{
+"id": "C62-25",
+"ch": 6.2,
+"tp": "Third-party negotiations",
+"d": 3,
+"cog": "N",
+"pg": [
+20
+],
+"src": "original",
+"q": "How does a mediator differ from a conciliator, according to the chapter?",
+"ty": "mcq",
+"o": [
+"A mediator can dictate the agreement; a conciliator cannot speak to either side",
+"A mediator represents and argues for one side; a conciliator represents and argues for the other side",
+"A mediator only records minutes; a conciliator imposes penalties",
+"A mediator facilitates a solution through reasoning and suggestions; a conciliator is an informal communication link"
+],
+"a": 3,
+"w": [
+"Quyền áp đặt là của arbitrator.",
+"Cả hai đều là bên thứ ba.",
+"Không đúng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Mediator: neutral, reasoning, persuasion, alternatives. Conciliator: trusted informal link.",
+"k": "Mediator – gợi ý; Conciliator – cầu nối; Arbitrator – phán quyết.",
+"st": "v"
+},
+{
+"id": "C62-26",
+"ch": 6.2,
+"tp": "Communication",
+"d": 1,
+"cog": "K",
+"pg": [
+21
+],
+"src": "original",
+"q": "Communication is defined in the chapter as:",
+"ty": "mcq",
+"o": [
+"The storage of information in written files",
+"The transfer of orders from managers only",
+"The process of dividing fixed resources",
+"The transfer and the understanding of meaning"
+],
+"a": 3,
+"w": [
+"Không phải định nghĩa.",
+"Quá hẹp.",
+"Đó là distributive bargaining.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Phải có cả truyền tải VÀ thấu hiểu.",
+"k": "Transfer + understanding.",
+"st": "v"
+},
+{
+"id": "C62-27",
+"ch": 6.2,
+"tp": "Functions of communication",
+"d": 2,
+"cog": "P",
+"pg": [
+22
+],
+"src": "original",
+"q": "Which is NOT one of the five functions of communication listed in the chapter?",
+"ty": "mcq",
+"o": [
+"Emotional sharing",
+"Arbitration",
+"Feedback",
+"Persuasion"
+],
+"a": 1,
+"w": [
+"Là một chức năng.",
+"Đúng – xem phần Giải thích.",
+"Là một chức năng.",
+"Là một chức năng."
+],
+"e": "Management, feedback, emotional sharing, persuasion, information exchange.",
+"k": "5 functions.",
+"st": "v"
+},
+{
+"id": "C62-28",
+"ch": 6.2,
+"tp": "Communication process",
+"d": 2,
+"cog": "U",
+"pg": [
+23
+],
+"src": "original",
+"q": "In the communication process, \"noise\" refers to:",
+"ty": "mcq",
+"o": [
+"The sender converting thought into a message",
+"Barriers that distort the message between sender and receiver",
+"The medium through which the message travels",
+"The response that the receiver sends back to the original sender"
+],
+"a": 1,
+"w": [
+"Đó là encoding.",
+"Đúng – xem phần Giải thích.",
+"Đó là channel.",
+"Đó là feedback."
+],
+"e": "Sender → encoding → channel → decoding → receiver, có noise và feedback.",
+"k": "Noise = nhiễu.",
+"st": "v"
+},
+{
+"id": "C62-29",
+"ch": 6.2,
+"tp": "Modes of communication",
+"d": 2,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which mode carries the disapproval?",
+"sc": "During a talk, a manager's crossed arms and sharp tone signal disapproval although her words are positive.",
+"ty": "mcq",
+"o": [
+"Written communication",
+"Nonverbal communication",
+"Formal report",
+"Oral words only"
+],
+"a": 1,
+"w": [
+"Không có văn bản.",
+"Đúng – xem phần Giải thích.",
+"Không liên quan.",
+"Lời nói thì tích cực."
+],
+"e": "Body movements, intonation, facial expressions, khoảng cách → nonverbal.",
+"k": "Nonverbal có thể mâu thuẫn lời nói.",
+"st": "v"
+},
+{
+"id": "C62-30",
+"ch": 6.2,
+"tp": "Channel richness",
+"d": 2,
+"cog": "P",
+"pg": [
+25
+],
+"src": "original",
+"q": "Which channel has the HIGHEST information richness in the chapter's figure?",
+"ty": "mcq",
+"o": [
+"E-mail",
+"Formal report or bulletin",
+"Face-to-face conversation",
+"Memo or letter"
+],
+"a": 2,
+"w": [
+"Thấp hơn gọi điện và gặp mặt.",
+"Độ giàu thấp.",
+"Đúng – xem phần Giải thích.",
+"Thấp."
+],
+"e": "Face-to-face (và video conference) ở đầu high richness.",
+"k": "Việc nhạy cảm → kênh giàu.",
+"st": "v"
+},
+{
+"id": "C62-31",
+"ch": 6.2,
+"tp": "Channel richness",
+"d": 3,
+"cog": "P",
+"pg": [
+25,
+30
+],
+"src": "original",
+"q": "Which channel is most appropriate?",
+"sc": "A manager must tell an employee that her project is being cancelled, a sensitive message likely to raise emotions.",
+"ty": "mcq",
+"o": [
+"A prerecorded speech",
+"A bulletin posted to the whole company",
+"A private face-to-face meeting",
+"A short e-mail sent late at night"
+],
+"a": 2,
+"w": [
+"Một chiều.",
+"Kênh nghèo, không có phản hồi.",
+"Đúng – xem phần Giải thích.",
+"Kênh viết dễ gây hiểu lầm."
+],
+"e": "Thông điệp nhạy cảm, phức tạp cần kênh giàu, có phản hồi tức thì.",
+"k": "Rich channel cho tin khó.",
+"st": "v"
+},
+{
+"id": "C62-32",
+"ch": 6.2,
+"tp": "Barriers to communication",
+"d": 2,
+"cog": "P",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which barrier is this?",
+"sc": "An employee leaves bad figures out of a report so the boss will see the results more favorably.",
+"ty": "mcq",
+"o": [
+"Selective perception",
+"Information overload",
+"Filtering",
+"Communication apprehension"
+],
+"a": 2,
+"w": [
+"Là NGƯỜI NHẬN chọn lọc theo nhu cầu, kinh nghiệm.",
+"Là thông tin vượt khả năng xử lý.",
+"Đúng – xem phần Giải thích.",
+"Là lo âu khi giao tiếp."
+],
+"e": "Filtering: người GỬI cố ý điều chỉnh thông tin.",
+"k": "Filtering = người gửi; Selective perception = người nhận.",
+"st": "v"
+},
+{
+"id": "C62-33",
+"ch": 6.2,
+"tp": "Barriers to communication",
+"d": 1,
+"cog": "K",
+"pg": [
+26
+],
+"src": "original",
+"q": "\"A condition in which information inflow exceeds an individual's processing capacity\" is:",
+"ty": "mcq",
+"o": [
+"Silence",
+"Information overload",
+"Selective perception",
+"Filtering"
+],
+"a": 1,
+"w": [
+"Im lặng như một thông điệp.",
+"Đúng – xem phần Giải thích.",
+"Người nhận chọn lọc.",
+"Người gửi thao túng thông tin."
+],
+"e": "Quá tải thông tin.",
+"k": "Overload = quá nhiều.",
+"st": "v"
+},
+{
+"id": "C62-34",
+"ch": 6.2,
+"tp": "Barriers to communication",
+"d": 2,
+"cog": "P",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which barrier is this?",
+"sc": "Thinking about speaking in the weekly meeting makes Đạt so tense that he sends messages only in writing.",
+"ty": "mcq",
+"o": [
+"Communication apprehension",
+"Information overload",
+"Lying",
+"Filtering"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không quá tải.",
+"Không có nói dối.",
+"Không cố ý làm đẹp thông tin."
+],
+"e": "Communication apprehension (social anxiety): căng thẳng quá mức khi giao tiếp.",
+"k": "Sợ nói → apprehension.",
+"st": "v"
+},
+{
+"id": "C62-35",
+"ch": 6.2,
+"tp": "Cultural barriers",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which statement describes a low-context culture?",
+"ty": "mcq",
+"o": [
+"Listeners are expected to read between the lines",
+"Meaning depends heavily on nonverbal and situational cues",
+"Speakers say little and expect others to infer more",
+"Meaning is conveyed essentially through words"
+],
+"a": 3,
+"w": [
+"High-context.",
+"Đó là high-context.",
+"High-context.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Low-context dựa vào lời nói rõ ràng.",
+"k": "Low context: nói sao hiểu vậy.",
+"st": "v"
+},
+{
+"id": "C62-36",
+"ch": 6.2,
+"tp": "Johari window",
+"d": 1,
+"cog": "K",
+"pg": [
+29
+],
+"src": "original",
+"q": "In the Johari window, information that others know about you but you do not know is in the:",
+"ty": "mcq",
+"o": [
+"Blind area",
+"Unknown area",
+"Open area",
+"Hidden area"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không ai biết.",
+"Cả hai cùng biết.",
+"Bạn biết, người khác không biết."
+],
+"e": "Open – Blind – Hidden – Unknown.",
+"k": "Blind = mình “mù”.",
+"st": "v"
+},
+{
+"id": "C62-37",
+"ch": 6.2,
+"tp": "Johari window",
+"d": 3,
+"cog": "P",
+"pg": [
+29
+],
+"src": "original",
+"q": "According to the Johari window, how can a person mainly reduce the BLIND area?",
+"ty": "mcq",
+"o": [
+"By asking for and accepting feedback from others",
+"By disclosing private information to others",
+"By using only formal written reports",
+"By avoiding conversations with colleagues"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Disclosure (exposure) thu hẹp vùng Hidden.",
+"Không liên quan.",
+"Làm vùng mù giữ nguyên."
+],
+"e": "Feedback thu hẹp Blind; Exposure thu hẹp Hidden.",
+"k": "Feedback ↔ Blind; Exposure ↔ Hidden.",
+"st": "v"
+},
+{
+"id": "C62-38",
+"ch": 6.2,
+"tp": "Implications for managers",
+"d": 2,
+"cog": "U",
+"pg": [
+30
+],
+"src": "original",
+"q": "Which recommendation is consistent with the chapter?",
+"ty": "mcq",
+"o": [
+"Ignore gender and culture when communicating",
+"Use one channel for every audience and message",
+"Obtain feedback to make sure messages are understood",
+"Prefer written messages because they never cause misunderstanding"
+],
+"a": 2,
+"w": [
+"Cần lưu ý các rào cản này.",
+"Cần chọn theo đối tượng và loại thông điệp.",
+"Đúng – xem phần Giải thích.",
+"Slide: viết dễ gây hiểu lầm HƠN nói."
+],
+"e": "Lấy phản hồi, chọn kênh phù hợp, lưu ý rào cản.",
+"k": "Feedback + đúng kênh.",
+"st": "v"
+},
+{
+"id": "C62-39",
+"ch": 6.2,
+"tp": "Conflict management",
+"d": 3,
+"cog": "N",
+"pg": [
+12,
+13
+],
+"src": "original",
+"q": "Which intention is most likely to be used?",
+"sc": "A safety violation must be stopped immediately, and the manager knows the unpopular decision is correct.",
+"ty": "mcq",
+"o": [
+"Competing",
+"Avoiding",
+"Compromising",
+"Accommodating"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Né tránh để vi phạm tiếp diễn là nguy hiểm.",
+"Không thể “thỏa hiệp một nửa” về an toàn.",
+"Nhường sẽ hy sinh an toàn."
+],
+"e": "Khi cần quyết định nhanh, dứt khoát cho vấn đề quan trọng → competing phù hợp.",
+"k": "Khẩn cấp + đúng đắn → competing.",
+"st": "r",
+"nt": "Slide định nghĩa 5 ý định nhưng không nêu tình huống nên dùng; gợi ý này theo hướng dẫn quen thuộc của Thomas-Kilmann trong giáo trình."
+},
+{
+"id": "C62-40",
+"ch": 6.2,
+"tp": "Negotiation",
+"d": 3,
+"cog": "N",
+"pg": [
+17,
+18
+],
+"src": "original",
+"q": "What does that other offer represent?",
+"sc": "Before a salary talk, Lan has another written job offer that she would accept if this negotiation fails.",
+"ty": "mcq",
+"o": [
+"A conciliator",
+"Her BATNA",
+"Her opening position",
+"The fixed pie"
+],
+"a": 1,
+"w": [
+"Là bên thứ ba.",
+"Đúng – xem phần Giải thích.",
+"Lập trường mở đầu là điều cô đề nghị trong đàm phán.",
+"Là tổng nguồn lực cần chia."
+],
+"e": "Phương án thay thế tốt nhất nếu không đạt thỏa thuận; BATNA mạnh → vị thế tốt.",
+"k": "BATNA = đường lui tốt nhất.",
+"st": "v"
+},
+{
+"id": "C62-S1",
+"ch": 6.2,
+"tp": "The conflict process",
+"d": 2,
+"cog": "U",
+"pg": [
+9,
+10,
+11,
+12,
+14,
+15
+],
+"src": "original",
+"q": "Describe the five stages of the conflict process.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"I: potential opposition (communication, structure, personal variables)",
+"II: cognition and personalization (perceived, felt)",
+"III: intentions (five handling intentions)",
+"IV: behavior (overt conflict)",
+"V: outcomes (functional or dysfunctional)"
+],
+"model": "Stage I: antecedent conditions such as communication problems, structure and personal variables.\nStage II: the conflict is perceived and may be felt emotionally.\nStage III: parties form intentions – competing, collaborating, compromising, avoiding, accommodating.\nStage IV: the conflict becomes visible in behavior and reactions.\nStage V: outcomes raise or lower group performance.",
+"rubric": [
+"Đúng tên và thứ tự 5 giai đoạn (5 điểm)",
+"Nội dung chính mỗi giai đoạn (5 điểm)"
+],
+"mist": [
+"Đảo Stage II và III",
+"Cho rằng conflict luôn xấu"
+],
+"e": "",
+"k": "I – II – III – IV – V.",
+"st": "v"
+},
+{
+"id": "C62-S2",
+"ch": 6.2,
+"tp": "Conflict-handling intentions",
+"d": 3,
+"cog": "P",
+"pg": [
+7,
+12,
+13
+],
+"src": "original",
+"q": "Identify the types of conflict and propose how the leader should handle it.",
+"sc": "Two members of a student project team argue about the topic. The argument has turned into personal attacks, and the deadline is in three days.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Task conflict that has become relationship conflict",
+"Choose an intention: collaborating (or compromising given time pressure), not avoiding",
+"Actions: separate person from problem, focus on goals/interests, set rules, decide by criteria"
+],
+"model": "It began as task conflict and has become relationship conflict, which usually hurts performance.\nThe leader should stop the personal attacks, refocus on the shared goal and each side's interests, and seek a collaborative solution; with only three days, a quick compromise with clear criteria is acceptable.\nAvoiding would leave the conflict unresolved.",
+"rubric": [
+"Nhận diện đúng hai loại conflict (4 điểm)",
+"Chọn style và lập luận theo bối cảnh thời gian (3 điểm)",
+"Hành động cụ thể (3 điểm)"
+],
+"mist": [
+"Chỉ nói \"mọi người nên bình tĩnh\"",
+"Gọi đây là intergroup conflict"
+],
+"e": "",
+"k": "Tách người khỏi vấn đề.",
+"st": "v"
+},
+{
+"id": "C62-S3",
+"ch": 6.2,
+"tp": "Negotiation",
+"d": 2,
+"cog": "U",
+"pg": [
+16,
+17,
+18
+],
+"src": "original",
+"q": "Compare distributive and integrative bargaining, and explain why BATNA matters.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Distributive: fixed pie, win-lose, positions, low info sharing, short term",
+"Integrative: expand pie, win-win, interests, high info sharing, long term",
+"BATNA: best alternative; sets the minimum acceptable and bargaining power"
+],
+"model": "Distributive bargaining divides a fixed amount in a win–lose way, focusing on positions and sharing little information.\nIntegrative bargaining expands the pie for a win–win result, focusing on interests, sharing information and protecting long-term relationships.\nBATNA tells you the lowest acceptable outcome, so you neither accept a deal worse than your alternative nor reject a better one.",
+"rubric": [
+"So sánh ít nhất 4 tiêu chí (6 điểm)",
+"Định nghĩa và vai trò BATNA (4 điểm)"
+],
+"mist": [
+"Cho rằng integrative là nhượng bộ",
+"Định nghĩa BATNA là giá mong muốn cao nhất"
+],
+"e": "",
+"k": "Positions vs Interests.",
+"st": "v"
+}
+]

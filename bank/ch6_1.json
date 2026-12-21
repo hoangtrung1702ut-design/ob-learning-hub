@@ -1,0 +1,1287 @@
+[
+{
+"id": "C61-01",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 2,
+"cog": "P",
+"pg": [
+16,
+17
+],
+"src": "lecturer",
+"ln": 13,
+"q": "According to Hersey and Blanchard, which leadership style should be applied to followers who are unable but willing to perform the required job tasks?",
+"ty": "mcq",
+"o": [
+"Participating",
+"Selling",
+"Delegating",
+"Telling"
+],
+"a": 1,
+"w": [
+"Participating dành cho R3: đủ năng lực nhưng không sẵn lòng.",
+"Đúng – xem phần Giải thích.",
+"Delegating dành cho R4: vừa đủ năng lực vừa sẵn lòng.",
+"Telling dành cho R1: không đủ năng lực VÀ không sẵn lòng."
+],
+"e": "R2 (unable but willing) → Selling: vừa chỉ dẫn (high task) vừa hỗ trợ (high relationship).",
+"k": "R1 Telling – R2 Selling – R3 Participating – R4 Delegating.",
+"st": "v"
+},
+{
+"id": "C61-02",
+"ch": 6.1,
+"tp": "Fiedler model",
+"d": 2,
+"cog": "K",
+"pg": [
+13
+],
+"src": "lecturer",
+"ln": 14,
+"q": "The degree to which job assignments are formalized and proceduralized is the ______ contingency dimension identified by Fiedler.",
+"ty": "mcq",
+"o": [
+"Task structure",
+"Initiating structure",
+"Leader–member relations",
+"Position power"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là hành vi lãnh đạo trong nghiên cứu Ohio State, không phải biến tình huống của Fiedler.",
+"Đó là mức tin tưởng, tôn trọng của thành viên dành cho leader.",
+"Đó là quyền tuyển, sa thải, kỷ luật, thăng chức, tăng lương."
+],
+"e": "Ba biến tình huống của Fiedler: leader–member relations, task structure, position power.",
+"k": "Task structure ≠ Initiating structure.",
+"st": "v"
+},
+{
+"id": "C61-03",
+"ch": 6.1,
+"tp": "Trait theories",
+"d": 1,
+"cog": "U",
+"pg": [
+8
+],
+"src": "lecturer",
+"ln": 15,
+"q": "\"Effective leaders do not need a high degree of knowledge about the company, industry, and technical matters.\" Which judgment is correct?",
+"ty": "mcq",
+"o": [
+"False, because knowledge matters only for leaders who use rewards",
+"False, because job-relevant knowledge is one of the traits associated with leadership",
+"True, because trait theories consider only physical characteristics",
+"True, because a highly intelligent leader has no need for detailed knowledge about the work"
+],
+"a": 1,
+"w": [
+"Không giới hạn ở kiểu lãnh đạo dùng thưởng.",
+"Đúng – xem phần Giải thích.",
+"Trait theory xét cả abilities và personality.",
+"Intelligence và job-relevant knowledge là hai trait riêng."
+],
+"e": "7 trait: drive, desire to lead, honesty & integrity, self-confidence, intelligence, job-relevant knowledge, extraversion.",
+"k": "Câu gốc là True/False, đáp án False.",
+"st": "v"
+},
+{
+"id": "C61-04",
+"ch": 6.1,
+"tp": "Leadership definition",
+"d": 1,
+"cog": "K",
+"pg": [
+4
+],
+"src": "original",
+"q": "Leadership is best defined as:",
+"ty": "mcq",
+"o": [
+"A positive expectation that others will not act opportunistically",
+"The formal right of a manager to hire, fire, promote, and discipline employees",
+"The ability to influence a group toward the achievement of a vision or set of goals",
+"The process of encoding and decoding a message"
+],
+"a": 2,
+"w": [
+"Đó là trust.",
+"Đó gần với position power.",
+"Đúng – xem phần Giải thích.",
+"Đó là communication."
+],
+"e": "Định nghĩa trên slide: influence → vision/goals.",
+"k": "Leadership = influence toward goals.",
+"st": "v"
+},
+{
+"id": "C61-05",
+"ch": 6.1,
+"tp": "Manager vs leader",
+"d": 2,
+"cog": "U",
+"pg": [
+6
+],
+"src": "original",
+"q": "Which statement about managers and leaders is consistent with the chapter?",
+"ty": "mcq",
+"o": [
+"They are different modes, but one person can be both, and both are needed",
+"Management and leadership are two names for the same activity",
+"A leader can only be the person at the top of the organization",
+"Managers are unnecessary when an organization has good leaders"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là hai phương thức khác nhau.",
+"Slide: ai cũng có thể lãnh đạo.",
+"Cả hai đều cần cho thành công."
+],
+"e": "Management và leadership khác nhau nhưng bổ sung; một người có thể đảm nhiệm cả hai.",
+"k": "Both are necessary.",
+"st": "v"
+},
+{
+"id": "C61-06",
+"ch": 6.1,
+"tp": "Manager vs leader",
+"d": 2,
+"cog": "P",
+"pg": [
+6
+],
+"src": "original",
+"q": "According to the chapter's comparison, these behaviors describe:",
+"sc": "A supervisor says \"We\", gives credit to the team, asks rather than commands, and develops people.",
+"ty": "mcq",
+"o": [
+"A manager who depends on authority",
+"A transactional role only",
+"A leader",
+"A yes-person follower"
+],
+"a": 2,
+"w": [
+"Cột manager: dựa vào quyền hạn, ra lệnh, nhận công.",
+"Các hành vi này không phải trao đổi thưởng – phạt.",
+"Đúng – xem phần Giải thích.",
+"Là kiểu follower chấp hành thụ động về tư duy."
+],
+"e": "Infographic: leader coaches, says “We”, gives credit, asks, develops people.",
+"k": "Leader: We – credit – ask – develop.",
+"st": "v"
+},
+{
+"id": "C61-07",
+"ch": 6.1,
+"tp": "Trait theories",
+"d": 2,
+"cog": "U",
+"pg": [
+7
+],
+"src": "original",
+"q": "A major criticism of trait theories in the chapter is that they:",
+"ty": "mcq",
+"o": [
+"Focus only on the readiness of followers",
+"Reject the idea that personality matters at all",
+"Ignore leader–follower interaction and situational factors",
+"Claim that leaders can easily be trained in any trait"
+],
+"a": 2,
+"w": [
+"Đó là Hersey & Blanchard.",
+"Trait theory chính là xét đặc điểm cá nhân.",
+"Đúng – xem phần Giải thích.",
+"Đó là ý của behavioral theories."
+],
+"e": "Trait theories chỉ dựa trên đặc điểm, bỏ qua tương tác và tình huống.",
+"k": "Traits → dự đoán; không giải thích tình huống.",
+"st": "v"
+},
+{
+"id": "C61-08",
+"ch": 6.1,
+"tp": "Big Five and leadership",
+"d": 3,
+"cog": "U",
+"pg": [
+9
+],
+"src": "original",
+"q": "Which statement about extraversion and leadership is most accurate according to the chapter?",
+"ty": "mcq",
+"o": [
+"It guarantees that a person who emerges as leader will be effective in every situation",
+"It is unrelated to who becomes a leader",
+"It predicts effectiveness but never emergence",
+"It is very predictive, but relates more to leader emergence than to effectiveness"
+],
+"a": 3,
+"w": [
+"Không trait nào bảo đảm hiệu quả mọi tình huống.",
+"Nó liên quan mạnh đến việc nổi lên làm leader.",
+"Ngược lại với slide.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Extraversion: most predictive, nhưng gắn với emergence hơn effectiveness.",
+"k": "Emergence ≠ effectiveness.",
+"st": "v"
+},
+{
+"id": "C61-09",
+"ch": 6.1,
+"tp": "Behavioral theories",
+"d": 2,
+"cog": "U",
+"pg": [
+10
+],
+"src": "original",
+"q": "What practical implication follows from behavioral theories but not from trait theories?",
+"ty": "mcq",
+"o": [
+"Leaders are born and cannot be developed",
+"Followers' readiness is the only variable",
+"People can be trained to become leaders",
+"Only the situation determines who leads"
+],
+"a": 2,
+"w": [
+"Đây là hàm ý của trait theories.",
+"Đó là situational leadership.",
+"Đúng – xem phần Giải thích.",
+"Đó là nhấn mạnh của contingency."
+],
+"e": "Behavioral: hành vi cụ thể phân biệt leader → có thể đào tạo.",
+"k": "Trait = chọn lựa; Behavior = đào tạo.",
+"st": "v"
+},
+{
+"id": "C61-10",
+"ch": 6.1,
+"tp": "Ohio State studies",
+"d": 2,
+"cog": "K",
+"pg": [
+11
+],
+"src": "original",
+"q": "In the Ohio State research, \"consideration\" refers to leadership that is:",
+"ty": "mcq",
+"o": [
+"Reward-oriented",
+"People-oriented",
+"Production-oriented",
+"Task-oriented"
+],
+"a": 1,
+"w": [
+"Gần với transactional.",
+"Đúng – xem phần Giải thích.",
+"Thuật ngữ của Michigan studies.",
+"Đó là initiating structure."
+],
+"e": "Ohio State: initiating structure (task) vs consideration (people).",
+"k": "Consideration = người; Initiating structure = việc.",
+"st": "v"
+},
+{
+"id": "C61-11",
+"ch": 6.1,
+"tp": "Michigan studies",
+"d": 1,
+"cog": "K",
+"pg": [
+11
+],
+"src": "original",
+"q": "The two leadership dimensions identified by the University of Michigan studies are:",
+"ty": "mcq",
+"o": [
+"Employee-oriented and production-oriented",
+"Initiating structure and consideration",
+"Directive and supportive",
+"Telling and delegating"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là Ohio State.",
+"Thuộc path-goal.",
+"Thuộc Hersey & Blanchard."
+],
+"e": "Michigan: employee-oriented vs production-oriented.",
+"k": "Ohio: structure/consideration; Michigan: employee/production.",
+"st": "v"
+},
+{
+"id": "C61-12",
+"ch": 6.1,
+"tp": "Managerial grid",
+"d": 1,
+"cog": "K",
+"pg": [
+11
+],
+"src": "original",
+"q": "Blake and Mouton's managerial grid is built on:",
+"ty": "mcq",
+"o": [
+"Follower ability and follower willingness",
+"Power distance and individualism",
+"Concern for people and concern for production",
+"Task structure and position power"
+],
+"a": 2,
+"w": [
+"Biến của Hersey & Blanchard.",
+"Chiều văn hóa.",
+"Đúng – xem phần Giải thích.",
+"Biến của Fiedler."
+],
+"e": "Grid: concern for people × concern for production.",
+"k": "Grid = people × production.",
+"st": "v"
+},
+{
+"id": "C61-13",
+"ch": 6.1,
+"tp": "Behavioral theories",
+"d": 3,
+"cog": "P",
+"pg": [
+11
+],
+"src": "original",
+"q": "In Ohio State terms, she is high in:",
+"sc": "A supervisor spends most of her time defining tasks, setting deadlines, and assigning who does what.",
+"ty": "mcq",
+"o": [
+"Initiating structure",
+"Referent power",
+"Individualized consideration",
+"Consideration"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là nguồn quyền lực từ sự ngưỡng mộ.",
+"Là yếu tố của transformational leadership.",
+"Consideration là quan tâm, tôn trọng cảm xúc nhân viên."
+],
+"e": "Định nghĩa vai trò, cấu trúc công việc → initiating structure.",
+"k": "Giao việc, deadline → initiating structure.",
+"st": "v"
+},
+{
+"id": "C61-14",
+"ch": 6.1,
+"tp": "Contingency theories",
+"d": 2,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "Contingency theories argue that effective leadership depends on the match among:",
+"ty": "mcq",
+"o": [
+"Artifacts, values, and assumptions",
+"Salary, seniority, and job title",
+"Sender, message, and receiver",
+"Leader, followers, and situation"
+],
+"a": 3,
+"w": [
+"Thuộc văn hóa tổ chức.",
+"Không phải khung contingency.",
+"Thuộc communication.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Sơ đồ slide: Leader – Followers – Situation.",
+"k": "Contingency = “tùy tình huống”.",
+"st": "v"
+},
+{
+"id": "C61-15",
+"ch": 6.1,
+"tp": "Fiedler model",
+"d": 1,
+"cog": "K",
+"pg": [
+13
+],
+"src": "original",
+"q": "In Fiedler's model, leader–member relations refers to:",
+"ty": "mcq",
+"o": [
+"The confidence, trust, and respect members have in their leader",
+"The leader's personal drive to reach goals",
+"The leader's power over hiring, firing, and salary",
+"The extent to which job assignments are formalized and structured"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là trait.",
+"Đó là position power.",
+"Đó là task structure."
+],
+"e": "Leader–member relations: tin cậy, tôn trọng.",
+"k": "3 biến: relations – structure – power.",
+"st": "v"
+},
+{
+"id": "C61-16",
+"ch": 6.1,
+"tp": "Fiedler model",
+"d": 3,
+"cog": "P",
+"pg": [
+14
+],
+"src": "original",
+"q": "According to Fiedler's model, who is likely to perform better here?",
+"sc": "Members trust their leader, tasks are highly structured, and the leader has strong formal power.",
+"ty": "mcq",
+"o": [
+"Neither, because favorable situations need no leader",
+"A relationship-oriented leader",
+"Both always perform equally in this situation",
+"A task-oriented leader"
+],
+"a": 3,
+"w": [
+"Mô hình không nói vậy.",
+"Relationship-oriented tốt hơn ở tình huống trung bình (IV–VI).",
+"Đồ thị cho thấy khác biệt rõ.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Category I (Good/High/Strong) = highly favorable → task-oriented tốt.",
+"k": "Rất thuận lợi hoặc rất bất lợi → task-oriented.",
+"st": "v"
+},
+{
+"id": "C61-17",
+"ch": 6.1,
+"tp": "Fiedler model",
+"d": 3,
+"cog": "N",
+"pg": [
+14
+],
+"src": "original",
+"q": "In which situation does Fiedler's figure show relationship-oriented leaders performing best?",
+"ty": "mcq",
+"o": [
+"Highly favorable situations (categories I–III)",
+"Moderately favorable situations (categories IV–VI)",
+"Every category from I through VIII",
+"Highly unfavorable situations (categories VII–VIII)"
+],
+"a": 1,
+"w": [
+"Task-oriented tốt hơn.",
+"Đúng – xem phần Giải thích.",
+"Không đúng với đồ thị.",
+"Task-oriented tốt hơn."
+],
+"e": "Đường relationship-oriented đạt đỉnh ở vùng moderate.",
+"k": "Moderate → relationship.",
+"st": "v"
+},
+{
+"id": "C61-18",
+"ch": 6.1,
+"tp": "Fiedler model",
+"d": 3,
+"cog": "P",
+"pg": [
+13,
+14
+],
+"src": "original",
+"q": "How favorable is this situation, and which style fits according to Fiedler?",
+"sc": "A new, disliked team leader manages an unstructured project and has no authority to reward or discipline members.",
+"ty": "mcq",
+"o": [
+"Highly favorable – a relationship-oriented style",
+"Highly unfavorable – a relationship-oriented style",
+"Moderately favorable – a task-oriented style",
+"Highly unfavorable – a task-oriented style"
+],
+"a": 3,
+"w": [
+"Ngược hoàn toàn.",
+"Ở VII–VIII, task-oriented tốt hơn.",
+"Cả ba biến đều xấu: highly unfavorable.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Poor relations, low structure, weak power = category VIII → task-oriented.",
+"k": "Poor/Low/Weak = VIII.",
+"st": "v"
+},
+{
+"id": "C61-19",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 1,
+"cog": "K",
+"pg": [
+15
+],
+"src": "original",
+"q": "Hersey and Blanchard's situational leadership theory focuses on:",
+"ty": "mcq",
+"o": [
+"The leader's position power",
+"The Big Five traits of the leader",
+"Followers' readiness",
+"The organization's culture"
+],
+"a": 2,
+"w": [
+"Biến của Fiedler.",
+"Thuộc trait theories.",
+"Đúng – xem phần Giải thích.",
+"Không phải trọng tâm lý thuyết."
+],
+"e": "“A leadership contingency theory that focuses on followers’ readiness”.",
+"k": "H&B = follower readiness.",
+"st": "v"
+},
+{
+"id": "C61-20",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 2,
+"cog": "K",
+"pg": [
+15
+],
+"src": "original",
+"q": "Which style in Hersey and Blanchard's theory is \"low task – low relationship\"?",
+"ty": "mcq",
+"o": [
+"Selling",
+"Participating",
+"Delegating",
+"Telling"
+],
+"a": 2,
+"w": [
+"High task – high relationship.",
+"Low task – high relationship.",
+"Đúng – xem phần Giải thích.",
+"High task – low relationship."
+],
+"e": "Delegating: ít chỉ đạo và ít hỗ trợ.",
+"k": "Telling (H-L), Selling (H-H), Participating (L-H), Delegating (L-L).",
+"st": "v"
+},
+{
+"id": "C61-21",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 2,
+"cog": "P",
+"pg": [
+16,
+17
+],
+"src": "original",
+"q": "Which style fits best?",
+"sc": "An experienced designer is fully capable of leading a client project but has lost interest and resists taking responsibility.",
+"ty": "mcq",
+"o": [
+"Selling",
+"Delegating",
+"Telling",
+"Participating"
+],
+"a": 3,
+"w": [
+"Selling cho người chưa đủ năng lực nhưng sẵn lòng.",
+"Delegating cần cả năng lực lẫn sự sẵn lòng.",
+"Telling cho người chưa đủ năng lực và không sẵn lòng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "R3 (able, unwilling) → Participating: cùng ra quyết định, hỗ trợ, khơi lại động lực.",
+"k": "Able + unwilling → Participating.",
+"st": "v"
+},
+{
+"id": "C61-22",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 3,
+"cog": "N",
+"pg": [
+16,
+17
+],
+"src": "original",
+"q": "As a follower moves from R1 to R4, the recommended style changes in which order?",
+"ty": "mcq",
+"o": [
+"Delegating → Participating → Selling → Telling",
+"Telling → Participating → Selling → Delegating",
+"Selling → Telling → Delegating → Participating",
+"Telling → Selling → Participating → Delegating"
+],
+"a": 3,
+"w": [
+"Ngược thứ tự.",
+"Đảo Selling và Participating.",
+"Sai thứ tự.",
+"Đúng – xem phần Giải thích."
+],
+"e": "R1 Telling, R2 Selling, R3 Participating, R4 Delegating.",
+"k": "T – S – P – D.",
+"st": "v"
+},
+{
+"id": "C61-23",
+"ch": 6.1,
+"tp": "Path-goal theory",
+"d": 2,
+"cog": "P",
+"pg": [
+18,
+20
+],
+"src": "original",
+"q": "According to the path–goal model in the chapter, which style is most appropriate?",
+"sc": "Staff do repetitive, stressful call-center work.",
+"ty": "mcq",
+"o": [
+"Supportive",
+"Directive",
+"Achievement-oriented",
+"Participative"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Dùng khi nhiệm vụ mơ hồ, nhân viên ít kinh nghiệm.",
+"Dùng khi nhân viên có năng lực, thích mục tiêu thách thức.",
+"Dùng khi nhân viên giàu kinh nghiệm, muốn tham gia quyết định."
+],
+"e": "Supportive: công việc căng thẳng, lặp lại, khó chịu.",
+"k": "Stress/repetitive → supportive.",
+"st": "v"
+},
+{
+"id": "C61-24",
+"ch": 6.1,
+"tp": "Path-goal theory",
+"d": 2,
+"cog": "P",
+"pg": [
+20
+],
+"src": "original",
+"q": "Which path–goal style fits best?",
+"sc": "New interns receive a vague assignment and do not know where to start.",
+"ty": "mcq",
+"o": [
+"Supportive",
+"Directive",
+"Achievement-oriented",
+"Participative"
+],
+"a": 1,
+"w": [
+"Phù hợp khi việc căng thẳng, đơn điệu, không phải mơ hồ.",
+"Đúng – xem phần Giải thích.",
+"Cần nhân viên đủ năng lực, tự tin.",
+"Cần nhân viên có kinh nghiệm."
+],
+"e": "Directive: nhiệm vụ mơ hồ, nhân viên thiếu kinh nghiệm.",
+"k": "Ambiguous + inexperienced → directive.",
+"st": "v"
+},
+{
+"id": "C61-25",
+"ch": 6.1,
+"tp": "Path-goal theory",
+"d": 2,
+"cog": "K",
+"pg": [
+18
+],
+"src": "original",
+"q": "A leader who sets challenging goals and expects followers to perform at their highest level uses which style?",
+"ty": "mcq",
+"o": [
+"Participative",
+"Directive",
+"Supportive",
+"Achievement-oriented"
+],
+"a": 3,
+"w": [
+"Tham khảo ý kiến trước khi quyết định.",
+"Nói rõ kỳ vọng, lịch, cách làm.",
+"Thân thiện, quan tâm nhu cầu.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Achievement-oriented: mục tiêu thách thức.",
+"k": "4 styles path-goal.",
+"st": "v"
+},
+{
+"id": "C61-26",
+"ch": 6.1,
+"tp": "Path-goal theory",
+"d": 3,
+"cog": "N",
+"pg": [
+19
+],
+"src": "original",
+"q": "Which is an environmental contingency factor in the path–goal model (rather than a subordinate factor)?",
+"ty": "mcq",
+"o": [
+"Perceived ability",
+"Locus of control",
+"Experience",
+"Formal authority system"
+],
+"a": 3,
+"w": [
+"Thuộc subordinate factors.",
+"Thuộc subordinate factors.",
+"Thuộc subordinate factors.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Environmental: task structure, formal authority system, work group. Subordinate: locus of control, experience, perceived ability.",
+"k": "Môi trường vs cá nhân cấp dưới.",
+"st": "v"
+},
+{
+"id": "C61-27",
+"ch": 6.1,
+"tp": "Leader-member exchange",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "According to LMX theory, members of the leader's in-group:",
+"ty": "mcq",
+"o": [
+"Are treated exactly the same as every other follower",
+"Are trusted and receive more of the leader's time and attention",
+"Have only formal relationships with the leader",
+"Are usually the followers who show the lowest job performance"
+],
+"a": 1,
+"w": [
+"LMX cho rằng leader CÓ phân biệt.",
+"Đúng – xem phần Giải thích.",
+"Đó là out-group.",
+"Không phải đặc điểm in-group."
+],
+"e": "In-group: nhiều “exchanges”; out-group: quan hệ chính thức.",
+"k": "LMX = in-group vs out-group.",
+"st": "v"
+},
+{
+"id": "C61-28",
+"ch": 6.1,
+"tp": "Charismatic leadership",
+"d": 2,
+"cog": "K",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which is one of the key characteristics of a charismatic leader listed in the chapter?",
+"ty": "mcq",
+"o": [
+"Management by exception",
+"Strict conventional behavior",
+"Personal risk taking",
+"Low sensitivity to followers"
+],
+"a": 2,
+"w": [
+"Thuộc lãnh đạo giao dịch.",
+"Ngược lại: unconventional behavior.",
+"Đúng – xem phần Giải thích.",
+"Ngược lại: sensitivity to follower needs."
+],
+"e": "4 đặc điểm: vision & articulation, personal risk, sensitivity to follower needs, unconventional behavior.",
+"k": "Vision – Risk – Sensitivity – Unconventional.",
+"st": "v"
+},
+{
+"id": "C61-29",
+"ch": 6.1,
+"tp": "Charismatic leadership",
+"d": 3,
+"cog": "U",
+"pg": [
+23
+],
+"src": "original",
+"q": "Which statement about charisma is consistent with the chapter?",
+"ty": "mcq",
+"o": [
+"It involves followers' attributions, and charismatic behaviors can be trained",
+"It depends only on the formal position power that the leader holds",
+"It can never be learned by anyone",
+"It is entirely unrelated to personality"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Charisma là do người theo quy gán.",
+"Có thể đào tạo hành vi charismatic.",
+"Traits và personality có liên quan."
+],
+"e": "Followers attribute heroic abilities; trainable.",
+"k": "Charisma = attribution + behaviors.",
+"st": "v"
+},
+{
+"id": "C61-30",
+"ch": 6.1,
+"tp": "Transactional vs transformational",
+"d": 2,
+"cog": "P",
+"pg": [
+25
+],
+"src": "original",
+"q": "This is mainly:",
+"sc": "A sales manager clearly states targets and pays a bonus when they are met, or withholds it when they are not.",
+"ty": "mcq",
+"o": [
+"Transactional leadership",
+"Authentic leadership",
+"Servant leadership",
+"Transformational leadership"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Authentic hành động theo giá trị, niềm tin của mình.",
+"Servant ưu tiên giúp người theo phát triển.",
+"Transformational truyền cảm hứng vượt lợi ích cá nhân."
+],
+"e": "Transactional: làm rõ vai trò, nhiệm vụ; thưởng/phạt.",
+"k": "Transaction = trao đổi.",
+"st": "v"
+},
+{
+"id": "C61-31",
+"ch": 6.1,
+"tp": "Transformational leadership",
+"d": 2,
+"cog": "P",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which element of transformational leadership is this?",
+"sc": "A leader encourages the team to question old assumptions and try creative solutions.",
+"ty": "mcq",
+"o": [
+"Individualized consideration",
+"Inspirational motivation",
+"Idealized influence",
+"Intellectual stimulation"
+],
+"a": 3,
+"w": [
+"Đóng vai trò cố vấn cho từng người.",
+"Mang lại ý nghĩa và thách thức.",
+"Giành được tin tưởng, tôn trọng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Intellectual stimulation: khuyến khích đổi mới, sáng tạo.",
+"k": "4 I’s.",
+"st": "v"
+},
+{
+"id": "C61-32",
+"ch": 6.1,
+"tp": "Transformational leadership",
+"d": 3,
+"cog": "P",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which \"I\" is this?",
+"sc": "A director meets each employee to understand their ambitions and coaches them accordingly.",
+"ty": "mcq",
+"o": [
+"Individualized consideration",
+"Idealized influence",
+"Intellectual stimulation",
+"Inspirational motivation"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là hình mẫu được tin cậy.",
+"Là kích thích sáng tạo.",
+"Là truyền ý nghĩa, thách thức chung."
+],
+"e": "Mentor từng người → individualized consideration.",
+"k": "Mentor = individualized consideration.",
+"st": "v"
+},
+{
+"id": "C61-33",
+"ch": 6.1,
+"tp": "Servant and authentic leadership",
+"d": 2,
+"cog": "U",
+"pg": [
+27
+],
+"src": "original",
+"q": "A leadership style that goes beyond self-interest to help followers grow and develop is:",
+"ty": "mcq",
+"o": [
+"Directive leadership",
+"Transactional leadership",
+"Authentic leadership",
+"Servant leadership"
+],
+"a": 3,
+"w": [
+"Chỉ dẫn cụ thể công việc.",
+"Dựa trên trao đổi thưởng/phạt.",
+"Nhấn vào hiểu bản thân, hành động theo giá trị, minh bạch.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Servant leadership: hướng đến sự phát triển của người theo.",
+"k": "Servant = phục vụ sự phát triển.",
+"st": "v"
+},
+{
+"id": "C61-34",
+"ch": 6.1,
+"tp": "Trust",
+"d": 1,
+"cog": "K",
+"pg": [
+28
+],
+"src": "original",
+"q": "Trust is defined in the chapter as:",
+"ty": "mcq",
+"o": [
+"The pressure to agree with the group",
+"A positive feeling about one's job",
+"A positive expectation that another person will not act opportunistically",
+"A belief that one is able to perform a particular task successfully"
+],
+"a": 2,
+"w": [
+"Đó là conformity.",
+"Đó là job satisfaction.",
+"Đúng – xem phần Giải thích.",
+"Đó là self-efficacy."
+],
+"e": "Followers tin quyền lợi của mình không bị lạm dụng.",
+"k": "Trust = không trục lợi.",
+"st": "v"
+},
+{
+"id": "C61-35",
+"ch": 6.1,
+"tp": "Trust",
+"d": 2,
+"cog": "U",
+"pg": [
+29
+],
+"src": "original",
+"q": "Which is NOT listed as an outcome of trust?",
+"ty": "mcq",
+"o": [
+"Trust enhances productivity",
+"Trust removes the need for any leadership",
+"Trust encourages taking risks",
+"Trust facilitates information sharing"
+],
+"a": 1,
+"w": [
+"Được liệt kê.",
+"Đúng – xem phần Giải thích.",
+"Là một kết quả được liệt kê.",
+"Được liệt kê."
+],
+"e": "Outcomes: risk taking, information sharing, group effectiveness, productivity.",
+"k": "4 outcomes of trust.",
+"st": "v"
+},
+{
+"id": "C61-36",
+"ch": 6.1,
+"tp": "Power bases",
+"d": 2,
+"cog": "P",
+"pg": [
+30
+],
+"src": "original",
+"q": "Which source of power is this?",
+"sc": "Team members follow an engineer's advice because she knows the technology better than anyone.",
+"ty": "mcq",
+"o": [
+"Legitimate power",
+"Expert power",
+"Reward power",
+"Referent power"
+],
+"a": 1,
+"w": [
+"Dựa trên vị trí chính thức.",
+"Đúng – xem phần Giải thích.",
+"Dựa trên khả năng ban thưởng.",
+"Dựa trên sự yêu mến, muốn giống người đó."
+],
+"e": "French & Raven: reward, coercive, legitimate, expert, referent.",
+"k": "Kiến thức → expert.",
+"st": "v"
+},
+{
+"id": "C61-37",
+"ch": 6.1,
+"tp": "Power bases",
+"d": 3,
+"cog": "P",
+"pg": [
+30
+],
+"src": "original",
+"q": "Which power base is at work?",
+"sc": "Students copy a club president's habits simply because they admire him and want to be like him.",
+"ty": "mcq",
+"o": [
+"Coercive power",
+"Referent power",
+"Legitimate power",
+"Expert power"
+],
+"a": 1,
+"w": [
+"Không có đe dọa hay trừng phạt.",
+"Đúng – xem phần Giải thích.",
+"Trọng tâm không phải chức vụ.",
+"Không phải vì chuyên môn."
+],
+"e": "Referent: ngưỡng mộ, đồng nhất.",
+"k": "Ngưỡng mộ → referent.",
+"st": "r",
+"nt": "Slide liệt kê 5 nguồn quyền lực (French & Raven) nhưng không giải nghĩa từng loại; giải nghĩa theo lý thuyết chuẩn."
+},
+{
+"id": "C61-38",
+"ch": 6.1,
+"tp": "Followership",
+"d": 2,
+"cog": "P",
+"pg": [
+33
+],
+"src": "original",
+"q": "Which followership style is this?",
+"sc": "An employee carries out every order actively but rarely thinks critically and avoids conflict.",
+"ty": "mcq",
+"o": [
+"Pragmatic",
+"Yes-people",
+"Star follower",
+"Alienated"
+],
+"a": 1,
+"w": [
+"Pragmatic có phẩm chất của cả bốn kiểu, dùng linh hoạt.",
+"Đúng – xem phần Giải thích.",
+"Star vừa chủ động vừa tư duy phản biện.",
+"Alienated thụ động nhưng tư duy độc lập, phản biện."
+],
+"e": "Yes-people: active, dependent, uncritical.",
+"k": "Active + uncritical = yes-people.",
+"st": "v"
+},
+{
+"id": "C61-39",
+"ch": 6.1,
+"tp": "Followership",
+"d": 3,
+"cog": "N",
+"pg": [
+33
+],
+"src": "original",
+"q": "Which followership style is active, thinks critically, takes risks, and acts as a change agent?",
+"ty": "mcq",
+"o": [
+"Star follower",
+"Yes-people",
+"Alienated",
+"Sheep"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Chủ động nhưng không phản biện.",
+"Phản biện nhưng thụ động.",
+"Không phản biện, giao việc suy nghĩ cho leader."
+],
+"e": "Star followers: hướng đến tác động tích cực.",
+"k": "2 trục: active/passive × critical/uncritical.",
+"st": "v"
+},
+{
+"id": "C61-40",
+"ch": 6.1,
+"tp": "Followership",
+"d": 2,
+"cog": "K",
+"pg": [
+31
+],
+"src": "original",
+"q": "According to Kelly (1992), as cited in the chapter, followers account for about what share of organizational success?",
+"ty": "mcq",
+"o": [
+"100%",
+"20%",
+"80%",
+"50%"
+],
+"a": 2,
+"w": [
+"Leader vẫn đóng góp.",
+"20% là phần tối đa được gán cho leader.",
+"Đúng – xem phần Giải thích.",
+"Không phải số liệu được trích."
+],
+"e": "Kelly: 80% từ followers, leader tối đa 20%.",
+"k": "Followership quan trọng.",
+"st": "v"
+},
+{
+"id": "C61-S1",
+"ch": 6.1,
+"tp": "Situational leadership (Hersey-Blanchard)",
+"d": 3,
+"cog": "P",
+"pg": [
+15,
+16,
+17
+],
+"src": "original",
+"q": "Using Hersey and Blanchard's theory, identify each person's readiness level and the style you would use.",
+"sc": "You lead three people: a motivated new intern who lacks skills, a skilled senior who has become unwilling, and a skilled, committed analyst.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Intern: R2 – Selling (high task, high relationship)",
+"Senior: R3 – Participating (low task, high relationship)",
+"Analyst: R4 – Delegating (low task, low relationship)"
+],
+"model": "The intern is R2 (unable but willing): use Selling – give clear direction and support.\nThe senior is R3 (able but unwilling): use Participating – share decisions and facilitate to restore commitment.\nThe analyst is R4 (able and willing): use Delegating – give responsibility with little direction.",
+"rubric": [
+"Xác định đúng R-level cho 3 người (3 điểm)",
+"Chọn đúng style (3 điểm)",
+"Giải thích bằng task/relationship behavior (4 điểm)"
+],
+"mist": [
+"Cho người senior Delegating vì \"đã giỏi\"",
+"Nhầm R2 với R3"
+],
+"e": "",
+"k": "Xét CẢ ability và willingness.",
+"st": "v"
+},
+{
+"id": "C61-S2",
+"ch": 6.1,
+"tp": "Transactional vs transformational",
+"d": 2,
+"cog": "U",
+"pg": [
+25,
+26
+],
+"src": "original",
+"q": "Compare transactional and transformational leadership, and name the four elements of transformational leadership.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Transactional: clarify role/task requirements, reward/punishment, established goals",
+"Transformational: inspire followers to transcend self-interest",
+"Four I's: inspirational motivation, intellectual stimulation, idealized influence, individualized consideration"
+],
+"model": "Transactional leaders motivate followers toward established goals by clarifying requirements and using rewards or punishment.\nTransformational leaders inspire followers to go beyond self-interest and have a profound effect on them.\nThe four elements are inspirational motivation, intellectual stimulation, idealized influence and individualized consideration.",
+"rubric": [
+"So sánh đúng cơ chế động viên (4 điểm)",
+"Nêu đủ 4 I kèm ý nghĩa (4 điểm)",
+"Ví dụ minh họa (2 điểm)"
+],
+"mist": [
+"Coi hai kiểu hoàn toàn loại trừ nhau trong một người",
+"Thiếu một trong 4 I"
+],
+"e": "",
+"k": "Transaction = trao đổi; Transform = nâng tầm.",
+"st": "v"
+},
+{
+"id": "C61-S3",
+"ch": 6.1,
+"tp": "Trait and behavioral theories",
+"d": 2,
+"cog": "U",
+"pg": [
+7,
+8,
+10,
+11
+],
+"src": "original",
+"q": "Differentiate trait theories and behavioral theories of leadership and state one practical implication of each.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Trait: personal qualities differentiate leaders from non-leaders; helps predict/select",
+"Behavioral: specific behaviors differentiate leaders; can be trained",
+"Examples: 7 traits / Ohio State, Michigan, grid"
+],
+"model": "Trait theories look at personal qualities such as drive, self-confidence and intelligence; they help predict and select leaders.\nBehavioral theories look at what leaders do (e.g., initiating structure and consideration), implying leadership can be taught.\nBoth overlook situational factors, which contingency theories address.",
+"rubric": [
+"Phân biệt đúng trọng tâm (4 điểm)",
+"Hàm ý thực tiễn đúng cho mỗi loại (4 điểm)",
+"Ví dụ (2 điểm)"
+],
+"mist": [
+"Gán Ohio State cho trait theories",
+"Cho rằng behavioral theories xét tình huống"
+],
+"e": "",
+"k": "Trait → chọn người; Behavior → đào tạo người.",
+"st": "v"
+}
+]

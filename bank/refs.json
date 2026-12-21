@@ -1,0 +1,76 @@
+{
+ "refs": {
+  "say-perc": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s07-04-perception.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 7.4 Perception"
+  },
+  "say-moti": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s09-03-process-based-theories.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 9.3 Process-Based Theories"
+  },
+  "say-group": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s13-02-group-dynamics.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 13.2 Group Dynamics"
+  },
+  "say-conf": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s14-04-conflict-management.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 14.4 Conflict Management"
+  },
+  "say-lead": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s16-04-what-is-the-role-of-the-contex.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 16.4 Contingency approaches to leadership"
+  },
+  "say-cult": {
+   "url": "https://saylordotorg.github.io/text_organizational-behavior-v1.1/s19-02-understanding-organizational-c.html",
+   "title": "Organizational Behavior v1.1 (Saylor) – 19.2 Understanding Organizational Culture"
+  }
+ },
+ "byTopic": {
+  "say-perc": [
+   "Perception and factors",
+   "Attribution theory",
+   "Perceptual biases"
+  ],
+  "say-moti": [
+   "Vroom",
+   "Motivation theories: Vroom",
+   "Reinforcement theory",
+   "Equity theory"
+  ],
+  "say-group": [
+   "Defining and classifying groups",
+   "Group development",
+   "Social loafing",
+   "Size and social loafing",
+   "Cohesiveness",
+   "Group decision making"
+  ],
+  "say-conf": [
+   "Conflict-handling intentions",
+   "Conflict-handling techniques"
+  ],
+  "say-lead": [
+   "Fiedler model",
+   "Situational leadership (Hersey-Blanchard)",
+   "Path-goal theory"
+  ],
+  "say-cult": [
+   "Layers of culture",
+   "Strong vs weak culture"
+  ]
+ },
+ "course_page": {
+  "url": "https://sim.hcmut.edu.vn/en/?p=8855",
+  "title": "HCMUT – School of Industrial Management: IM2017 Organizational Behavior"
+ },
+ "books": [
+  "Robbins, S. P. & Judge, T. A. (2018). Organizational Behavior, 18th ed. Pearson.",
+  "Phạm Thúy Hương & Phạm Thị Bích Ngọc (2019). Giáo trình Hành vi tổ chức."
+ ],
+ "notes": [
+  "Không tìm thấy ngân hàng câu hỏi Hành vi tổ chức công khai nào của HCMUT. Trang học phần IM2017 của Khoa Quản lý Công nghiệp chỉ mô tả môn học, không có câu hỏi mẫu.",
+  "Không có câu hỏi nào được chép hay phỏng theo từ nguồn ngoài. Liên kết “đối chiếu” chỉ dùng để kiểm tra khái niệm của câu biên soạn mới và câu ôn của giảng viên.",
+  "OpenStax Organizational Behavior không được dùng làm nguồn câu hỏi vì giấy phép của trang này không cho đưa nội dung vào công cụ AI khi chưa được phép.",
+  "Giáo trình mở Saylor mục 16.4 đặt tên bốn phong cách của situational leadership là directing/coaching/supporting/delegating và ghép với mức sẵn sàng khác slide. Web theo slide và đáp án của giảng viên."
+ ]
+}

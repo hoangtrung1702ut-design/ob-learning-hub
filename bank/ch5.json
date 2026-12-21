@@ -1,0 +1,1288 @@
+[
+{
+"id": "C5-01",
+"ch": 5,
+"tp": "Norms",
+"d": 1,
+"cog": "K",
+"pg": [
+12
+],
+"src": "lecturer",
+"ln": 1,
+"q": "Which of the following represents the acceptable standards of behavior within a group that are shared by the group's members?",
+"ty": "mcq",
+"o": [
+"Norms",
+"Cohesiveness",
+"Roles",
+"Status"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Cohesiveness là mức gắn kết, muốn ở lại nhóm.",
+"Role là mẫu hành vi kỳ vọng ở MỘT vị trí, không phải chuẩn chung cả nhóm chia sẻ.",
+"Status là vị trí/thứ bậc được người khác gán."
+],
+"e": "Đúng định nghĩa norms trên slide: “acceptable standards of behavior within a group that are shared by the group’s members”.",
+"k": "Norms = chuẩn mực chung; Roles = theo vị trí; Status = thứ bậc.",
+"st": "v"
+},
+{
+"id": "C5-02",
+"ch": 5,
+"tp": "Social identity and groups",
+"d": 2,
+"cog": "U",
+"pg": [
+7
+],
+"src": "lecturer",
+"ln": 2,
+"q": "Which of the following is true with regard to groups?",
+"ty": "mcq",
+"o": [
+"A group has no effect on our self-esteem",
+"A group influences our emotional reactions",
+"A group must always be formally designated by the organization",
+"A group exists only when its members never interact"
+],
+"a": 1,
+"w": [
+"Social identity theory nói self-esteem gắn với thành bại của nhóm.",
+"Đúng – xem phần Giải thích.",
+"Có cả informal groups.",
+"Định nghĩa group yêu cầu tương tác và phụ thuộc lẫn nhau."
+],
+"e": "Social identity theory: con người phản ứng cảm xúc trước thành công/thất bại của nhóm vì lòng tự trọng gắn với nhóm.",
+"k": "Nhóm → ảnh hưởng cảm xúc và self-esteem.",
+"st": "v"
+},
+{
+"id": "C5-03",
+"ch": 5,
+"tp": "Group development",
+"d": 1,
+"cog": "U",
+"pg": [
+24
+],
+"src": "lecturer",
+"ln": 3,
+"q": "When the group energy is focused on the task at hand and the group is fully functional, it is said to be in the stage of ______.",
+"ty": "mcq",
+"o": [
+"Storming",
+"Performing",
+"Norming",
+"Forming"
+],
+"a": 1,
+"w": [
+"Storming: cạnh tranh địa vị, tranh cãi về hướng đi.",
+"Đúng – xem phần Giải thích.",
+"Norming: bắt đầu hợp tác, chuẩn mực hình thành nhưng cân bằng còn tạm thời.",
+"Forming: làm quen, dè dặt, lịch sự."
+],
+"e": "Performing: nhóm trưởng thành, vai trò linh hoạt, hoàn thành nhiệm vụ hiệu quả.",
+"k": "Fully functional, task-focused → Performing.",
+"st": "v"
+},
+{
+"id": "C5-04",
+"ch": 5,
+"tp": "Group development",
+"d": 1,
+"cog": "K",
+"pg": [
+24
+],
+"src": "lecturer",
+"ln": 4,
+"q": "Which of the following represents the second stage in the five-stage group development model?",
+"ty": "mcq",
+"o": [
+"Performing",
+"Norming",
+"Forming",
+"Storming"
+],
+"a": 3,
+"w": [
+"Performing là giai đoạn thứ tư.",
+"Norming là giai đoạn thứ ba.",
+"Forming là giai đoạn thứ nhất.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Forming → Storming → Norming → Performing → Adjourning.",
+"k": "F – S – N – P – A.",
+"st": "v"
+},
+{
+"id": "C5-05",
+"ch": 5,
+"tp": "Social loafing",
+"d": 1,
+"cog": "K",
+"pg": [
+18
+],
+"src": "lecturer",
+"ln": 5,
+"q": "Which term indicates the tendency of individuals to spend less effort when working collectively?",
+"ty": "mcq",
+"o": [
+"Conformity",
+"Social loafing",
+"Groupthink",
+"Synergy"
+],
+"a": 1,
+"w": [
+"Conformity là điều chỉnh hành vi theo chuẩn mực nhóm.",
+"Đúng – xem phần Giải thích.",
+"Groupthink là áp lực đồng thuận làm giảm đánh giá phản biện.",
+"Synergy là 1+1>2, hiệu quả cộng hưởng."
+],
+"e": "Social loafing: nỗ lực cá nhân giảm khi làm việc tập thể (1+1<2).",
+"k": "Loafing = giảm NỖ LỰC; Groupthink = giảm PHẢN BIỆN.",
+"st": "v"
+},
+{
+"id": "C5-06",
+"ch": 5,
+"tp": "Roles",
+"d": 2,
+"cog": "P",
+"pg": [
+9,
+10
+],
+"src": "lecturer",
+"ln": 6,
+"q": "Which term best represents these beliefs?",
+"sc": "Most people assume that police officers should behave in a lawful manner, refrain from demonstrating favoritism to any particular group, and do their best to uphold the law.",
+"ty": "mcq",
+"o": [
+"Role ambiguity",
+"Role perception",
+"Role expectation",
+"Role conflict"
+],
+"a": 2,
+"w": [
+"Ambiguity là thiếu thông tin/tiêu chí đánh giá không rõ.",
+"Role perception là cách CHÍNH người trong vai nghĩ mình nên hành xử; ở đây là niềm tin của NGƯỜI KHÁC.",
+"Đúng – xem phần Giải thích.",
+"Role conflict là yêu cầu vai trò mâu thuẫn nhau."
+],
+"e": "Role expectations: người khác tin bạn nên hành xử thế nào trong một tình huống.",
+"k": "Expectation = người khác nghĩ; Perception = mình nghĩ.",
+"st": "r",
+"nt": "Slide chỉ nêu cặp “role perception vs role expectations”; định nghĩa theo Robbins & Judge (khớp đáp án giảng viên)."
+},
+{
+"id": "C5-07",
+"ch": 5,
+"tp": "Roles",
+"d": 2,
+"cog": "U",
+"pg": [
+9,
+10
+],
+"src": "lecturer",
+"ln": 7,
+"q": "Role perception is defined as ______.",
+"ty": "mcq",
+"o": [
+"How others believe we should act in a given situation",
+"A situation in which job information is insufficient",
+"The rank that others give to us inside a group",
+"Our view of how we are supposed to act in a given situation"
+],
+"a": 3,
+"w": [
+"Đó là role expectations.",
+"Đó là role ambiguity.",
+"Đó là status.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Role perception: quan điểm của chính mình về cách nên hành xử trong tình huống.",
+"k": "Perception = góc nhìn của chính mình.",
+"st": "r",
+"nt": "Slide không ghi định nghĩa; dùng định nghĩa của Robbins & Judge, trùng đáp án giảng viên."
+},
+{
+"id": "C5-08",
+"ch": 5,
+"tp": "Defining and classifying groups",
+"d": 1,
+"cog": "K",
+"pg": [
+5
+],
+"src": "original",
+"q": "A group is best defined as:",
+"ty": "mcq",
+"o": [
+"Any collection of individuals who happen to be in the same place at the same time, even without contact",
+"Two or more teams that share a superordinate goal",
+"Two or more individuals, interacting and interdependent, who come together to achieve particular objectives",
+"A set of expected behavior patterns for a position in a social unit"
+],
+"a": 2,
+"w": [
+"Thiếu tương tác, phụ thuộc và mục tiêu chung.",
+"Đó là multiteam system.",
+"Đúng – xem phần Giải thích.",
+"Đó là role."
+],
+"e": "Ba yếu tố: ≥2 người, tương tác & phụ thuộc, cùng đạt mục tiêu.",
+"k": "Group = interacting + interdependent + objectives.",
+"st": "v"
+},
+{
+"id": "C5-09",
+"ch": 5,
+"tp": "Defining and classifying groups",
+"d": 2,
+"cog": "P",
+"pg": [
+6
+],
+"src": "original",
+"q": "This is:",
+"sc": "Several employees from different departments meet every Friday to play badminton because they enjoy each other's company.",
+"ty": "mcq",
+"o": [
+"A formal group",
+"An informal group",
+"A self-managed work team",
+"A problem-solving team"
+],
+"a": 1,
+"w": [
+"Không do cơ cấu tổ chức chỉ định.",
+"Đúng – xem phần Giải thích.",
+"Self-managed team làm công việc liên quan và tự giám sát.",
+"Problem-solving team cùng phòng, họp để cải thiện chất lượng/hiệu suất."
+],
+"e": "Informal group xuất hiện do nhu cầu giao tiếp xã hội.",
+"k": "Formal = tổ chức lập; Informal = tự phát.",
+"st": "v"
+},
+{
+"id": "C5-10",
+"ch": 5,
+"tp": "Social identity and groups",
+"d": 3,
+"cog": "P",
+"pg": [
+7
+],
+"src": "original",
+"q": "Which theory explains this best?",
+"sc": "After his department loses an internal competition, Khôi feels personally discouraged even though he did not take part.",
+"ty": "mcq",
+"o": [
+"Social loafing",
+"Cognitive evaluation theory",
+"Equity theory",
+"Social identity theory"
+],
+"a": 3,
+"w": [
+"Không nói về giảm nỗ lực.",
+"Nói về phần thưởng ngoại lai và hứng thú nội tại.",
+"Nói về so sánh công bằng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Self-esteem gắn với những gì xảy ra cho nhóm → phản ứng cảm xúc.",
+"k": "Social identity: nhóm thắng/thua = mình vui/buồn.",
+"st": "v"
+},
+{
+"id": "C5-11",
+"ch": 5,
+"tp": "Group properties",
+"d": 2,
+"cog": "P",
+"pg": [
+8
+],
+"src": "original",
+"q": "Which of the following is NOT one of the six group properties listed in the chapter?",
+"ty": "mcq",
+"o": [
+"Status",
+"Cohesiveness",
+"Diversity",
+"Span of control"
+],
+"a": 3,
+"w": [
+"Là một thuộc tính nhóm.",
+"Là một thuộc tính nhóm.",
+"Là một thuộc tính nhóm.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Sáu thuộc tính: roles, norms, status, size, cohesiveness, diversity.",
+"k": "6 group properties.",
+"st": "v"
+},
+{
+"id": "C5-12",
+"ch": 5,
+"tp": "Roles",
+"d": 2,
+"cog": "P",
+"pg": [
+11
+],
+"src": "original",
+"q": "She is experiencing:",
+"sc": "A new hire does not know what her duties are or how her performance will be judged.",
+"ty": "mcq",
+"o": [
+"Role conflict",
+"Role ambiguity",
+"Groupthink",
+"Social loafing"
+],
+"a": 1,
+"w": [
+"Conflict là tuân thủ yêu cầu này làm khó yêu cầu khác.",
+"Đúng – xem phần Giải thích.",
+"Là áp lực đồng thuận.",
+"Là giảm nỗ lực khi làm tập thể."
+],
+"e": "Role ambiguity: thiếu thông tin để làm tốt hoặc tiêu chí đánh giá không rõ.",
+"k": "Không rõ → ambiguity; Mâu thuẫn → conflict.",
+"st": "v"
+},
+{
+"id": "C5-13",
+"ch": 5,
+"tp": "Roles",
+"d": 3,
+"cog": "P",
+"pg": [
+11
+],
+"src": "original",
+"q": "This is:",
+"sc": "Nam is asked by his manager to work late tonight to finish a report, while his role as a father requires him to pick up his child at 5 p.m.",
+"ty": "mcq",
+"o": [
+"Role ambiguity",
+"Status incongruence",
+"Role perception",
+"Role conflict"
+],
+"a": 3,
+"w": [
+"Cả hai yêu cầu đều rõ ràng.",
+"Không liên quan thứ bậc.",
+"Là cách nhìn về cách nên hành xử, không phải tình huống mâu thuẫn.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Tuân thủ yêu cầu của vai này khiến khó tuân thủ vai kia.",
+"k": "Hai vai kéo hai hướng → role conflict.",
+"st": "v"
+},
+{
+"id": "C5-14",
+"ch": 5,
+"tp": "Norms and conformity",
+"d": 2,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "The adjustment of one's behavior to align with the norms of the group is called:",
+"ty": "mcq",
+"o": [
+"Conformity",
+"Cooptation",
+"Cohesiveness",
+"Compromise"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Chiến thuật vượt qua kháng cự thay đổi.",
+"Mức gắn kết và muốn ở lại nhóm.",
+"Phong cách xử lý xung đột."
+],
+"e": "Conformity = tuân theo chuẩn mực; nghiên cứu Solomon Asch minh họa áp lực này.",
+"k": "Asch → conformity.",
+"st": "v"
+},
+{
+"id": "C5-15",
+"ch": 5,
+"tp": "Norms and conformity",
+"d": 3,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "Reference groups are best described as:",
+"ty": "mcq",
+"o": [
+"Any group formally listed in the organization chart",
+"Groups that employees use only for comparing their salaries and rewards, as in equity theory",
+"Groups that reject all members' individual opinions",
+"Important groups that individuals belong or hope to belong to, whose norms they are likely to follow"
+],
+"a": 3,
+"w": [
+"Đó là formal group.",
+"Referent trong equity khác khái niệm này.",
+"Không phải định nghĩa.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Ta có xu hướng tuân theo chuẩn mực của nhóm quan trọng mà ta thuộc hoặc muốn thuộc.",
+"k": "Reference group ↔ conformity mạnh.",
+"st": "v"
+},
+{
+"id": "C5-16",
+"ch": 5,
+"tp": "Status",
+"d": 1,
+"cog": "K",
+"pg": [
+14
+],
+"src": "original",
+"q": "Status is:",
+"ty": "mcq",
+"o": [
+"The degree to which members are attracted to each other",
+"A set of behavior patterns expected of anyone who holds a given position",
+"A socially defined position or rank given to groups or members by others",
+"Standards of behavior shared by group members"
+],
+"a": 2,
+"w": [
+"Đó là cohesiveness.",
+"Đó là role.",
+"Đúng – xem phần Giải thích.",
+"Đó là norms."
+],
+"e": "Status là thứ bậc do người khác gán; là động lực quan trọng.",
+"k": "Norms ≠ Status: chuẩn mực vs thứ bậc.",
+"st": "v"
+},
+{
+"id": "C5-17",
+"ch": 5,
+"tp": "Status",
+"d": 2,
+"cog": "P",
+"pg": [
+15
+],
+"src": "original",
+"q": "Which is NOT one of the three sources of status in the chapter?",
+"ty": "mcq",
+"o": [
+"An individual's personal characteristics",
+"The number of norms a person follows",
+"A person's ability to contribute to group goals",
+"The power a person wields over others"
+],
+"a": 1,
+"w": [
+"Là một nguồn status.",
+"Đúng – xem phần Giải thích.",
+"Là một nguồn status.",
+"Là một nguồn status."
+],
+"e": "Ba nguồn: power over others, ability to contribute, personal characteristics.",
+"k": "3 nguồn status.",
+"st": "v"
+},
+{
+"id": "C5-18",
+"ch": 5,
+"tp": "Size and social loafing",
+"d": 3,
+"cog": "P",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which action would most directly help?",
+"sc": "A tutoring center wants to reduce social loafing in group projects.",
+"ty": "mcq",
+"o": [
+"Make each member's contribution identifiable and evaluated",
+"Grade only the group result and never individuals",
+"Increase the group to fifteen members",
+"Remove all specific goals to lower pressure"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không nhận diện được đóng góp → loafing tăng.",
+"Nhóm càng lớn càng dễ loafing.",
+"Mục tiêu cụ thể giúp giảm loafing."
+],
+"e": "Loafing giảm khi đóng góp cá nhân được nhìn thấy, mục tiêu rõ, nhóm vừa đủ.",
+"k": "Làm đóng góp cá nhân nhìn thấy được.",
+"st": "r",
+"nt": "Slide chỉ đặt câu hỏi “How to prevent social loafing?”; biện pháp theo Robbins & Judge."
+},
+{
+"id": "C5-19",
+"ch": 5,
+"tp": "Cohesiveness",
+"d": 1,
+"cog": "K",
+"pg": [
+19
+],
+"src": "original",
+"q": "Cohesiveness is the degree to which group members:",
+"ty": "mcq",
+"o": [
+"Share the same job title and salary level",
+"Follow the same formal rules that are written by the organization",
+"Are attracted to each other and motivated to stay in the group",
+"Differ from one another in age and culture"
+],
+"a": 2,
+"w": [
+"Không liên quan định nghĩa.",
+"Đó là chính thức hóa.",
+"Đúng – xem phần Giải thích.",
+"Đó là diversity."
+],
+"e": "Cohesiveness = hút nhau + muốn ở lại nhóm.",
+"k": "Cohesiveness = gắn kết.",
+"st": "v"
+},
+{
+"id": "C5-20",
+"ch": 5,
+"tp": "Cohesiveness",
+"d": 2,
+"cog": "P",
+"pg": [
+20
+],
+"src": "original",
+"q": "Which action would LEAST likely increase group cohesiveness?",
+"ty": "mcq",
+"o": [
+"Stimulating competition with other groups",
+"Giving rewards only to individual members who compete with each other",
+"Making the group smaller",
+"Increasing the amount of time that members spend together"
+],
+"a": 1,
+"w": [
+"Được liệt kê.",
+"Đúng – xem phần Giải thích.",
+"Được liệt kê là cách tăng cohesiveness.",
+"Được liệt kê."
+],
+"e": "Slide: thưởng cho NHÓM thay vì cá nhân để tăng gắn kết.",
+"k": "Cạnh tranh với nhóm khác tăng; cạnh tranh nội bộ giảm.",
+"st": "v"
+},
+{
+"id": "C5-21",
+"ch": 5,
+"tp": "Cohesiveness",
+"d": 3,
+"cog": "N",
+"pg": [
+20
+],
+"src": "original",
+"q": "A manager wants a more cohesive team. Which combination follows the chapter's advice?",
+"ty": "mcq",
+"o": [
+"A much larger group and more individual bonuses",
+"Less time together and no shared goals",
+"Easier entry and lower group status",
+"Group-based rewards and agreement on group goals"
+],
+"a": 3,
+"w": [
+"Ngược khuyến nghị.",
+"Ngược khuyến nghị.",
+"Khuyến nghị là tăng status và độ khó gia nhập.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Các cách: nhóm nhỏ, đồng thuận mục tiêu, nhiều thời gian bên nhau, tăng status, cạnh tranh ngoài, thưởng nhóm, tách biệt vật lý.",
+"k": "7 cách tăng cohesiveness.",
+"st": "v"
+},
+{
+"id": "C5-22",
+"ch": 5,
+"tp": "Diversity",
+"d": 2,
+"cog": "U",
+"pg": [
+21
+],
+"src": "original",
+"q": "Which statement about group diversity is consistent with the chapter?",
+"ty": "mcq",
+"o": [
+"Diversity eliminates any possibility of group conflict",
+"Diversity only matters for salary decisions",
+"Diverse groups may perform better if they get past initial conflicts",
+"Diversity lowers group performance in the short term and in the long term alike"
+],
+"a": 2,
+"w": [
+"Một nhược điểm là xung đột.",
+"Không đúng.",
+"Đúng – xem phần Giải thích.",
+"Lâu dài có thể giúp cởi mở, sáng tạo."
+],
+"e": "Cons: conflict, social loafing; Pros: nếu vượt qua khác biệt, sáng tạo và giải quyết vấn đề độc đáo hơn.",
+"k": "Diversity: con dao hai lưỡi.",
+"st": "v"
+},
+{
+"id": "C5-23",
+"ch": 5,
+"tp": "Work group vs work team",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "A key difference between a work group and a work team is that in a team:",
+"ty": "mcq",
+"o": [
+"Skills are random and synergy is neutral or negative",
+"Members mainly share information and remain only individually accountable",
+"Synergy is positive and accountability is both individual and mutual",
+"There is no common performance goal at all"
+],
+"a": 2,
+"w": [
+"Đó là work group.",
+"Đó là work group.",
+"Đúng – xem phần Giải thích.",
+"Team hướng đến collective performance."
+],
+"e": "Group: goal share information, synergy neutral/negative, accountability individual, skills random. Team: collective performance, positive, individual + mutual, complementary.",
+"k": "Team: 1+1>2.",
+"st": "v"
+},
+{
+"id": "C5-24",
+"ch": 5,
+"tp": "Work group vs work team",
+"d": 3,
+"cog": "P",
+"pg": [
+22
+],
+"src": "original",
+"q": "This is best described as:",
+"sc": "Five salespeople report individual numbers in a weekly meeting and exchange market news. Each is rewarded only for his or her own sales.",
+"ty": "mcq",
+"o": [
+"A work group",
+"A self-managed team",
+"A multiteam system",
+"A work team"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không nhận trách nhiệm giám sát chung.",
+"Không có nhiều nhóm cùng mục tiêu lớn.",
+"Không có synergy, trách nhiệm chung hay kỹ năng bổ sung."
+],
+"e": "Chia sẻ thông tin, trách nhiệm cá nhân → work group.",
+"k": "Share info = group; collective performance = team.",
+"st": "v"
+},
+{
+"id": "C5-25",
+"ch": 5,
+"tp": "Group development",
+"d": 2,
+"cog": "U",
+"pg": [
+24
+],
+"src": "original",
+"q": "In which stage do members compete for status and control and argue about the direction of the group?",
+"ty": "mcq",
+"o": [
+"Storming",
+"Norming",
+"Adjourning",
+"Forming"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Norming đã hợp tác, có chuẩn mực.",
+"Giai đoạn giải tán.",
+"Forming còn dè dặt, lịch sự."
+],
+"e": "Storming = xung đột, giành ảnh hưởng.",
+"k": "Storming = “bão” tranh cãi.",
+"st": "v"
+},
+{
+"id": "C5-26",
+"ch": 5,
+"tp": "Group development",
+"d": 2,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which stage is this?",
+"sc": "After several arguments, a project team now agrees on meeting rules, and members start cooperating, although the balance is still fragile.",
+"ty": "mcq",
+"o": [
+"Forming",
+"Performing",
+"Storming",
+"Norming"
+],
+"a": 3,
+"w": [
+"Forming là làm quen.",
+"Performing đã trưởng thành và hiệu quả, không còn “tạm”.",
+"Đã qua tranh cãi, bắt đầu hợp tác.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Norming: hợp tác, cân bằng tạm thời, chuẩn mực hình thành và dẫn dắt hành vi.",
+"k": "Norms xuất hiện → Norming.",
+"st": "v"
+},
+{
+"id": "C5-27",
+"ch": 5,
+"tp": "Group development",
+"d": 3,
+"cog": "N",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which sequence of behaviors matches the stages Forming → Storming → Norming?",
+"ty": "mcq",
+"o": [
+"Competing for control → cautious courtesy → disbanding",
+"Cooperating under norms → fluid roles → cautious courtesy",
+"Cautious courtesy → competing for control → cooperating under emerging norms",
+"Fluid roles → competing for control → sharing personal information"
+],
+"a": 2,
+"w": [
+"Sai thứ tự.",
+"Courtesy phải đến đầu tiên.",
+"Đúng – xem phần Giải thích.",
+"Fluid roles là performing."
+],
+"e": "Forming: lịch sự, chia sẻ thông tin; Storming: tranh giành; Norming: hợp tác theo chuẩn.",
+"k": "Lịch sự → Tranh cãi → Hợp tác.",
+"st": "v"
+},
+{
+"id": "C5-28",
+"ch": 5,
+"tp": "Team effectiveness",
+"d": 2,
+"cog": "U",
+"pg": [
+25
+],
+"src": "original",
+"q": "In the team effectiveness model, which factor belongs to CONTEXT?",
+"ty": "mcq",
+"o": [
+"Members' personality",
+"Common purpose",
+"Team size",
+"Climate of trust"
+],
+"a": 3,
+"w": [
+"Thuộc composition.",
+"Thuộc process.",
+"Thuộc composition.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Context: adequate resources, leadership & structure, climate of trust, performance evaluation & reward.",
+"k": "Context – Composition – Process.",
+"st": "v"
+},
+{
+"id": "C5-29",
+"ch": 5,
+"tp": "Team effectiveness",
+"d": 3,
+"cog": "P",
+"pg": [
+25
+],
+"src": "original",
+"q": "Which factor belongs to the PROCESS part of the team effectiveness model?",
+"ty": "mcq",
+"o": [
+"Performance evaluation and reward system",
+"Adequate resources",
+"Team efficacy",
+"Member flexibility"
+],
+"a": 2,
+"w": [
+"Context.",
+"Context.",
+"Đúng – xem phần Giải thích.",
+"Composition."
+],
+"e": "Process: common purpose, specific goals, team efficacy, conflict levels, social loafing.",
+"k": "Process = cách nhóm vận hành.",
+"st": "v"
+},
+{
+"id": "C5-30",
+"ch": 5,
+"tp": "Types of teams",
+"d": 1,
+"cog": "K",
+"pg": [
+26
+],
+"src": "original",
+"q": "Groups of 5 to 12 employees from the same department who meet a few hours each week to improve quality and efficiency are:",
+"ty": "mcq",
+"o": [
+"Problem-solving teams",
+"Virtual teams",
+"Self-managed work teams",
+"Cross-functional teams"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Kết nối qua công nghệ.",
+"10–15 người, có trách nhiệm giám sát.",
+"Từ nhiều lĩnh vực khác nhau."
+],
+"e": "Problem-solving teams: cùng phòng, bàn cách cải thiện.",
+"k": "Problem-solving: cùng phòng, vài giờ/tuần.",
+"st": "v"
+},
+{
+"id": "C5-31",
+"ch": 5,
+"tp": "Types of teams",
+"d": 2,
+"cog": "P",
+"pg": [
+27
+],
+"src": "original",
+"q": "This is a:",
+"sc": "Employees of similar rank from marketing, finance, and engineering work together to launch a new product.",
+"ty": "mcq",
+"o": [
+"Self-managed team",
+"Cross-functional team",
+"Multiteam system",
+"Problem-solving team"
+],
+"a": 1,
+"w": [
+"Điểm nhấn là tự quản, không phải đa chức năng.",
+"Đúng – xem phần Giải thích.",
+"MTS gồm nhiều nhóm phụ thuộc nhau.",
+"Problem-solving team thuộc cùng một phòng."
+],
+"e": "Cross-functional: cùng cấp bậc, khác lĩnh vực, cùng nhiệm vụ.",
+"k": "Khác phòng, cùng cấp → cross-functional.",
+"st": "v"
+},
+{
+"id": "C5-32",
+"ch": 5,
+"tp": "Types of teams",
+"d": 2,
+"cog": "K",
+"pg": [
+27
+],
+"src": "original",
+"q": "A collection of two or more interdependent teams that share a superordinate goal is a:",
+"ty": "mcq",
+"o": [
+"Virtual team",
+"Cross-functional team",
+"Multiteam system",
+"Informal group"
+],
+"a": 2,
+"w": [
+"Đặc trưng là phân tán địa lý, dùng công nghệ.",
+"Một nhóm gồm thành viên nhiều chức năng.",
+"Đúng – xem phần Giải thích.",
+"Nhóm tự phát vì nhu cầu xã hội."
+],
+"e": "Multiteam system = “team of teams”.",
+"k": "Team of teams.",
+"st": "v"
+},
+{
+"id": "C5-33",
+"ch": 5,
+"tp": "Group decision making",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Groupthink occurs when:",
+"ty": "mcq",
+"o": [
+"Pressure for conformity stops the group from critically appraising unusual or unpopular views",
+"Members compete for status and argue about direction",
+"Members put in less effort because others will do the work",
+"Individual members pool their judgments independently before any group discussion takes place"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là storming.",
+"Đó là social loafing.",
+"Đó là nominal group technique, giúp giảm groupthink."
+],
+"e": "Groupthink: ưu tiên đồng thuận hơn đánh giá phản biện.",
+"k": "Groupthink ≠ social loafing.",
+"st": "v"
+},
+{
+"id": "C5-34",
+"ch": 5,
+"tp": "Group decision making",
+"d": 3,
+"cog": "P",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which problem is this?",
+"sc": "A highly cohesive board approves a risky plan quickly; a member with doubts stays silent to avoid spoiling the unity.",
+"ty": "mcq",
+"o": [
+"Groupthink",
+"Role ambiguity",
+"Fundamental attribution error",
+"Social loafing"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không thiếu thông tin vai trò.",
+"Là lỗi quy kết nguyên nhân hành vi.",
+"Thành viên im lặng vì áp lực đồng thuận, không phải lười."
+],
+"e": "Đoàn kết cao + áp lực tuân thủ → không phản biện.",
+"k": "Im lặng để giữ hòa khí → groupthink.",
+"st": "v"
+},
+{
+"id": "C5-35",
+"ch": 5,
+"tp": "Group decision making",
+"d": 1,
+"cog": "K",
+"pg": [
+29
+],
+"src": "original",
+"q": "Which technique encourages all alternatives while withholding any criticism?",
+"ty": "mcq",
+"o": [
+"Arbitration",
+"Interacting group",
+"Nominal group technique",
+"Brainstorming"
+],
+"a": 3,
+"w": [
+"Bên thứ ba quyết định khi tranh chấp.",
+"Nhóm thảo luận mặt đối mặt bình thường.",
+"Đánh giá, tổng hợp độc lập và có hệ thống.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Brainstorming: tạo ý tưởng, không phê bình.",
+"k": "Brainstorming = no criticism.",
+"st": "v"
+},
+{
+"id": "C5-36",
+"ch": 5,
+"tp": "Group decision making",
+"d": 3,
+"cog": "N",
+"pg": [
+29
+],
+"src": "original",
+"q": "Members meet face to face but first generate and pool their judgments independently and systematically. This is the:",
+"ty": "mcq",
+"o": [
+"Brainstorming",
+"Nominal group technique",
+"Interacting group",
+"Virtual team"
+],
+"a": 1,
+"w": [
+"Brainstorming phát ý tưởng tự do, tương tác ngay.",
+"Đúng – xem phần Giải thích.",
+"Tương tác trực tiếp từ đầu.",
+"Không mặt đối mặt."
+],
+"e": "NGT: gặp mặt nhưng phán đoán độc lập, có hệ thống → giảm áp lực tuân thủ.",
+"k": "NGT: cùng phòng, nghĩ riêng.",
+"st": "v"
+},
+{
+"id": "C5-37",
+"ch": 5,
+"tp": "Team players",
+"d": 1,
+"cog": "K",
+"pg": [
+30
+],
+"src": "original",
+"q": "According to the chapter, organizations can turn individuals into team players through:",
+"ty": "mcq",
+"o": [
+"Selecting, training, and rewarding",
+"Forming, storming, and norming",
+"Planning, leading, and controlling",
+"Filtering, encoding, and decoding"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là giai đoạn phát triển nhóm.",
+"Đó là chức năng quản trị.",
+"Đó là giao tiếp."
+],
+"e": "Tuyển người biết làm nhóm, đào tạo kỹ năng, thưởng hành vi hợp tác.",
+"k": "Select – Train – Reward.",
+"st": "v"
+},
+{
+"id": "C5-38",
+"ch": 5,
+"tp": "Group properties",
+"d": 3,
+"cog": "N",
+"pg": [
+12,
+14
+],
+"src": "original",
+"q": "Which pair is correctly distinguished?",
+"ty": "mcq",
+"o": [
+"Norms are shared behavioral standards; status is a socially defined rank",
+"Norms are ranks given by others; status is a shared behavior standard",
+"Norms describe group size; status describes group diversity",
+"Norms apply to one position only; status is attraction to the group"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đảo ngược.",
+"Không đúng.",
+"Norms là chuẩn chung; sức hút là cohesiveness."
+],
+"e": "Câu phân biệt hay gặp trong đề: Norms vs Status.",
+"k": "Norms = hành vi nên làm; Status = vị thế.",
+"st": "v"
+},
+{
+"id": "C5-39",
+"ch": 5,
+"tp": "Social loafing",
+"d": 3,
+"cog": "N",
+"pg": [
+18,
+28
+],
+"src": "original",
+"q": "Which statement correctly distinguishes social loafing from groupthink?",
+"ty": "mcq",
+"o": [
+"Social loafing reduces conflict; groupthink reduces individual effort",
+"Groupthink happens only in virtual teams; loafing only in formal groups",
+"Social loafing reduces individual effort; groupthink reduces critical evaluation",
+"Both terms mean members refuse to join any group"
+],
+"a": 2,
+"w": [
+"Sai bản chất.",
+"Cả hai có thể xảy ra ở nhiều loại nhóm.",
+"Đúng – xem phần Giải thích.",
+"Không đúng."
+],
+"e": "Loafing: vấn đề NỖ LỰC (1+1<2). Groupthink: vấn đề CHẤT LƯỢNG QUYẾT ĐỊNH do áp lực đồng thuận.",
+"k": "Effort vs critical thinking.",
+"st": "v"
+},
+{
+"id": "C5-40",
+"ch": 5,
+"tp": "Roles",
+"d": 3,
+"cog": "P",
+"pg": [
+10
+],
+"src": "original",
+"q": "These unwritten mutual expectations form:",
+"sc": "Beyond the written contract on salary and hours, an employee expects fair treatment and development opportunities, and the employer expects loyalty.",
+"ty": "mcq",
+"o": [
+"An economic contract",
+"A psychological contract",
+"A role perception",
+"A group norm"
+],
+"a": 1,
+"w": [
+"Economic contract là thỏa thuận vật chất như lương, giờ làm.",
+"Đúng – xem phần Giải thích.",
+"Là cách nhìn của cá nhân về vai trò, không phải kỳ vọng hai chiều.",
+"Chuẩn mực chung trong nhóm, không phải giữa nhân viên và tổ chức."
+],
+"e": "Psychological contract: kỳ vọng ngầm giữa nhân viên và tổ chức.",
+"k": "Psychological = ngầm hiểu; Economic = vật chất.",
+"st": "r",
+"nt": "Slide chỉ nêu cặp “psychological contract vs economic contract”; giải nghĩa theo lý thuyết chuẩn."
+},
+{
+"id": "C5-S1",
+"ch": 5,
+"tp": "Group development",
+"d": 2,
+"cog": "U",
+"pg": [
+24
+],
+"src": "original",
+"q": "Describe the five stages of group development and the typical behavior in each.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Forming: courtesy, caution, sharing information",
+"Storming: competition for status/control, arguments about direction",
+"Norming: cooperation, tentative balance, norms emerge",
+"Performing: maturity, fluid roles, efficient task work",
+"Adjourning: disbanding"
+],
+"model": "Forming – members get to know each other with cautious, polite interaction.\nStorming – they compete for status and argue about direction.\nNorming – they start cooperating and norms emerge to guide behavior.\nPerforming – the group is mature and fully functional and handles complex tasks efficiently.\nAdjourning – the group finishes its work and disbands.",
+"rubric": [
+"Đúng tên và thứ tự 5 giai đoạn (5 điểm)",
+"Mô tả hành vi đặc trưng mỗi giai đoạn (5 điểm)"
+],
+"mist": [
+"Đảo Storming với Norming",
+"Quên Adjourning"
+],
+"e": "",
+"k": "Forming → Storming → Norming → Performing → Adjourning.",
+"st": "v"
+},
+{
+"id": "C5-S2",
+"ch": 5,
+"tp": "Social loafing",
+"d": 3,
+"cog": "P",
+"pg": [
+18,
+20,
+30
+],
+"src": "original",
+"q": "Identify the problem, explain why it happens, and propose two solutions.",
+"sc": "In a five-member marketing assignment, two members rarely contribute, yet everyone receives the same grade, and the others start to lose motivation.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Social loafing",
+"Cause: individual effort not identifiable; shared reward",
+"Solutions: individual accountability/peer assessment, clear roles and specific goals, smaller group"
+],
+"model": "This is social loafing: people expend less effort in a group than alone (1+1<2).\nIt happens because individual contributions are hidden and the reward is identical for all.\nSolutions: assign clear individual tasks with deadlines and combine group grades with peer or individual assessment; set specific goals and keep the group small.",
+"rubric": [
+"Gọi đúng tên và định nghĩa (3 điểm)",
+"Giải thích nguyên nhân gắn tình huống (3 điểm)",
+"Hai giải pháp cụ thể (4 điểm)"
+],
+"mist": [
+"Gọi là groupthink",
+"Giải pháp chung chung “làm việc tích cực hơn”"
+],
+"e": "",
+"k": "Loafing: nhận diện đóng góp + trách nhiệm cá nhân.",
+"st": "v"
+},
+{
+"id": "C5-S3",
+"ch": 5,
+"tp": "Work group vs work team",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "Differentiate a work group from a work team in terms of goal, synergy, accountability, and skills.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Goal: share information vs collective performance",
+"Synergy: neutral (sometimes negative) vs positive",
+"Accountability: individual vs individual and mutual",
+"Skills: random and varied vs complementary"
+],
+"model": "A work group mainly shares information, has neutral or negative synergy, individual accountability and random skills.\nA work team aims at collective performance, creates positive synergy, has both individual and mutual accountability and complementary skills.",
+"rubric": [
+"Đúng 4 tiêu chí (8 điểm)",
+"Có ví dụ minh họa (2 điểm)"
+],
+"mist": [
+"Cho rằng mọi group đều là team",
+"Đảo tiêu chí accountability"
+],
+"e": "",
+"k": "4 tiêu chí: goal – synergy – accountability – skills.",
+"st": "v"
+}
+]

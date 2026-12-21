@@ -1,0 +1,1292 @@
+[
+{
+"id": "C7-01",
+"ch": 7,
+"tp": "Creating and sustaining culture",
+"d": 1,
+"cog": "K",
+"pg": [
+22
+],
+"src": "lecturer",
+"ln": 8,
+"q": "The ultimate source of an organization's culture is ______.",
+"ty": "mcq",
+"o": [
+"Its newest employees",
+"Its customers",
+"Its competitors",
+"Its founders"
+],
+"a": 3,
+"w": [
+"Người mới học văn hóa qua socialization chứ không tạo ra nguồn gốc.",
+"Khách hàng ảnh hưởng nhưng không phải nguồn gốc cuối cùng.",
+"Cạnh tranh là lực thúc đẩy thay đổi.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Founders là nguồn gốc tối hậu; sau đó là top managers.",
+"k": "Founders → selection → top management & socialization → culture.",
+"st": "v"
+},
+{
+"id": "C7-02",
+"ch": 7,
+"tp": "Organizational culture definition",
+"d": 1,
+"cog": "K",
+"pg": [
+4
+],
+"src": "original",
+"q": "Organizational culture is:",
+"ty": "mcq",
+"o": [
+"An unpleasant psychological response to pressure",
+"A system of shared meaning held by members that distinguishes the organization from others",
+"A process that adapts newly hired employees to the ways of the organization",
+"The formal chart showing reporting relationships"
+],
+"a": 1,
+"w": [
+"Đó là stress.",
+"Đúng – xem phần Giải thích.",
+"Đó là socialization.",
+"Đó là cơ cấu tổ chức."
+],
+"e": "Shared meaning + phân biệt tổ chức này với tổ chức khác.",
+"k": "Culture = shared meaning.",
+"st": "v"
+},
+{
+"id": "C7-03",
+"ch": 7,
+"tp": "Seven characteristics",
+"d": 2,
+"cog": "P",
+"pg": [
+4
+],
+"src": "original",
+"q": "Which is NOT one of the seven primary characteristics of organizational culture listed in the chapter?",
+"ty": "mcq",
+"o": [
+"Innovation and risk taking",
+"Span of control",
+"Attention to detail",
+"Stability"
+],
+"a": 1,
+"w": [
+"Là một đặc điểm.",
+"Đúng – xem phần Giải thích.",
+"Là một đặc điểm.",
+"Là một đặc điểm."
+],
+"e": "Innovation & risk taking, attention to detail, outcome, people, team, aggressiveness, stability.",
+"k": "7 characteristics.",
+"st": "v"
+},
+{
+"id": "C7-04",
+"ch": 7,
+"tp": "Seven characteristics",
+"d": 3,
+"cog": "N",
+"pg": [
+5,
+6
+],
+"src": "original",
+"q": "Which description of its culture is most accurate?",
+"sc": "A firm documents every decision, penalizes failed projects, enforces many rules, and follows \"If it ain't broke, don't fix it.\"",
+"ty": "mcq",
+"o": [
+"Low attention to detail and very few rules",
+"High team orientation combined with high employee autonomy",
+"Low innovation and risk taking, with a strong emphasis on stability",
+"High innovation and risk taking, with loose supervision"
+],
+"a": 2,
+"w": [
+"Ngược lại: nhiều quy tắc, tài liệu chi tiết.",
+"Công việc thiết kế theo cá nhân, giám sát chặt.",
+"Đúng – xem phần Giải thích.",
+"Đó là tổ chức B."
+],
+"e": "Đây là Organization A: bảo thủ, giữ nguyên trạng.",
+"k": "Tổ chức A vs B trên slide.",
+"st": "v"
+},
+{
+"id": "C7-05",
+"ch": 7,
+"tp": "Layers of culture",
+"d": 1,
+"cog": "K",
+"pg": [
+7,
+8
+],
+"src": "original",
+"q": "According to Schein, the three layers of organizational culture are:",
+"ty": "mcq",
+"o": [
+"Unfreezing, movement, and refreezing",
+"Stories, rituals, and coercion",
+"Forming, storming, and norming",
+"Artifacts, espoused values, and basic assumptions"
+],
+"a": 3,
+"w": [
+"Đó là mô hình Lewin.",
+"Stories và rituals là cách truyền văn hóa; coercion là chiến thuật đối phó kháng cự.",
+"Đó là phát triển nhóm.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Schein: artifacts (thấy được) → espoused values → basic assumptions (ngầm định).",
+"k": "Tảng băng 3 tầng.",
+"st": "v"
+},
+{
+"id": "C7-06",
+"ch": 7,
+"tp": "Layers of culture",
+"d": 2,
+"cog": "P",
+"pg": [
+7,
+8
+],
+"src": "original",
+"q": "These are examples of:",
+"sc": "Visitors immediately notice the open-plan office, company uniforms, and a large logo wall.",
+"ty": "mcq",
+"o": [
+"Basic assumptions",
+"Subcultures",
+"Artifacts",
+"Espoused values"
+],
+"a": 2,
+"w": [
+"Là niềm tin ngầm, không nhìn thấy.",
+"Là văn hóa con theo bộ phận/địa lý.",
+"Đúng – xem phần Giải thích.",
+"Là giá trị được tuyên bố."
+],
+"e": "Artifacts = things you can see and touch.",
+"k": "Thấy được → artifacts.",
+"st": "v"
+},
+{
+"id": "C7-07",
+"ch": 7,
+"tp": "Layers of culture",
+"d": 3,
+"cog": "N",
+"pg": [
+7,
+8
+],
+"src": "original",
+"q": "Which layer of Schein's model is the deepest and hardest to observe?",
+"ty": "mcq",
+"o": [
+"Symbols",
+"Artifacts",
+"Espoused values",
+"Basic assumptions"
+],
+"a": 3,
+"w": [
+"Symbols thuộc artifacts/cách truyền văn hóa.",
+"Lớp ngoài cùng, dễ thấy nhất.",
+"Được nói ra, ở giữa.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Basic assumptions: underlying core beliefs.",
+"k": "Sâu nhất = assumptions.",
+"st": "v"
+},
+{
+"id": "C7-08",
+"ch": 7,
+"tp": "Layers of culture",
+"d": 2,
+"cog": "P",
+"pg": [
+7
+],
+"src": "original",
+"q": "This statement is mainly an example of:",
+"sc": "A company's website states that \"integrity and customer care come first.\"",
+"ty": "mcq",
+"o": [
+"Artifacts only",
+"Individual-organization fit",
+"Basic assumptions",
+"Espoused values"
+],
+"a": 3,
+"w": [
+"Nội dung là giá trị được tuyên bố.",
+"Là mức phù hợp của cá nhân với văn hóa.",
+"Assumptions là niềm tin ngầm, không cần tuyên bố.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Espoused values: điều tổ chức nói là mình coi trọng.",
+"k": "Tuyên bố giá trị → espoused values.",
+"st": "r",
+"nt": "Bản thân trang web cũng là một artifact; câu hỏi tập trung vào NỘI DUNG tuyên bố giá trị."
+},
+{
+"id": "C7-09",
+"ch": 7,
+"tp": "Dominant culture and subcultures",
+"d": 1,
+"cog": "K",
+"pg": [
+14
+],
+"src": "original",
+"q": "A culture that expresses the core values shared by a majority of the organization's members is the:",
+"ty": "mcq",
+"o": [
+"Weak culture",
+"Dominant culture",
+"Subculture",
+"Counterculture of new hires"
+],
+"a": 1,
+"w": [
+"Giá trị ít được chia sẻ.",
+"Đúng – xem phần Giải thích.",
+"Văn hóa nhỏ theo phòng ban/địa lý.",
+"Không được nêu."
+],
+"e": "Dominant culture = core values của đa số.",
+"k": "Dominant vs subculture.",
+"st": "v"
+},
+{
+"id": "C7-10",
+"ch": 7,
+"tp": "Dominant culture and subcultures",
+"d": 2,
+"cog": "P",
+"pg": [
+14
+],
+"src": "original",
+"q": "This is an example of:",
+"sc": "The R&D department has developed its own habits and jargon on top of the company's core values.",
+"ty": "mcq",
+"o": [
+"A subculture",
+"Socialization failure",
+"A dominant culture",
+"A weak culture"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không nói về quá trình hội nhập thất bại.",
+"Dominant là của toàn tổ chức/đa số.",
+"Có văn hóa con không đồng nghĩa văn hóa yếu."
+],
+"e": "Subcultures: mini-cultures theo bộ phận, địa lý.",
+"k": "Theo phòng ban → subculture.",
+"st": "v"
+},
+{
+"id": "C7-11",
+"ch": 7,
+"tp": "Strong vs weak culture",
+"d": 2,
+"cog": "U",
+"pg": [
+15
+],
+"src": "original",
+"q": "Which is a likely effect of a STRONG culture?",
+"ty": "mcq",
+"o": [
+"Lower employee turnover",
+"Little influence on member behavior",
+"Core values that few members share",
+"A greater need for formal rules"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Ngược lại.",
+"Đó là văn hóa yếu.",
+"Văn hóa mạnh làm giảm nhu cầu formalization."
+],
+"e": "Strong culture: ảnh hưởng hành vi mạnh, turnover thấp, ít cần formalization.",
+"k": "Strong = intensely held + widely shared.",
+"st": "v"
+},
+{
+"id": "C7-12",
+"ch": 7,
+"tp": "Strong vs weak culture",
+"d": 3,
+"cog": "N",
+"pg": [
+15
+],
+"src": "original",
+"q": "Why can a strong culture reduce the need for formalization?",
+"ty": "mcq",
+"o": [
+"Strong cultures eliminate all subcultures and conflict",
+"Shared, intensely held values guide behavior without many written rules",
+"Strong cultures pay higher salaries to replace rules",
+"Strong cultures forbid employees from making decisions on their own"
+],
+"a": 1,
+"w": [
+"Không bảo đảm.",
+"Đúng – xem phần Giải thích.",
+"Không liên quan.",
+"Không đúng."
+],
+"e": "Giá trị chung thay thế quy tắc trong việc định hướng hành vi.",
+"k": "Văn hóa mạnh ≈ quy tắc ngầm.",
+"st": "v"
+},
+{
+"id": "C7-13",
+"ch": 7,
+"tp": "Individual-organization fit",
+"d": 1,
+"cog": "K",
+"pg": [
+18
+],
+"src": "original",
+"q": "Individual–organization fit refers to whether:",
+"ty": "mcq",
+"o": [
+"A job's tasks are formalized and structured",
+"A person's salary and benefits match the current market average",
+"A person's attitudes and behavior are compatible with the culture",
+"A leader's style matches follower readiness"
+],
+"a": 2,
+"w": [
+"Đó là task structure.",
+"Không phải fit.",
+"Đúng – xem phần Giải thích.",
+"Đó là situational leadership."
+],
+"e": "Fit ảnh hưởng ai được tuyển, đánh giá tốt, thăng chức.",
+"k": "P-O fit.",
+"st": "v"
+},
+{
+"id": "C7-14",
+"ch": 7,
+"tp": "Socialization",
+"d": 1,
+"cog": "K",
+"pg": [
+23
+],
+"src": "original",
+"q": "Socialization is:",
+"ty": "mcq",
+"o": [
+"A process of dividing a fixed pie",
+"The perception that rewards are fair",
+"The tendency to expend less effort when working in groups",
+"A process that adapts employees to the organization's culture"
+],
+"a": 3,
+"w": [
+"Distributive bargaining.",
+"Distributive justice.",
+"Social loafing.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Socialization giúp giảm “cú sốc” khi công việc khác kỳ vọng.",
+"k": "Socialization = hội nhập.",
+"st": "v"
+},
+{
+"id": "C7-15",
+"ch": 7,
+"tp": "Learning culture",
+"d": 2,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "Culture is being transmitted mainly through:",
+"sc": "Every Friday the company holds a ceremony praising employees who helped customers.",
+"ty": "mcq",
+"o": [
+"Language",
+"Coercion",
+"Stories",
+"Rituals"
+],
+"a": 3,
+"w": [
+"Language là thuật ngữ riêng.",
+"Là chiến thuật đối phó kháng cự.",
+"Stories là câu chuyện kể lại.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Nghi lễ lặp lại thể hiện và củng cố giá trị.",
+"k": "Stories – Rituals – Symbols – Language.",
+"st": "v"
+},
+{
+"id": "C7-16",
+"ch": 7,
+"tp": "Learning culture",
+"d": 2,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "This is a transmission of culture through:",
+"sc": "New staff often hear how the founder personally drove through a storm to deliver an order.",
+"ty": "mcq",
+"o": [
+"Stories",
+"Symbols",
+"Language",
+"Rituals"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Symbols là biểu tượng vật chất.",
+"Không phải thuật ngữ.",
+"Không phải nghi thức lặp lại."
+],
+"e": "Câu chuyện về founder truyền giá trị.",
+"k": "Kể chuyện → stories.",
+"st": "v"
+},
+{
+"id": "C7-17",
+"ch": 7,
+"tp": "Change",
+"d": 1,
+"cog": "K",
+"pg": [
+25
+],
+"src": "original",
+"q": "According to the chapter, change is:",
+"ty": "mcq",
+"o": [
+"The transition from one relatively stable state to another",
+"A permanent state with no stability at all",
+"Any behavior that delays implementation",
+"A process that adapts employees to the culture of a firm"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Định nghĩa có hai trạng thái tương đối ổn định.",
+"Đó là resistance to change.",
+"Đó là socialization."
+],
+"e": "Change = making things different.",
+"k": "Stable → change → stable.",
+"st": "v"
+},
+{
+"id": "C7-18",
+"ch": 7,
+"tp": "Forces for change",
+"d": 1,
+"cog": "K",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which is NOT one of the six forces for change listed in the chapter?",
+"ty": "mcq",
+"o": [
+"Organizational citizenship behavior",
+"Social trends",
+"World politics",
+"Economic shocks"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là một lực.",
+"Là một lực.",
+"Là một lực."
+],
+"e": "Nature of workforce, technology, economic shocks, competition, social trends, world politics.",
+"k": "6 forces.",
+"st": "v"
+},
+{
+"id": "C7-19",
+"ch": 7,
+"tp": "Forces for change",
+"d": 2,
+"cog": "P",
+"pg": [
+32
+],
+"src": "original",
+"q": "Which force for change is this?",
+"sc": "A company redesigns its packaging because customers are increasingly concerned about the environment.",
+"ty": "mcq",
+"o": [
+"Nature of the workforce",
+"World politics",
+"Social trends",
+"Technology"
+],
+"a": 2,
+"w": [
+"Nói về thành phần lao động.",
+"Không liên quan quan hệ quốc tế.",
+"Đúng – xem phần Giải thích.",
+"Không phải do máy tính/thiết bị mới."
+],
+"e": "Social trends: tăng nhận thức môi trường, thái độ cởi mở hơn, đa nhiệm và kết nối.",
+"k": "Nhận thức môi trường → social trends.",
+"st": "v"
+},
+{
+"id": "C7-20",
+"ch": 7,
+"tp": "Forces for change",
+"d": 2,
+"cog": "P",
+"pg": [
+27,
+30
+],
+"src": "original",
+"q": "Which force is this?",
+"sc": "A global recession and a financial-sector collapse force a firm to restructure.",
+"ty": "mcq",
+"o": [
+"Economic shocks",
+"Competition",
+"Social trends",
+"Nature of the workforce"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đối thủ toàn cầu, sáp nhập.",
+"Xu hướng xã hội.",
+"Đa văn hóa, nhân khẩu học, di cư, outsourcing."
+],
+"e": "Economic shocks: thị trường nhà đất, tài chính sụp đổ, suy thoái.",
+"k": "Suy thoái → economic shock.",
+"st": "v"
+},
+{
+"id": "C7-21",
+"ch": 7,
+"tp": "Forces for change",
+"d": 3,
+"cog": "N",
+"pg": [
+27
+],
+"src": "original",
+"q": "Demographic changes, a multicultural environment, and outsourcing are examples of which force?",
+"ty": "mcq",
+"o": [
+"Competition",
+"Nature of the workforce",
+"Social trends",
+"World politics"
+],
+"a": 1,
+"w": [
+"Đối thủ, M&A.",
+"Đúng – xem phần Giải thích.",
+"Social trends: môi trường, thái độ với LGBT, đa nhiệm.",
+"Quan hệ quốc gia, hiệp định, chiến tranh."
+],
+"e": "Slide xếp các yếu tố này vào nature of the workforce.",
+"k": "Đừng nhầm workforce với social trends.",
+"st": "v"
+},
+{
+"id": "C7-22",
+"ch": 7,
+"tp": "Resistance to change",
+"d": 1,
+"cog": "K",
+"pg": [
+35
+],
+"src": "original",
+"q": "Resistance to change refers to:",
+"ty": "mcq",
+"o": [
+"The process of anchoring changes into culture",
+"The unpleasant psychological response to pressure",
+"Employee behaviors designed to discredit, delay, or prevent the implementation of change",
+"The transition of an organization from one relatively stable state to another"
+],
+"a": 2,
+"w": [
+"Thuộc refreezing.",
+"Đó là stress.",
+"Đúng – xem phần Giải thích.",
+"Đó là change."
+],
+"e": "Resistance = làm mất uy tín, trì hoãn, ngăn cản.",
+"k": "Discredit – delay – prevent.",
+"st": "v"
+},
+{
+"id": "C7-23",
+"ch": 7,
+"tp": "Overcoming resistance",
+"d": 2,
+"cog": "P",
+"pg": [
+36
+],
+"src": "original",
+"q": "Which tactic is being used?",
+"sc": "Managers invite employees to help design the new workflow before it is launched.",
+"ty": "mcq",
+"o": [
+"Coercion",
+"Manipulation",
+"Participation",
+"Selecting people who accept change"
+],
+"a": 2,
+"w": [
+"Là đe dọa, ép buộc.",
+"Là bóp méo thông tin.",
+"Đúng – xem phần Giải thích.",
+"Là tuyển chọn người cởi mở."
+],
+"e": "Cho tham gia → khó chống lại quyết định mình góp phần tạo ra.",
+"k": "Participation → commitment.",
+"st": "v"
+},
+{
+"id": "C7-24",
+"ch": 7,
+"tp": "Overcoming resistance",
+"d": 3,
+"cog": "P",
+"pg": [
+36
+],
+"src": "original",
+"q": "This tactic is:",
+"sc": "A leader of the resisting group is given a seat on the change committee mainly to win her endorsement, not for her advice.",
+"ty": "mcq",
+"o": [
+"Participation",
+"Coercion",
+"Cooptation",
+"Communication"
+],
+"a": 2,
+"w": [
+"Participation thật sự là để đóng góp vào quyết định.",
+"Không đe dọa.",
+"Đúng – xem phần Giải thích.",
+"Không chỉ là cung cấp thông tin."
+],
+"e": "Cooptation kết hợp manipulation và participation: “mua” sự ủng hộ bằng vai trò.",
+"k": "Cooptation = lôi kéo thủ lĩnh.",
+"st": "r",
+"nt": "Slide gộp “Manipulation and Cooptation” và không giải nghĩa; phân biệt theo Robbins & Judge."
+},
+{
+"id": "C7-25",
+"ch": 7,
+"tp": "Overcoming resistance",
+"d": 3,
+"cog": "N",
+"pg": [
+36
+],
+"src": "original",
+"q": "Which tactic relies on direct threats or force against those who resist?",
+"ty": "mcq",
+"o": [
+"Coercion",
+"Developing positive relationships",
+"Building support and commitment",
+"Implementing changes fairly"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Dựa trên niềm tin.",
+"Tăng cam kết cảm xúc.",
+"Là thực hiện công bằng."
+],
+"e": "Coercion: dùng đe dọa; tác dụng phụ lớn.",
+"k": "Coercion = ép buộc.",
+"st": "v"
+},
+{
+"id": "C7-26",
+"ch": 7,
+"tp": "Lewin's model",
+"d": 1,
+"cog": "K",
+"pg": [
+37
+],
+"src": "original",
+"q": "The correct sequence of Lewin's three-step change model is:",
+"ty": "mcq",
+"o": [
+"Unfreezing → refreezing → movement",
+"Movement → unfreezing → refreezing",
+"Refreezing → movement → unfreezing",
+"Unfreezing → movement → refreezing"
+],
+"a": 3,
+"w": [
+"Đóng băng lại là bước cuối.",
+"Phải phá băng trước.",
+"Ngược.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Unfreeze – Move – Refreeze.",
+"k": "3 bước Lewin.",
+"st": "v"
+},
+{
+"id": "C7-27",
+"ch": 7,
+"tp": "Lewin's model",
+"d": 2,
+"cog": "P",
+"pg": [
+37
+],
+"src": "original",
+"q": "Which Lewin stage is this?",
+"sc": "Managers anchor the new process into the culture, provide training, and celebrate successes.",
+"ty": "mcq",
+"o": [
+"Creating urgency only",
+"Refreezing",
+"Unfreezing",
+"Movement"
+],
+"a": 1,
+"w": [
+"Là bước 1 của Kotter.",
+"Đúng – xem phần Giải thích.",
+"Xác định cái cần đổi, tạo nhu cầu thay đổi, xử lý lo ngại.",
+"Truyền thông, xóa tin đồn, trao quyền, lôi kéo tham gia."
+],
+"e": "Refreezing: củng cố và duy trì thay đổi.",
+"k": "Anchor → refreeze.",
+"st": "v"
+},
+{
+"id": "C7-28",
+"ch": 7,
+"tp": "Lewin's model",
+"d": 3,
+"cog": "P",
+"pg": [
+37
+],
+"src": "original",
+"q": "Which activity belongs to the UNFREEZING stage?",
+"ty": "mcq",
+"o": [
+"Creating the need for change and addressing doubts and concerns",
+"Celebrating successes of the new system",
+"Dispelling rumors while people are carrying out the change",
+"Anchoring the changes into the culture"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Refreezing.",
+"Movement.",
+"Refreezing."
+],
+"e": "Unfreezing: xác định, được lãnh đạo ủng hộ, tạo nhu cầu, hiểu lo ngại.",
+"k": "Unfreeze = chuẩn bị tâm thế.",
+"st": "v"
+},
+{
+"id": "C7-29",
+"ch": 7,
+"tp": "Kotter's plan",
+"d": 1,
+"cog": "K",
+"pg": [
+38
+],
+"src": "original",
+"q": "What is the FIRST step of Kotter's eight-step plan?",
+"ty": "mcq",
+"o": [
+"Establish a sense of urgency",
+"Form a powerful coalition",
+"Reward short-term wins",
+"Create a new vision"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Bước 2.",
+"Bước 6.",
+"Bước 3."
+],
+"e": "Urgency → coalition → vision → communicate → empower → short-term wins → consolidate → reinforce.",
+"k": "8 bước Kotter.",
+"st": "v"
+},
+{
+"id": "C7-30",
+"ch": 7,
+"tp": "Kotter's plan",
+"d": 3,
+"cog": "N",
+"pg": [
+38
+],
+"src": "original",
+"q": "Which step comes immediately after \"Communicate the vision throughout the organization\" in Kotter's plan?",
+"ty": "mcq",
+"o": [
+"Plan for and reward short-term wins",
+"Form a coalition to lead the change",
+"Empower others to act on the vision",
+"Reinforce the changes"
+],
+"a": 2,
+"w": [
+"Bước 6, sau bước trao quyền.",
+"Bước 2, trước đó.",
+"Đúng – xem phần Giải thích.",
+"Bước 8."
+],
+"e": "Bước 4 communicate → bước 5 empower (gỡ rào cản, khuyến khích chấp nhận rủi ro).",
+"k": "4 → 5: truyền thông → trao quyền.",
+"st": "v"
+},
+{
+"id": "C7-31",
+"ch": 7,
+"tp": "Stress definition",
+"d": 1,
+"cog": "K",
+"pg": [
+39
+],
+"src": "original",
+"q": "According to the chapter, stress is:",
+"ty": "mcq",
+"o": [
+"An unpleasant psychological process that occurs in response to environmental pressures",
+"A process that begins when one party perceives harm",
+"A positive feeling that results from evaluating the characteristics of one's job",
+"A shared system of meaning among members"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là conflict.",
+"Đó là job satisfaction.",
+"Đó là culture."
+],
+"e": "Định nghĩa slide: phản ứng tâm lý khó chịu trước áp lực môi trường.",
+"k": "Stress = phản ứng với áp lực.",
+"st": "v"
+},
+{
+"id": "C7-32",
+"ch": 7,
+"tp": "Sources of stress",
+"d": 2,
+"cog": "K",
+"pg": [
+43
+],
+"src": "original",
+"q": "Which is an ORGANIZATIONAL source of stress in the chapter's model?",
+"ty": "mcq",
+"o": [
+"Family problems",
+"Role demands",
+"Economic uncertainty",
+"Technological change"
+],
+"a": 1,
+"w": [
+"Thuộc personal factors.",
+"Đúng – xem phần Giải thích.",
+"Thuộc environmental factors.",
+"Thuộc environmental factors."
+],
+"e": "Organizational: task, role, interpersonal demands.",
+"k": "3 nguồn: môi trường – tổ chức – cá nhân.",
+"st": "v"
+},
+{
+"id": "C7-33",
+"ch": 7,
+"tp": "Sources of stress",
+"d": 2,
+"cog": "P",
+"pg": [
+43
+],
+"src": "original",
+"q": "Which source of stress is this?",
+"sc": "An employee is stressed because of mortgage payments and a sick parent.",
+"ty": "mcq",
+"o": [
+"Cultural differences",
+"Personal factors",
+"Organizational factors",
+"Environmental factors"
+],
+"a": 1,
+"w": [
+"Là biến điều tiết, không phải nguồn này.",
+"Đúng – xem phần Giải thích.",
+"Yêu cầu công việc, vai trò, quan hệ.",
+"Là bất định kinh tế, chính trị, công nghệ ở tầm vĩ mô."
+],
+"e": "Personal: family problems, economic problems.",
+"k": "Chuyện nhà, tiền bạc riêng → personal.",
+"st": "v"
+},
+{
+"id": "C7-34",
+"ch": 7,
+"tp": "Consequences of stress",
+"d": 2,
+"cog": "P",
+"pg": [
+43
+],
+"src": "original",
+"q": "Which is a BEHAVIORAL symptom of stress?",
+"ty": "mcq",
+"o": [
+"Chronic health conditions",
+"Lower job satisfaction",
+"Anxiety",
+"Higher absenteeism"
+],
+"a": 3,
+"w": [
+"Physiological symptom.",
+"Psychological symptom.",
+"Psychological symptom.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Behavioral: hiệu suất giảm, vắng mặt tăng, nghỉ việc tăng.",
+"k": "Physiological – Psychological – Behavioral.",
+"st": "v"
+},
+{
+"id": "C7-35",
+"ch": 7,
+"tp": "Individual differences in stress",
+"d": 3,
+"cog": "N",
+"pg": [
+43
+],
+"src": "original",
+"q": "In the stress model, which factor is an individual difference that moderates experienced stress?",
+"ty": "mcq",
+"o": [
+"Higher turnover",
+"Political uncertainty",
+"Task demands",
+"Social support"
+],
+"a": 3,
+"w": [
+"Là hậu quả hành vi.",
+"Nguồn từ môi trường.",
+"Là nguồn stress từ tổ chức.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Individual differences: perception, job experience, social support, personality traits.",
+"k": "Biến điều tiết ≠ nguồn ≠ hậu quả.",
+"st": "v"
+},
+{
+"id": "C7-36",
+"ch": 7,
+"tp": "Stress and performance",
+"d": 2,
+"cog": "U",
+"pg": [
+44
+],
+"src": "original",
+"q": "According to the chapter's figure, the relationship between stress and job performance is:",
+"ty": "mcq",
+"o": [
+"A straight upward line, so more stress is always better",
+"A straight downward line starting at zero stress",
+"An inverted U, with the best performance at moderate stress",
+"Flat, so stress never affects performance"
+],
+"a": 2,
+"w": [
+"Stress quá cao làm giảm hiệu suất.",
+"Stress quá thấp cũng cho hiệu suất thấp.",
+"Đúng – xem phần Giải thích.",
+"Không đúng."
+],
+"e": "Inverted-U.",
+"k": "Vừa phải là tốt nhất (theo mô hình này).",
+"st": "v"
+},
+{
+"id": "C7-37",
+"ch": 7,
+"tp": "Managing stress",
+"d": 1,
+"cog": "K",
+"pg": [
+45,
+46
+],
+"src": "original",
+"q": "Which is an INDIVIDUAL approach to managing stress?",
+"ty": "mcq",
+"o": [
+"Employee sabbaticals",
+"Time-management techniques",
+"Redesigning jobs",
+"Improving organizational communication"
+],
+"a": 1,
+"w": [
+"Organizational approach.",
+"Đúng – xem phần Giải thích.",
+"Organizational approach.",
+"Organizational approach."
+],
+"e": "Individual: time management, exercise, relaxation, social support.",
+"k": "Cá nhân tự làm vs tổ chức làm.",
+"st": "v"
+},
+{
+"id": "C7-38",
+"ch": 7,
+"tp": "Managing stress",
+"d": 2,
+"cog": "P",
+"pg": [
+46
+],
+"src": "original",
+"q": "This organizational approach is:",
+"sc": "A company offers long-serving staff three months away from work to recharge.",
+"ty": "mcq",
+"o": [
+"Goal setting",
+"An employee sabbatical",
+"Flextime",
+"Relaxation technique"
+],
+"a": 1,
+"w": [
+"Đặt mục tiêu rõ.",
+"Đúng – xem phần Giải thích.",
+"Linh hoạt giờ làm.",
+"Kỹ thuật cá nhân."
+],
+"e": "Sabbatical: nghỉ dài hạn khỏi công việc.",
+"k": "Sabbatical.",
+"st": "v"
+},
+{
+"id": "C7-39",
+"ch": 7,
+"tp": "Culture and hiring",
+"d": 3,
+"cog": "P",
+"pg": [
+18,
+22
+],
+"src": "original",
+"q": "Which processes of sustaining culture is shown?",
+"sc": "A founder who values speed and experimentation personally interviews candidates and rejects those who prefer strict routines.",
+"ty": "mcq",
+"o": [
+"Coercion to overcome resistance",
+"Refreezing after a change",
+"Selection based on individual–organization fit",
+"Distributive bargaining over salary"
+],
+"a": 2,
+"w": [
+"Không nói về thay đổi.",
+"Không nói về thay đổi.",
+"Đúng – xem phần Giải thích.",
+"Không liên quan."
+],
+"e": "Founder → tiêu chí tuyển chọn → giữ văn hóa.",
+"k": "Founders → selection → socialization.",
+"st": "v"
+},
+{
+"id": "C7-40",
+"ch": 7,
+"tp": "Forces and change models",
+"d": 3,
+"cog": "N",
+"pg": [
+33,
+37,
+38
+],
+"src": "original",
+"q": "A new trade agreement between countries forces a firm to change. Which pair correctly names the force and Kotter's first response?",
+"ty": "mcq",
+"o": [
+"Social trends – create short-term wins",
+"Technology – form a coalition only at the end",
+"Competition – reinforce the changes first",
+"World politics – establish a sense of urgency"
+],
+"a": 3,
+"w": [
+"Hiệp định là world politics; short-term wins là bước 6.",
+"Sai lực và sai thứ tự.",
+"Reinforce là bước 8.",
+"Đúng – xem phần Giải thích."
+],
+"e": "World politics: relations between nations, political agreements, war, leadership change.",
+"k": "Ghép lực thay đổi với bước mô hình.",
+"st": "v"
+},
+{
+"id": "C7-S1",
+"ch": 7,
+"tp": "Layers of culture",
+"d": 2,
+"cog": "U",
+"pg": [
+7,
+8,
+24
+],
+"src": "original",
+"q": "Explain Schein's three layers of organizational culture with an example of each.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Artifacts: visible things",
+"Espoused values: stated values",
+"Basic assumptions: taken-for-granted beliefs"
+],
+"model": "Artifacts are what can be seen and touched, e.g., dress code or office layout.\nEspoused values are what the organization says it values, e.g., \"customers first\".\nBasic assumptions are deep, taken-for-granted beliefs, e.g., that employees are trustworthy.",
+"rubric": [
+"Đúng ba lớp và thứ tự nông – sâu (4 điểm)",
+"Ví dụ phù hợp cho từng lớp (6 điểm)"
+],
+"mist": [
+"Coi giá trị tuyên bố là basic assumption",
+"Ví dụ artifacts là \"niềm tin\""
+],
+"e": "",
+"k": "Tảng băng: artifacts – values – assumptions.",
+"st": "v"
+},
+{
+"id": "C7-S2",
+"ch": 7,
+"tp": "Resistance and change models",
+"d": 3,
+"cog": "P",
+"pg": [
+36,
+37,
+38
+],
+"src": "original",
+"q": "Plan the change using Lewin's model and name two tactics for overcoming resistance.",
+"sc": "A company will replace paper records with a new system. Long-serving staff say it is unnecessary and keep using paper in secret.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Unfreeze: create need, management support, address concerns",
+"Move: communicate, train, involve, empower",
+"Refreeze: anchor in culture, support, celebrate",
+"Tactics: communication, participation, support, fairness"
+],
+"model": "Unfreeze by showing why paper records cause problems, securing management support and listening to concerns.\nMove by communicating often, involving experienced staff in design and training them.\nRefreeze by making the system the standard procedure, providing support and celebrating early success.\nCommunication and participation are the most suitable tactics here; coercion should be a last resort.",
+"rubric": [
+"Đúng 3 giai đoạn kèm hành động (6 điểm)",
+"Hai chiến thuật phù hợp và lý do (4 điểm)"
+],
+"mist": [
+"Bắt đầu ngay bằng Movement",
+"Dùng cưỡng ép làm giải pháp đầu tiên"
+],
+"e": "",
+"k": "Unfreeze trước, refreeze để giữ.",
+"st": "v"
+},
+{
+"id": "C7-S3",
+"ch": 7,
+"tp": "Sources of stress",
+"d": 2,
+"cog": "P",
+"pg": [
+43,
+45,
+46
+],
+"src": "original",
+"q": "Identify the sources and consequences of stress and suggest one individual and one organizational remedy.",
+"sc": "A new call-center employee faces strict targets, unclear duties, and money problems at home, and has started missing work.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Organizational: task and role demands",
+"Personal: economic problems",
+"Consequence: behavioral (absenteeism)",
+"Remedies: individual and organizational approaches"
+],
+"model": "Organizational sources are task demands (strict targets) and role demands (unclear duties); the personal source is money problems.\nMissing work is a behavioral symptom.\nIndividually, time management or seeking social support can help; organizationally, clearer goals, training or job redesign would reduce the pressure.",
+"rubric": [
+"Phân loại đúng nguồn (4 điểm)",
+"Xác định đúng loại hậu quả (2 điểm)",
+"Một giải pháp cá nhân và một giải pháp tổ chức (4 điểm)"
+],
+"mist": [
+"Nhầm money problems là environmental",
+"Chỉ nêu giải pháp cá nhân"
+],
+"e": "",
+"k": "Nguồn → điều tiết → hậu quả.",
+"st": "v"
+}
+]

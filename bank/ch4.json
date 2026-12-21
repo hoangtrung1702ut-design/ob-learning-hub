@@ -1,0 +1,1291 @@
+[
+{
+"id": "C4-01",
+"ch": 4,
+"tp": "Response to dissatisfaction",
+"d": 1,
+"cog": "K",
+"pg": [
+10
+],
+"src": "lecturer",
+"ln": 20,
+"q": "Which response represents a passive but constructive reaction to job dissatisfaction?",
+"ty": "mcq",
+"o": [
+"Neglect",
+"Voice",
+"Loyalty",
+"Exit"
+],
+"a": 2,
+"w": [
+"Neglect là passive nhưng DESTRUCTIVE (bỏ mặc, lơ là).",
+"Voice là constructive nhưng ACTIVE (góp ý, đề xuất cải thiện).",
+"Đúng – xem phần Giải thích.",
+"Exit là active và destructive (rời đi)."
+],
+"e": "Loyalty: thụ động chờ đợi nhưng lạc quan, tin tổ chức sẽ cải thiện → passive + constructive.",
+"k": "Voice (active–constructive), Exit (active–destructive), Loyalty (passive–constructive), Neglect (passive–destructive).",
+"st": "v"
+},
+{
+"id": "C4-02",
+"ch": 4,
+"tp": "Motivation theories: Vroom",
+"d": 2,
+"cog": "U",
+"pg": [
+20
+],
+"src": "lecturer",
+"ln": 9,
+"q": "According to Vroom, employees are motivated when:",
+"ty": "mcq",
+"o": [
+"They believe rewards are guaranteed regardless of how well they perform",
+"All of their lower-level needs have been satisfied before any performance goal is assigned",
+"Their input-outcome ratio is higher than that of every coworker",
+"They believe effort will lead to performance and performance will lead to valued rewards"
+],
+"a": 3,
+"w": [
+"Không còn liên kết performance → reward (instrumentality) thì động lực giảm.",
+"Đây là logic của Maslow, không phải Vroom.",
+"Đây liên quan equity theory, không phải expectancy.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Expectancy theory: Expectancy (effort→performance) × Instrumentality (performance→reward) × Valence (giá trị của reward).",
+"k": "Vroom: E → I → V.",
+"st": "v"
+},
+{
+"id": "C4-03",
+"ch": 4,
+"tp": "Goal-setting theory",
+"d": 1,
+"cog": "K",
+"pg": [
+26
+],
+"src": "lecturer",
+"ln": 10,
+"q": "According to Goal-Setting Theory, which characteristics make goals most effective in motivating employees?",
+"ty": "mcq",
+"o": [
+"General and easy",
+"Specific and difficult",
+"Vague but challenging",
+"Easy and self-explanatory"
+],
+"a": 1,
+"w": [
+"Mục tiêu chung chung, dễ không tạo nỗ lực cao.",
+"Đúng – xem phần Giải thích.",
+"Thiếu specificity thì không biết cần làm gì.",
+"Mục tiêu dễ cho kết quả thấp hơn mục tiêu khó đã được chấp nhận."
+],
+"e": "Specific + difficult (được chấp nhận) + feedback → hiệu suất cao hơn.",
+"k": "Specific, difficult, accepted, feedback.",
+"st": "v"
+},
+{
+"id": "C4-04",
+"ch": 4,
+"tp": "Job characteristics model",
+"d": 1,
+"cog": "K",
+"pg": [
+33
+],
+"src": "lecturer",
+"ln": 11,
+"q": "According to the Job Characteristics Model, which is NOT one of the core job dimensions?",
+"ty": "mcq",
+"o": [
+"Autonomy",
+"Task identity",
+"Pay equity",
+"Skill variety"
+],
+"a": 2,
+"w": [
+"Là một trong năm core dimensions.",
+"Là một trong năm core dimensions.",
+"Đúng – xem phần Giải thích.",
+"Là một trong năm core dimensions."
+],
+"e": "Năm chiều: skill variety, task identity, task significance, autonomy, feedback. Pay equity thuộc equity theory.",
+"k": "JCM = SV, TI, TS, A, F.",
+"st": "v"
+},
+{
+"id": "C4-05",
+"ch": 4,
+"tp": "McClelland",
+"d": 1,
+"cog": "K",
+"pg": [
+19
+],
+"src": "lecturer",
+"ln": 12,
+"q": "According to McClelland, employees who have a strong desire to influence and control others are primarily motivated by which need?",
+"ty": "mcq",
+"o": [
+"Need for self-actualization",
+"Need for achievement",
+"Need for power",
+"Need for affiliation"
+],
+"a": 2,
+"w": [
+"Đây là bậc cao nhất trong Maslow, không thuộc ba nhu cầu McClelland.",
+"Achievement là muốn làm tốt, đạt chuẩn cao, hoàn thành thử thách.",
+"Đúng – xem phần Giải thích.",
+"Affiliation là muốn quan hệ thân thiện, gần gũi."
+],
+"e": "Three-needs: achievement, power, affiliation. Muốn ảnh hưởng, kiểm soát người khác → power.",
+"k": "nAch – nPow – nAff.",
+"st": "v"
+},
+{
+"id": "C4-06",
+"ch": 4,
+"tp": "Job satisfaction",
+"d": 1,
+"cog": "K",
+"pg": [
+3
+],
+"src": "original",
+"q": "Job satisfaction is best described as:",
+"ty": "mcq",
+"o": [
+"The willingness to exert persistent effort toward reaching a work goal",
+"The degree to which a person identifies with the organization",
+"The belief that the organization cares about one's well-being",
+"A positive feeling about a job resulting from an evaluation of its characteristics"
+],
+"a": 3,
+"w": [
+"Gần với motivation.",
+"Đây là organizational commitment.",
+"Đây là perceived organizational support.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Job satisfaction là thái độ tích cực về công việc từ việc đánh giá đặc điểm của nó.",
+"k": "Satisfaction = feeling từ evaluation.",
+"st": "v"
+},
+{
+"id": "C4-07",
+"ch": 4,
+"tp": "Job satisfaction",
+"d": 2,
+"cog": "U",
+"pg": [
+4
+],
+"src": "original",
+"q": "According to the chapter, how does pay relate to job satisfaction?",
+"ty": "mcq",
+"o": [
+"It is the only factor that determines satisfaction",
+"It may stop correlating once a person reaches a comfortable standard of living",
+"It always raises satisfaction in the same proportion forever",
+"It never matters to employees, whatever their income level happens to be"
+],
+"a": 1,
+"w": [
+"Có nhiều yếu tố: công việc, cấp trên, đồng nghiệp, cơ hội thăng tiến…",
+"Đúng – xem phần Giải thích.",
+"Tương quan giảm khi đã đạt mức sống thoải mái.",
+"Lương vẫn quan trọng, nhất là khi chưa đủ sống thoải mái."
+],
+"e": "“Pay – may not correlate after individual reaches a level of comfortable living”.",
+"k": "Pay quan trọng đến một ngưỡng.",
+"st": "v"
+},
+{
+"id": "C4-08",
+"ch": 4,
+"tp": "Job satisfaction",
+"d": 3,
+"cog": "K",
+"pg": [
+6
+],
+"src": "original",
+"q": "In the study by Kien et al. (2013) shown in the chapter, which factor had the largest coefficient on job satisfaction?",
+"ty": "mcq",
+"o": [
+"Training and advancement opportunities",
+"Pay",
+"Relationship with supervisor",
+"Relationship with peers"
+],
+"a": 3,
+"w": [
+"Hệ số 0.469, đứng thứ hai.",
+"Hệ số 0.219.",
+"Hệ số 0.085, thấp nhất trong các yếu tố có số.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Peers 0.601 > training & advancement 0.469 > pay 0.219 > supervisor 0.085.",
+"k": "Đồng nghiệp ảnh hưởng mạnh nhất trong nghiên cứu này.",
+"st": "v"
+},
+{
+"id": "C4-09",
+"ch": 4,
+"tp": "Job satisfaction outcomes",
+"d": 2,
+"cog": "U",
+"pg": [
+7
+],
+"src": "original",
+"q": "Which of the following is listed as an outcome of job satisfaction?",
+"ty": "mcq",
+"o": [
+"Social loafing",
+"Organizational citizenship behavior (OCB)",
+"Escalation of commitment",
+"Cognitive dissonance"
+],
+"a": 1,
+"w": [
+"Là hiện tượng giảm nỗ lực trong nhóm.",
+"Đúng – xem phần Giải thích.",
+"Là thiên lệch ra quyết định.",
+"Là bất nhất thái độ/hành vi."
+],
+"e": "Outcomes: job performance, OCB, customer satisfaction, life satisfaction.",
+"k": "Satisfaction → performance, OCB, customer & life satisfaction.",
+"st": "v"
+},
+{
+"id": "C4-10",
+"ch": 4,
+"tp": "Response to dissatisfaction",
+"d": 2,
+"cog": "P",
+"pg": [
+10
+],
+"src": "original",
+"q": "Which response to dissatisfaction is this?",
+"sc": "Instead of quitting, Hà writes a proposal to improve the shift schedule and discusses it with her manager.",
+"ty": "mcq",
+"o": [
+"Exit",
+"Neglect",
+"Loyalty",
+"Voice"
+],
+"a": 3,
+"w": [
+"Exit là tìm cách rời tổ chức.",
+"Neglect là để tình hình xấu đi (đi trễ, giảm nỗ lực).",
+"Loyalty là chờ đợi lạc quan, không chủ động đề xuất.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Chủ động và xây dựng → voice.",
+"k": "Active + constructive = Voice.",
+"st": "v"
+},
+{
+"id": "C4-11",
+"ch": 4,
+"tp": "Response to dissatisfaction",
+"d": 3,
+"cog": "N",
+"pg": [
+10,
+11
+],
+"src": "original",
+"q": "Which response is this, and how is it classified?",
+"sc": "Since being passed over for promotion, Dũng arrives late, puts in minimal effort, and lets errors slip, but has no plan to leave.",
+"ty": "mcq",
+"o": [
+"Neglect – passive and destructive",
+"Loyalty – passive and constructive",
+"Voice – active and constructive",
+"Exit – active and destructive"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Hành vi làm tổ chức xấu đi, không phải kiên nhẫn chờ cải thiện.",
+"Không có góp ý hay đề xuất.",
+"Anh ấy không rời đi."
+],
+"e": "Lơ là, giảm nỗ lực (gần với quiet quitting) → neglect.",
+"k": "Neglect: thụ động nhưng gây hại.",
+"st": "v"
+},
+{
+"id": "C4-12",
+"ch": 4,
+"tp": "Motivation definition",
+"d": 1,
+"cog": "K",
+"pg": [
+12
+],
+"src": "original",
+"q": "Motivation is the process that accounts for an individual's ____ of effort toward attaining a goal.",
+"ty": "mcq",
+"o": [
+"Intensity, direction, and persistence",
+"Ability, opportunity, and reward",
+"Skill, identity, and significance",
+"Speed, accuracy, and quality"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không phải định nghĩa motivation.",
+"Là chiều công việc trong JCM.",
+"Là chỉ số hiệu suất."
+],
+"e": "Ba yếu tố: intensity (mạnh đến đâu), direction (hướng vào đâu), persistence (bền bao lâu).",
+"k": "Intensity – Direction – Persistence.",
+"st": "v"
+},
+{
+"id": "C4-13",
+"ch": 4,
+"tp": "Maslow",
+"d": 1,
+"cog": "K",
+"pg": [
+13
+],
+"src": "original",
+"q": "In Maslow's hierarchy, which of the following are considered higher-level needs?",
+"ty": "mcq",
+"o": [
+"Belonging, esteem, and self-actualization",
+"Physiological, safety, and belonging",
+"Physiological and safety needs",
+"Safety, achievement, and power"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Belonging thuộc higher-level theo slide, hai cái kia lower.",
+"Đây là lower-level.",
+"Achievement, power thuộc McClelland."
+],
+"e": "Lower: physiological, safety. Higher: belonging, esteem, self-actualization.",
+"k": "2 lower + 3 higher.",
+"st": "v"
+},
+{
+"id": "C4-14",
+"ch": 4,
+"tp": "McGregor",
+"d": 2,
+"cog": "P",
+"pg": [
+14
+],
+"src": "original",
+"q": "Which assumption does the manager hold?",
+"sc": "A manager believes employees dislike work and must be watched closely and threatened to get results.",
+"ty": "mcq",
+"o": [
+"Goal-setting theory",
+"Equity theory",
+"Theory Y",
+"Theory X"
+],
+"a": 3,
+"w": [
+"Nói về mục tiêu cụ thể, khó.",
+"Nói về so sánh công bằng.",
+"Theory Y cho rằng nhân viên sáng tạo, thích làm việc, tự định hướng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Theory X: lười, né trách nhiệm, phải ép buộc.",
+"k": "X = xấu/ép buộc; Y = tự giác/sáng tạo.",
+"st": "v"
+},
+{
+"id": "C4-15",
+"ch": 4,
+"tp": "Herzberg",
+"d": 2,
+"cog": "U",
+"pg": [
+15
+],
+"src": "original",
+"q": "According to Herzberg, the opposite of job satisfaction is:",
+"ty": "mcq",
+"o": [
+"Inequity",
+"Neglect",
+"Job dissatisfaction",
+"No satisfaction"
+],
+"a": 3,
+"w": [
+"Thuộc equity theory.",
+"Là phản ứng với bất mãn.",
+"Herzberg cho rằng satisfaction và dissatisfaction không nằm trên cùng một thang.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Đối lập của satisfaction là no satisfaction; đối lập của dissatisfaction là no dissatisfaction.",
+"k": "Hai thang riêng biệt.",
+"st": "v"
+},
+{
+"id": "C4-16",
+"ch": 4,
+"tp": "Herzberg",
+"d": 2,
+"cog": "U",
+"pg": [
+16
+],
+"src": "original",
+"q": "Which of the following is a hygiene factor in Herzberg's theory?",
+"ty": "mcq",
+"o": [
+"The work itself",
+"Recognition",
+"Company policy",
+"Advancement"
+],
+"a": 2,
+"w": [
+"Là motivator.",
+"Là motivator.",
+"Đúng – xem phần Giải thích.",
+"Là motivator."
+],
+"e": "Hygiene: supervision, company policy, relationships, working conditions, salary, personal life, status, security. Motivators: achievement, recognition, work itself, responsibility, advancement, growth.",
+"k": "Motivators = nội dung công việc; Hygiene = môi trường.",
+"st": "v"
+},
+{
+"id": "C4-17",
+"ch": 4,
+"tp": "Herzberg",
+"d": 3,
+"cog": "P",
+"pg": [
+15,
+16
+],
+"src": "original",
+"q": "How would Herzberg explain this?",
+"sc": "A firm raises salaries and improves office air-conditioning. Complaints fall, but employees still do not seem more enthusiastic.",
+"ty": "mcq",
+"o": [
+"The changes caused negative reinforcement that lowered motivation",
+"Motivators reduced dissatisfaction, so enthusiasm should now decline",
+"Salary and office comfort are motivators that work only when they are raised very sharply",
+"Hygiene factors reduced dissatisfaction but motivators are needed to create satisfaction"
+],
+"a": 3,
+"w": [
+"Không phải khung giải thích của Herzberg.",
+"Lương, điều hòa là hygiene, không phải motivator.",
+"Herzberg xếp salary vào hygiene.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Cải thiện hygiene chỉ đưa về “no dissatisfaction”; muốn hài lòng, động lực cần motivators.",
+"k": "Hygiene ≠ motivate.",
+"st": "v"
+},
+{
+"id": "C4-18",
+"ch": 4,
+"tp": "Reinforcement theory",
+"d": 2,
+"cog": "P",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which reinforcement type is this?",
+"sc": "An employee who consistently meets deadlines no longer has to submit daily progress reports.",
+"ty": "mcq",
+"o": [
+"Punishment",
+"Negative reinforcement",
+"Extinction",
+"Positive reinforcement"
+],
+"a": 1,
+"w": [
+"Punishment nhằm giảm hành vi xấu bằng hậu quả khó chịu.",
+"Đúng – xem phần Giải thích.",
+"Extinction là ngừng củng cố để hành vi mất dần.",
+"Positive là THÊM phần thưởng; ở đây là bỏ điều khó chịu."
+],
+"e": "Gỡ bỏ điều khó chịu sau hành vi mong muốn để tăng hành vi đó → negative reinforcement.",
+"k": "Negative reinforcement ≠ punishment: vẫn TĂNG hành vi.",
+"st": "v"
+},
+{
+"id": "C4-19",
+"ch": 4,
+"tp": "Reinforcement theory",
+"d": 2,
+"cog": "P",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which is this?",
+"sc": "A manager stops reacting to an employee who interrupts meetings for attention, and the interruptions gradually disappear.",
+"ty": "mcq",
+"o": [
+"Positive reinforcement",
+"Negative reinforcement",
+"Extinction",
+"Punishment"
+],
+"a": 2,
+"w": [
+"Không thêm phần thưởng.",
+"Negative nhằm tăng hành vi mong muốn.",
+"Đúng – xem phần Giải thích.",
+"Không có hậu quả khó chịu nào được áp vào."
+],
+"e": "Bỏ đi sự củng cố (sự chú ý) đang duy trì hành vi → extinction.",
+"k": "Extinction = rút củng cố.",
+"st": "v"
+},
+{
+"id": "C4-20",
+"ch": 4,
+"tp": "Reinforcement theory",
+"d": 3,
+"cog": "N",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which pair of reinforcement types both aim to INCREASE desirable behavior?",
+"ty": "mcq",
+"o": [
+"Positive reinforcement and extinction",
+"Positive reinforcement and negative reinforcement",
+"Punishment and extinction",
+"Negative reinforcement together with punishment"
+],
+"a": 1,
+"w": [
+"Extinction loại bỏ hành vi.",
+"Đúng – xem phần Giải thích.",
+"Cả hai nhằm giảm/loại bỏ hành vi không mong muốn.",
+"Punishment làm giảm hành vi."
+],
+"e": "Reinforcement (cả positive lẫn negative) làm tăng hành vi mong muốn.",
+"k": "Bẫy chữ “negative”.",
+"st": "v"
+},
+{
+"id": "C4-21",
+"ch": 4,
+"tp": "McClelland",
+"d": 3,
+"cog": "P",
+"pg": [
+19
+],
+"src": "original",
+"q": "Which need is dominant?",
+"sc": "Quân prefers challenging but achievable targets, wants fast feedback on his own results, and likes being personally responsible.",
+"ty": "mcq",
+"o": [
+"Need for achievement",
+"Need for affiliation",
+"Need for power",
+"Need for safety"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Affiliation muốn quan hệ thân thiện.",
+"Power muốn ảnh hưởng, kiểm soát người khác.",
+"Thuộc Maslow."
+],
+"e": "Muốn thử thách, phản hồi, trách nhiệm cá nhân → nAch.",
+"k": "nAch = tự vượt chuẩn.",
+"st": "r",
+"nt": "Slide chỉ nêu tên ba nhu cầu; đặc điểm chi tiết theo Robbins & Judge."
+},
+{
+"id": "C4-22",
+"ch": 4,
+"tp": "Vroom",
+"d": 2,
+"cog": "U",
+"pg": [
+20
+],
+"src": "original",
+"q": "In expectancy theory, \"instrumentality\" refers to the belief that:",
+"ty": "mcq",
+"o": [
+"Effort will lead to good performance",
+"Performance will lead to a particular reward",
+"The reward is attractive to the individual",
+"The reward is fair compared with others"
+],
+"a": 1,
+"w": [
+"Đây là expectancy.",
+"Đúng – xem phần Giải thích.",
+"Đây là valence.",
+"Đây là equity."
+],
+"e": "Expectancy: effort→performance; Instrumentality: performance→reward; Valence: sức hấp dẫn của reward.",
+"k": "E – I – V: hai mũi tên và một giá trị.",
+"st": "v"
+},
+{
+"id": "C4-23",
+"ch": 4,
+"tp": "Vroom",
+"d": 3,
+"cog": "P",
+"pg": [
+20
+],
+"src": "original",
+"q": "Which element of expectancy theory is weak?",
+"sc": "Linh is sure she can reach the sales target and knows the bonus is paid to those who reach it, but she cares little about money and wants time off.",
+"ty": "mcq",
+"o": [
+"Instrumentality",
+"Valence",
+"Self-efficacy",
+"Expectancy"
+],
+"a": 1,
+"w": [
+"Cô biết đạt chỉ tiêu sẽ được thưởng → instrumentality cao.",
+"Đúng – xem phần Giải thích.",
+"Cô tự tin; hơn nữa self-efficacy không phải phần tử của Vroom.",
+"Cô tin mình đạt được → expectancy cao."
+],
+"e": "Phần thưởng không có giá trị với cá nhân → valence thấp.",
+"k": "Thưởng đúng thứ người ta cần.",
+"st": "v"
+},
+{
+"id": "C4-24",
+"ch": 4,
+"tp": "Self-determination theory",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "Cognitive evaluation theory proposes that:",
+"ty": "mcq",
+"o": [
+"Extrinsic rewards always increase intrinsic motivation",
+"Feedback and control have no effect on motivation",
+"Extrinsic rewards can reduce intrinsic interest in a task",
+"Intrinsic motivation depends only on salary size"
+],
+"a": 2,
+"w": [
+"Ngược lại với lý thuyết.",
+"Con người muốn cảm thấy tự kiểm soát hành động.",
+"Đúng – xem phần Giải thích.",
+"Intrinsic đến từ chính hoạt động."
+],
+"e": "Ví dụ tình nguyện viên được trả lương rồi thấy bớt vui.",
+"k": "Thưởng ngoại lai có thể “lấn át” hứng thú nội tại.",
+"st": "v"
+},
+{
+"id": "C4-25",
+"ch": 4,
+"tp": "Self-determination theory",
+"d": 2,
+"cog": "P",
+"pg": [
+23
+],
+"src": "original",
+"q": "This is an example of:",
+"sc": "A student reads economics books simply because she enjoys understanding how markets work.",
+"ty": "mcq",
+"o": [
+"External regulation",
+"Intrinsic motivation",
+"Introjected regulation",
+"Extrinsic motivation toward a grade"
+],
+"a": 1,
+"w": [
+"Do yêu cầu, thưởng phạt bên ngoài.",
+"Đúng – xem phần Giải thích.",
+"Làm để tránh tội lỗi hoặc nâng cái tôi.",
+"Cô không nhắm đến điểm."
+],
+"e": "Làm vì sự thỏa mãn vốn có của hoạt động → intrinsic.",
+"k": "Intrinsic = vì chính nó.",
+"st": "v"
+},
+{
+"id": "C4-26",
+"ch": 4,
+"tp": "Self-determination theory",
+"d": 3,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which type of regulation is this?",
+"sc": "An employee finishes reports on time mainly to avoid feeling guilty and to feel proud of himself.",
+"ty": "mcq",
+"o": [
+"Introjected regulation",
+"External regulation",
+"Identified regulation",
+"Integrated regulation"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Ép từ bên ngoài bằng thưởng/phạt.",
+"Vì coi việc đó quan trọng và tự tán thành.",
+"Hành vi hòa vào bản sắc, giá trị."
+],
+"e": "Introjected: tránh guilt/anxiety hoặc đạt ego enhancement.",
+"k": "External → Introjected → Identified → Integrated (đều extrinsic) → Intrinsic.",
+"st": "v"
+},
+{
+"id": "C4-27",
+"ch": 4,
+"tp": "Self-determination theory",
+"d": 3,
+"cog": "N",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which statement about regulation types is correct?",
+"ty": "mcq",
+"o": [
+"External regulation is driven by inherent enjoyment",
+"Introjected regulation means performing a task purely for fun",
+"Identified regulation is a form of intrinsic motivation because the person consciously values the task",
+"Integrated regulation is still extrinsic motivation even though it is fully consistent with one's identity"
+],
+"a": 3,
+"w": [
+"Đó là intrinsic regulation.",
+"Introjected là tránh tội lỗi, giữ cái tôi.",
+"Identified vẫn là extrinsic.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Theo bảng Ryan & Deci: external, introjected, identified, integrated đều là extrinsic; chỉ intrinsic regulation là intrinsic.",
+"k": "Integrated ≠ intrinsic.",
+"st": "v"
+},
+{
+"id": "C4-28",
+"ch": 4,
+"tp": "Self-concordance",
+"d": 2,
+"cog": "U",
+"pg": [
+25
+],
+"src": "original",
+"q": "Self-concordance considers how strongly:",
+"ty": "mcq",
+"o": [
+"People's reasons for pursuing goals are consistent with their interests and core values",
+"People's goals are assigned by supervisors without discussion",
+"People's salaries and bonuses are consistent with those received by their coworkers",
+"People's behavior is controlled by punishment and warnings"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không phải self-concordance.",
+"Đó là equity.",
+"Đó là external regulation."
+],
+"e": "Self-concordance: lý do theo đuổi mục tiêu phù hợp hứng thú và giá trị cốt lõi.",
+"k": "Self-concordant goals → hài lòng hơn.",
+"st": "v"
+},
+{
+"id": "C4-29",
+"ch": 4,
+"tp": "Goal-setting and self-efficacy",
+"d": 2,
+"cog": "U",
+"pg": [
+26
+],
+"src": "original",
+"q": "Self-efficacy is:",
+"ty": "mcq",
+"o": [
+"The extent to which rewards are fair across employees",
+"An individual's belief that he or she is capable of performing a task",
+"The degree to which a job requires a variety of activities",
+"A belief that performance will be rewarded"
+],
+"a": 1,
+"w": [
+"Đó là distributive justice.",
+"Đúng – xem phần Giải thích.",
+"Đó là skill variety.",
+"Đó là instrumentality."
+],
+"e": "Self-efficacy cao → kiên trì hơn với mục tiêu khó.",
+"k": "Self-efficacy = “tôi làm được”.",
+"st": "v"
+},
+{
+"id": "C4-30",
+"ch": 4,
+"tp": "MBO",
+"d": 2,
+"cog": "U",
+"pg": [
+28,
+29
+],
+"src": "original",
+"q": "Which set contains the four ingredients of Management by Objectives (MBO)?",
+"ty": "mcq",
+"o": [
+"Goal specificity, participative decision making, explicit time period, and performance feedback",
+"Forming, storming, norming, and performing",
+"Skill variety, task identity, task significance, and autonomy in the design of the job",
+"Clarity, consistency, constraints, and consequences"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là giai đoạn nhóm.",
+"Đây là JCM.",
+"Đây là situation strength."
+],
+"e": "MBO chuyển mục tiêu từ tổ chức xuống phòng ban, nhóm, cá nhân với 4 thành tố trên.",
+"k": "MBO = cascade goals + 4 ingredients.",
+"st": "v"
+},
+{
+"id": "C4-31",
+"ch": 4,
+"tp": "Equity theory",
+"d": 3,
+"cog": "P",
+"pg": [
+30,
+31
+],
+"src": "original",
+"q": "Which equity response is this?",
+"sc": "Thảo feels underpaid compared with a colleague, so she starts comparing herself with a former classmate who earns less than she does.",
+"ty": "mcq",
+"o": [
+"Choosing a different referent",
+"Leaving the field",
+"Changing outcomes",
+"Changing inputs"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Nghỉ việc.",
+"Đòi thêm lương hoặc tăng sản lượng để được trả nhiều hơn.",
+"Giảm/tăng nỗ lực bỏ ra."
+],
+"e": "Đổi đối tượng so sánh → choose a different referent.",
+"k": "6 lựa chọn khi thấy bất công.",
+"st": "v"
+},
+{
+"id": "C4-32",
+"ch": 4,
+"tp": "Equity theory",
+"d": 2,
+"cog": "P",
+"pg": [
+31
+],
+"src": "original",
+"q": "Which is NOT one of the choices an employee may make when perceiving inequity?",
+"ty": "mcq",
+"o": [
+"Distorting perceptions of self or others",
+"Leaving the field",
+"Setting a more specific and difficult goal",
+"Changing inputs"
+],
+"a": 2,
+"w": [
+"Là lựa chọn được liệt kê.",
+"Là lựa chọn được liệt kê.",
+"Đúng – xem phần Giải thích.",
+"Là một trong sáu lựa chọn."
+],
+"e": "Sáu lựa chọn: change inputs, change outcomes, distort self, distort others, different referent, leave. Goal-setting là lý thuyết khác.",
+"k": "Equity ≠ goal-setting.",
+"st": "v"
+},
+{
+"id": "C4-33",
+"ch": 4,
+"tp": "Organizational justice",
+"d": 2,
+"cog": "U",
+"pg": [
+32
+],
+"src": "original",
+"q": "Perceived fairness of the PROCESS used to determine how rewards are distributed is:",
+"ty": "mcq",
+"o": [
+"Distributive justice",
+"Informational justice",
+"Interpersonal justice",
+"Procedural justice"
+],
+"a": 3,
+"w": [
+"Công bằng về kết quả/phần được chia.",
+"Được giải thích đầy đủ, trung thực.",
+"Được đối xử tôn trọng, lịch sự.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Distributive: kết quả; procedural: quy trình; interactional (informational + interpersonal): cách đối xử.",
+"k": "Kết quả – Quy trình – Đối xử.",
+"st": "v"
+},
+{
+"id": "C4-34",
+"ch": 4,
+"tp": "Organizational justice",
+"d": 3,
+"cog": "P",
+"pg": [
+32
+],
+"src": "original",
+"q": "Which form of justice is mainly supported by the explanation?",
+"sc": "A manager denies a leave request but explains the reasons clearly and honestly.",
+"ty": "mcq",
+"o": [
+"Informational justice",
+"Extrinsic justice",
+"Distributive justice",
+"Interpersonal justice"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không tồn tại khái niệm này trong mô hình.",
+"Kết quả (từ chối) không đổi.",
+"Interpersonal nhấn vào tôn trọng, lịch sự; ở đây nhấn vào việc giải thích."
+],
+"e": "Informational justice: cung cấp lời giải thích đầy đủ, trung thực.",
+"k": "Giải thích = informational; lịch sự = interpersonal.",
+"st": "v"
+},
+{
+"id": "C4-35",
+"ch": 4,
+"tp": "Job characteristics model",
+"d": 3,
+"cog": "N",
+"pg": [
+34
+],
+"src": "original",
+"q": "In the JCM, which core dimension leads to the psychological state \"experienced responsibility for outcomes\"?",
+"ty": "mcq",
+"o": [
+"Task significance",
+"Skill variety",
+"Autonomy",
+"Feedback"
+],
+"a": 2,
+"w": [
+"Góp vào experienced meaningfulness.",
+"Góp vào experienced meaningfulness.",
+"Đúng – xem phần Giải thích.",
+"Tạo “knowledge of actual results”."
+],
+"e": "SV + TI + TS → meaningfulness; Autonomy → responsibility; Feedback → knowledge of results.",
+"k": "3 → ý nghĩa; 1 → trách nhiệm; 1 → biết kết quả.",
+"st": "v"
+},
+{
+"id": "C4-36",
+"ch": 4,
+"tp": "Job characteristics model",
+"d": 3,
+"cog": "P",
+"pg": [
+35
+],
+"src": "original",
+"q": "What does the MPS formula suggest?",
+"sc": "Job A has skill variety 6, task identity 6, task significance 6, autonomy 1, and feedback 6 on the same scale.",
+"ty": "mcq",
+"o": [
+"Autonomy is averaged with skill variety, so it hardly matters",
+"Motivating potential is high because four of the five scores are high",
+"Motivating potential is low because autonomy multiplies the other terms",
+"Feedback can be ignored because it is not part of the formula"
+],
+"a": 2,
+"w": [
+"Autonomy không nằm trong trung bình; nó là thừa số.",
+"MPS là phép NHÂN, autonomy thấp kéo tụt tất cả.",
+"Đúng – xem phần Giải thích.",
+"Feedback là thừa số trong MPS."
+],
+"e": "MPS = (SV+TI+TS)/3 × Autonomy × Feedback = 6×1×6 = 36, trong khi nếu autonomy 6 thì 216.",
+"k": "Autonomy và Feedback là thừa số.",
+"st": "v"
+},
+{
+"id": "C4-37",
+"ch": 4,
+"tp": "Job redesign",
+"d": 2,
+"cog": "P",
+"pg": [
+36
+],
+"src": "original",
+"q": "This is:",
+"sc": "A factory moves each worker to a different task every month to reduce boredom.",
+"ty": "mcq",
+"o": [
+"Relational job design",
+"Flextime",
+"Job sharing",
+"Job rotation"
+],
+"a": 3,
+"w": [
+"Thiết kế để nhân viên thấy tác động tích cực lên người khác.",
+"Linh hoạt giờ làm.",
+"Hai người chia một công việc toàn thời gian.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Job rotation: luân chuyển định kỳ giữa các nhiệm vụ.",
+"k": "Rotation = đổi việc định kỳ.",
+"st": "v"
+},
+{
+"id": "C4-38",
+"ch": 4,
+"tp": "Alternative work arrangements",
+"d": 2,
+"cog": "P",
+"pg": [
+37
+],
+"src": "original",
+"q": "Which arrangement is this?",
+"sc": "Two part-time employees together perform one full-time reception position.",
+"ty": "mcq",
+"o": [
+"Flextime",
+"Job sharing",
+"Telecommuting",
+"Job rotation"
+],
+"a": 1,
+"w": [
+"Chọn giờ vào/ra linh hoạt trong khung.",
+"Đúng – xem phần Giải thích.",
+"Làm việc từ xa.",
+"Đổi nhiệm vụ định kỳ."
+],
+"e": "Job sharing: chia sẻ một vị trí.",
+"k": "Flextime – Job sharing – Telecommuting.",
+"st": "v"
+},
+{
+"id": "C4-39",
+"ch": 4,
+"tp": "Relational job design",
+"d": 2,
+"cog": "U",
+"pg": [
+36
+],
+"src": "original",
+"q": "Relational job design aims to:",
+"ty": "mcq",
+"o": [
+"Let employees see the positive difference their work makes in others' lives",
+"Remove all contact between employees and customers",
+"Replace intrinsic motivation with fixed bonuses",
+"Increase the number of written rules that control how each task is done"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Ngược lại.",
+"Không liên quan.",
+"Không phải mục đích."
+],
+"e": "Kết nối công việc với người hưởng lợi → tăng ý nghĩa.",
+"k": "Relational = thấy tác động lên người khác.",
+"st": "v"
+},
+{
+"id": "C4-40",
+"ch": 4,
+"tp": "Implications for managers",
+"d": 3,
+"cog": "N",
+"pg": [
+38
+],
+"src": "original",
+"q": "A manager wants to apply the chapter's implications. Which action is LEAST consistent with them?",
+"ty": "mcq",
+"o": [
+"Recognizing individual differences in needs and abilities when assigning work",
+"Letting employees take part in decisions that affect them",
+"Giving identical rewards to everyone regardless of performance or preference",
+"Checking the reward system for perceived equity"
+],
+"a": 2,
+"w": [
+"Đúng với khuyến nghị.",
+"Đúng với khuyến nghị.",
+"Đúng – xem phần Giải thích.",
+"Đúng với khuyến nghị."
+],
+"e": "Khuyến nghị: recognize differences, goals & feedback, participation, link rewards to performance, check equity. Thưởng cào bằng vi phạm “link rewards to performance” và khác biệt cá nhân.",
+"k": "Thưởng gắn hiệu suất.",
+"st": "v"
+},
+{
+"id": "C4-S1",
+"ch": 4,
+"tp": "Herzberg",
+"d": 2,
+"cog": "U",
+"pg": [
+13,
+15,
+16
+],
+"src": "original",
+"q": "Compare Herzberg's motivators and hygiene factors. How does Herzberg's view of satisfaction differ from the traditional view?",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Motivators: achievement, recognition, work itself, responsibility, advancement, growth",
+"Hygiene: policy, supervision, relationships, conditions, salary, status, security",
+"Opposite of satisfaction is no satisfaction; opposite of dissatisfaction is no dissatisfaction"
+],
+"model": "Motivators are intrinsic factors linked to the work (achievement, recognition, responsibility, advancement) that create satisfaction.\nHygiene factors are contextual (policy, supervision, salary, conditions); when poor they cause dissatisfaction, and improving them only removes dissatisfaction.\nTraditionally satisfaction and dissatisfaction are opposite ends of one scale; Herzberg sees them as two separate continua.",
+"rubric": [
+"Nêu đúng ví dụ motivators và hygiene (4 điểm)",
+"Giải thích đúng tác động của mỗi nhóm (3 điểm)",
+"Nêu quan điểm hai thang riêng (3 điểm)"
+],
+"mist": [
+"Xếp salary vào motivators",
+"Cho rằng tăng lương chắc chắn tạo hài lòng"
+],
+"e": "",
+"k": "Muốn động viên phải tác động motivators.",
+"st": "v"
+},
+{
+"id": "C4-S2",
+"ch": 4,
+"tp": "Vroom",
+"d": 3,
+"cog": "P",
+"pg": [
+20
+],
+"src": "original",
+"q": "Use expectancy theory to explain the low motivation and propose improvements.",
+"sc": "A company offers a trip abroad to the top salesperson. Most staff think the target is unreachable, and last year the winner did not receive the trip as promised.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Expectancy low: target seen as unreachable",
+"Instrumentality low: promise not kept",
+"Valence: check whether the reward is valued",
+"Improvements: realistic targets/training, keep promises and clear criteria, offer valued rewards"
+],
+"model": "Expectancy is low because staff do not believe effort will lead to reaching the target.\nInstrumentality is low because past performance did not lead to the promised reward. Valence should also be checked: some may not value a trip.\nImprove by setting achievable tiered targets with training and support, stating clear reward rules and honoring them, and letting employees choose rewards they value.",
+"rubric": [
+"Phân tích đúng expectancy gắn dữ kiện (3 điểm)",
+"Phân tích đúng instrumentality gắn dữ kiện (3 điểm)",
+"Xét valence (1 điểm)",
+"Đề xuất tương ứng từng mắt xích (3 điểm)"
+],
+"mist": [
+"Chỉ đề xuất “tăng thưởng”",
+"Nhầm expectancy với instrumentality"
+],
+"e": "",
+"k": "Mỗi mắt xích yếu cần một giải pháp riêng.",
+"st": "v"
+},
+{
+"id": "C4-S3",
+"ch": 4,
+"tp": "Job characteristics model",
+"d": 3,
+"cog": "P",
+"pg": [
+33,
+34,
+35
+],
+"src": "original",
+"q": "Using the Job Characteristics Model, diagnose the job and redesign it.",
+"sc": "A data-entry clerk types one type of form all day, never sees how the data are used, must follow a fixed script, and gets no information about errors.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Low skill variety, task identity, task significance, autonomy, feedback",
+"Psychological states: meaningfulness, responsibility, knowledge of results",
+"Redesign actions tied to each dimension (rotation, whole task, user contact, discretion, error reports)"
+],
+"model": "All five dimensions are weak: repetitive work (skill variety), no whole piece of work (task identity), no visible impact (significance), a fixed script (autonomy) and no error information (feedback).\nSo meaningfulness, responsibility and knowledge of results are low, and MPS is low.\nRedesign: rotate or enlarge tasks, give ownership of a complete batch, let the clerk meet data users, allow choice of order and method, and provide regular accuracy reports.",
+"rubric": [
+"Chẩn đoán đủ năm chiều (5 điểm)",
+"Liên hệ psychological states/MPS (2 điểm)",
+"Giải pháp gắn với từng chiều (3 điểm)"
+],
+"mist": [
+"Chỉ đề xuất tăng lương",
+"Bỏ qua feedback"
+],
+"e": "",
+"k": "Chẩn đoán → gắn giải pháp cho từng chiều.",
+"st": "v"
+}
+]

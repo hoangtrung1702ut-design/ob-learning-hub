@@ -1,0 +1,428 @@
+{
+ "course": "Organizational Behavior (IM2017) – HCMUT",
+ "mock": {
+  "mcq": 40,
+  "essay": 2,
+  "time": 70,
+  "alloc": {
+   "1": 3,
+   "2": 5,
+   "3": 5,
+   "4": 7,
+   "5": 6,
+   "6.1": 5,
+   "6.2": 4,
+   "7": 5
+  }
+ },
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Introduction to OB",
+   "full": "Introduction to Organizational Behavior",
+   "file": "Chapter 1",
+   "alloc": 3,
+   "map": {
+    "topics": [
+     "Organization, management and behavior",
+     "Goals and levels of OB",
+     "Contributing disciplines",
+     "Basic OB model",
+     "Challenges in today’s workplace"
+    ],
+    "definitions": [
+     "Organization",
+     "Organizational Behavior",
+     "OCB / productivity / turnover"
+    ],
+    "models": [
+     "Basic OB model (inputs → processes → outcomes)"
+    ],
+    "classifications": [
+     "Three levels: individual, group, organization",
+     "Goals: describe, understand, predict, control"
+    ],
+    "comparisons": [
+     "Intuition vs systematic study",
+     "Inputs vs processes vs outcomes",
+     "Contributing disciplines and their level of analysis"
+    ],
+    "exam": [
+     "OB model variables",
+     "Disciplines",
+     "Levels of analysis"
+    ],
+    "lecturer": [],
+    "clarify": []
+   }
+  },
+  {
+   "n": 2,
+   "name": "Personality, Perception, Learning Style",
+   "full": "Personality, Perception and Learning Style",
+   "file": "Chapter 2",
+   "alloc": 5,
+   "map": {
+    "topics": [
+     "Personality and determinants",
+     "MBTI, Big Five, DISC, Holland",
+     "Situation strength",
+     "Perception and attribution",
+     "Perceptual biases and decision biases",
+     "Learning styles"
+    ],
+    "definitions": [
+     "Personality",
+     "Perception",
+     "Attribution"
+    ],
+    "models": [
+     "Big Five",
+     "MBTI",
+     "Holland typology",
+     "Attribution theory",
+     "Situation strength"
+    ],
+    "classifications": [
+     "Determinants: heredity, environment, situation",
+     "Attribution cues: distinctiveness, consensus, consistency"
+    ],
+    "comparisons": [
+     "MBTI vs Big Five vs DISC",
+     "Internal vs external attribution",
+     "Halo vs contrast vs stereotyping",
+     "Fundamental attribution error vs self-serving bias"
+    ],
+    "exam": [
+     "Attribution cues",
+     "Biases in scenarios",
+     "Holland fit"
+    ],
+    "lecturer": [],
+    "clarify": [
+     "Slide liệt kê ít chi tiết cho một số biases; giải nghĩa bổ sung theo lý thuyết chuẩn được ghi chú ở từng câu"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "name": "Values, Attitudes, Emotions",
+   "full": "Values, Attitudes and Cognitive Dissonance",
+   "file": "Chapter 3",
+   "alloc": 5,
+   "map": {
+    "topics": [
+     "Values and value system",
+     "Terminal vs instrumental values",
+     "Generations and cultural context",
+     "Cultural dimensions",
+     "Emotions, moods, emotional intelligence",
+     "Attitudes, cognitive dissonance, job attitudes"
+    ],
+    "definitions": [
+     "Values",
+     "Value system",
+     "Attitude",
+     "Cognitive dissonance",
+     "Emotional dissonance",
+     "Emotional intelligence"
+    ],
+    "models": [
+     "Rokeach terminal/instrumental",
+     "High/low context",
+     "Cultural dimensions (bảng chỉ số trong slide)",
+     "ABC model",
+     "Goleman EI",
+     "Ekman basic emotions"
+    ],
+    "classifications": [
+     "Value content vs intensity",
+     "Organizational commitment: affective, normative, continuance"
+    ],
+    "comparisons": [
+     "Terminal vs instrumental",
+     "Emotion vs mood",
+     "Cognitive vs emotional dissonance",
+     "Job involvement vs organizational commitment",
+     "High vs low context"
+    ],
+    "exam": [
+     "Cognitive dissonance scenario",
+     "ABC components",
+     "Cultural dimensions"
+    ],
+    "lecturer": [],
+    "clarify": [
+     "Ba loại organizational commitment chỉ được nêu tên trên slide"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "name": "Job Satisfaction & Motivation",
+   "full": "Job Satisfaction and Individual Motivation",
+   "file": "Chapter 4",
+   "alloc": 7,
+   "map": {
+    "topics": [
+     "Job satisfaction and dissatisfaction",
+     "Early and contemporary motivation theories",
+     "Goal setting, equity, justice",
+     "Job design and work arrangements"
+    ],
+    "definitions": [
+     "Job satisfaction",
+     "Motivation",
+     "Self-efficacy",
+     "MPS"
+    ],
+    "models": [
+     "Maslow",
+     "Theory X/Y",
+     "Herzberg",
+     "McClelland",
+     "Reinforcement",
+     "Vroom expectancy",
+     "Self-determination",
+     "Goal setting & MBO",
+     "Equity & justice",
+     "Job characteristics model"
+    ],
+    "classifications": [
+     "Voice / Exit / Loyalty / Neglect",
+     "Reinforcement: positive, negative, punishment, extinction",
+     "Regulation types"
+    ],
+    "comparisons": [
+     "Motivators vs hygiene",
+     "Expectancy vs instrumentality vs valence",
+     "Negative reinforcement vs punishment",
+     "Distributive vs procedural vs interactional justice"
+    ],
+    "exam": [
+     "Vroom, goal setting, JCM, McClelland (có câu giảng viên)",
+     "Phản ứng bất mãn"
+    ],
+    "lecturer": [
+     9,
+     10,
+     11,
+     12,
+     20
+    ],
+    "clarify": []
+   }
+  },
+  {
+   "n": 5,
+   "name": "Groups & Teams",
+   "full": "Foundations of Group and Team Behavior",
+   "file": "Chapter 5",
+   "alloc": 6,
+   "map": {
+    "topics": [
+     "Defining and classifying groups",
+     "Group properties: roles, norms, status, size, cohesiveness, diversity",
+     "Group development",
+     "Teams and team effectiveness",
+     "Group decision making"
+    ],
+    "definitions": [
+     "Group",
+     "Role",
+     "Norms",
+     "Status",
+     "Social loafing",
+     "Cohesiveness",
+     "Groupthink"
+    ],
+    "models": [
+     "Five-stage model",
+     "Social identity theory",
+     "Team effectiveness model",
+     "Asch conformity"
+    ],
+    "classifications": [
+     "Formal vs informal",
+     "Problem-solving, self-managed, cross-functional, virtual, multiteam"
+    ],
+    "comparisons": [
+     "Norms vs status",
+     "Role perception vs expectation",
+     "Social loafing vs groupthink",
+     "Work group vs work team",
+     "Storming vs norming"
+    ],
+    "exam": [
+     "Thứ tự giai đoạn nhóm",
+     "Social loafing",
+     "Roles"
+    ],
+    "lecturer": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "clarify": [
+     "Slide không ghi định nghĩa role perception/expectation, psychological/economic contract; dùng định nghĩa chuẩn của Robbins & Judge"
+    ]
+   }
+  },
+  {
+   "n": 6.1,
+   "name": "Leadership",
+   "full": "Group and Team Leadership",
+   "file": "Chapter 6.1",
+   "alloc": 5,
+   "map": {
+    "topics": [
+     "Leadership vs management",
+     "Trait and behavioral theories",
+     "Contingency theories",
+     "Contemporary leadership, trust, power, followership"
+    ],
+    "definitions": [
+     "Leadership",
+     "Trust",
+     "LMX"
+    ],
+    "models": [
+     "Trait theory",
+     "Ohio State, Michigan, Managerial grid",
+     "Fiedler",
+     "Hersey–Blanchard",
+     "Path–goal",
+     "LMX",
+     "Charismatic, transactional, transformational, authentic, servant",
+     "French & Raven power"
+    ],
+    "classifications": [
+     "Hersey–Blanchard R1–R4 / S1–S4",
+     "Followership styles",
+     "Power bases"
+    ],
+    "comparisons": [
+     "Manager vs leader",
+     "Initiating structure vs consideration",
+     "Fiedler task structure vs Ohio State initiating structure",
+     "Transactional vs transformational"
+    ],
+    "exam": [
+     "Hersey–Blanchard, Fiedler, trait theory (có câu giảng viên)"
+    ],
+    "lecturer": [
+     13,
+     14,
+     15
+    ],
+    "clarify": [
+     "Power bases chỉ được liệt kê tên trên slide",
+     "Một số giáo trình mở dùng tên style khác cho situational leadership; theo slide và đáp án giảng viên (Telling/Selling/Participating/Delegating)"
+    ]
+   }
+  },
+  {
+   "n": 6.2,
+   "name": "Conflict, Negotiation, Communication",
+   "full": "Conflict Management, Negotiation and Communication",
+   "file": "Chapter 6.2",
+   "alloc": 4,
+   "map": {
+    "topics": [
+     "Conflict types and process",
+     "Conflict-handling intentions",
+     "Negotiation and third parties",
+     "Communication process, channels, barriers, Johari window"
+    ],
+    "definitions": [
+     "Conflict",
+     "Negotiation",
+     "BATNA",
+     "Communication",
+     "Johari window"
+    ],
+    "models": [
+     "Five-stage conflict process",
+     "Thomas–Kilmann styles",
+     "Negotiation process",
+     "Communication process",
+     "Channel richness"
+    ],
+    "classifications": [
+     "Task / relationship / process conflict",
+     "Dyadic / intragroup / intergroup",
+     "Mediator, arbitrator, conciliator"
+    ],
+    "comparisons": [
+     "Distributive vs integrative",
+     "Competing vs collaborating vs compromising",
+     "Filtering vs selective perception",
+     "Blind vs hidden area"
+    ],
+    "exam": [
+     "Conflict types, stages, collaborating (có câu giảng viên)"
+    ],
+    "lecturer": [
+     16,
+     17,
+     18,
+     19
+    ],
+    "clarify": []
+   }
+  },
+  {
+   "n": 7,
+   "name": "Culture, Change & Stress",
+   "full": "Organizational Culture, Change and Work Stress",
+   "file": "Chapter 7",
+   "alloc": 5,
+   "map": {
+    "topics": [
+     "Organizational culture and its layers",
+     "Creating and sustaining culture",
+     "Forces for change, resistance, change models",
+     "Work stress and management"
+    ],
+    "definitions": [
+     "Organizational culture",
+     "Socialization",
+     "Resistance to change",
+     "Stress"
+    ],
+    "models": [
+     "Schein three layers",
+     "Lewin three steps",
+     "Kotter eight steps",
+     "Stress model"
+    ],
+    "classifications": [
+     "Dominant culture vs subcultures",
+     "Six forces for change",
+     "Sources and symptoms of stress"
+    ],
+    "comparisons": [
+     "Strong vs weak culture",
+     "Artifacts vs espoused values vs assumptions",
+     "Lewin vs Kotter",
+     "Individual vs organizational stress approaches"
+    ],
+    "exam": [
+     "Nguồn gốc văn hóa (câu giảng viên)",
+     "Mô hình thay đổi",
+     "Stress"
+    ],
+    "lecturer": [
+     8
+    ],
+    "clarify": [
+     "Chuẩn đầu ra có nhắc “quality of work-life” nhưng slide không có nội dung: ngoài phạm vi slide hiện tại, cần xác nhận với giảng viên"
+    ]
+   }
+  }
+ ]
+}

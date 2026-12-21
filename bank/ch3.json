@@ -1,0 +1,1283 @@
+[
+{
+"id": "C3-01",
+"ch": 3,
+"tp": "Values and value system",
+"d": 1,
+"cog": "K",
+"pg": [
+4
+],
+"src": "original",
+"q": "Values are best described as an individual's:",
+"ty": "mcq",
+"o": [
+"Ways of organizing and interpreting sensory impressions",
+"Ideas about what is right, good, or desirable",
+"Evaluative judgments about one specific object or event",
+"Intense feelings directed at someone or something"
+],
+"a": 1,
+"w": [
+"Đây là perception.",
+"Đúng – xem phần Giải thích.",
+"Đây là attitude: gắn với một đối tượng cụ thể.",
+"Đây là emotion."
+],
+"e": "Values mang ý niệm về điều đúng, tốt, đáng mong muốn – điều quan trọng với ta trong cuộc sống.",
+"k": "Values: right – good – desirable.",
+"st": "v"
+},
+{
+"id": "C3-02",
+"ch": 3,
+"tp": "Values and value system",
+"d": 1,
+"cog": "K",
+"pg": [
+7
+],
+"src": "original",
+"q": "The \"intensity attribute\" of a value specifies:",
+"ty": "mcq",
+"o": [
+"What mode of conduct or end-state is important",
+"How long a person has held a job",
+"How important that content is to the person",
+"How strongly a group pressures its members"
+],
+"a": 2,
+"w": [
+"Đây là content attribute.",
+"Không phải thuộc tính của values.",
+"Đúng – xem phần Giải thích.",
+"Thuộc chủ đề conformity."
+],
+"e": "Content attribute: cái gì quan trọng; intensity attribute: quan trọng đến mức nào. Xếp hạng theo intensity → value system.",
+"k": "Content = WHAT; Intensity = HOW MUCH.",
+"st": "v"
+},
+{
+"id": "C3-03",
+"ch": 3,
+"tp": "Values and value system",
+"d": 2,
+"cog": "U",
+"pg": [
+8
+],
+"src": "original",
+"q": "Which statement about value systems is correct?",
+"ty": "mcq",
+"o": [
+"They change completely with a person's mood each day",
+"They have little effect on attitudes, motivation, or how people perceive",
+"They are identical for all members of one organization",
+"They rank a person's values by intensity and tend to be relatively stable"
+],
+"a": 3,
+"w": [
+"Values tương đối ổn định và bền vững.",
+"Slide nói values là nền tảng để hiểu attitudes, motivation và ảnh hưởng perception.",
+"Hệ giá trị khác nhau giữa các cá nhân.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Value system là thứ bậc các giá trị theo cường độ; ổn định và bền; là nền tảng cho attitudes và motivation.",
+"k": "Value system = hierarchy by intensity; stable & enduring.",
+"st": "v"
+},
+{
+"id": "C3-04",
+"ch": 3,
+"tp": "Values and value system",
+"d": 2,
+"cog": "P",
+"pg": [
+6
+],
+"src": "original",
+"q": "According to the chapter, these are signs that the employee may be:",
+"sc": "An employee often feels flat, struggles to decide, and finds that even achieved goals do not feel rewarding.",
+"ty": "mcq",
+"o": [
+"Having high job involvement",
+"Not living according to his or her values",
+"Experiencing strong situational constraints",
+"Showing the halo effect"
+],
+"a": 1,
+"w": [
+"Job involvement cao thì gắn bó và coi hiệu suất là quan trọng.",
+"Đúng – xem phần Giải thích.",
+"Không nói về quy định bên ngoài.",
+"Halo là lỗi đánh giá người khác."
+],
+"e": "Đây là các dấu hiệu “not living your values” trên slide.",
+"k": "Sống lệch giá trị → mất động lực, khó quyết định, thành quả không thỏa mãn.",
+"st": "v"
+},
+{
+"id": "C3-05",
+"ch": 3,
+"tp": "Terminal vs instrumental",
+"d": 1,
+"cog": "K",
+"pg": [
+9
+],
+"src": "original",
+"q": "Desirable end-states of existence that a person would like to achieve during a lifetime are called:",
+"ty": "mcq",
+"o": [
+"Instrumental values",
+"Cultural values",
+"Terminal values",
+"Job attitudes"
+],
+"a": 2,
+"w": [
+"Instrumental là phương cách/hành vi để đạt terminal values.",
+"Không phải phân loại Rokeach.",
+"Đúng – xem phần Giải thích.",
+"Là thái độ đối với công việc."
+],
+"e": "Terminal = đích đến (end-states); instrumental = phương tiện (modes of behavior).",
+"k": "Terminal = END; Instrumental = MEANS.",
+"st": "v"
+},
+{
+"id": "C3-06",
+"ch": 3,
+"tp": "Terminal vs instrumental",
+"d": 2,
+"cog": "P",
+"pg": [
+9,
+10
+],
+"src": "original",
+"q": "Which of the following is an instrumental value?",
+"ty": "mcq",
+"o": [
+"World peace",
+"A comfortable life",
+"Being ambitious",
+"A sense of accomplishment"
+],
+"a": 2,
+"w": [
+"Là terminal value.",
+"Là terminal value (trạng thái mong đạt).",
+"Đúng – xem phần Giải thích.",
+"Là terminal value."
+],
+"e": "Ambitious là phẩm chất/cách hành xử giúp đạt mục tiêu → instrumental.",
+"k": "Tính từ chỉ cách sống (honest, capable, cheerful) → instrumental.",
+"st": "v"
+},
+{
+"id": "C3-07",
+"ch": 3,
+"tp": "Terminal vs instrumental",
+"d": 2,
+"cog": "P",
+"pg": [
+9,
+10
+],
+"src": "original",
+"q": "Which pair consists of one terminal value and one instrumental value, in that order?",
+"ty": "mcq",
+"o": [
+"Cheerfulness and cleanliness",
+"Freedom and honesty",
+"Courage and happiness",
+"Wisdom and equality"
+],
+"a": 1,
+"w": [
+"Cả hai đều instrumental.",
+"Đúng – xem phần Giải thích.",
+"Đảo thứ tự: courage là instrumental, happiness là terminal.",
+"Cả hai đều terminal."
+],
+"e": "Freedom (terminal), honesty (instrumental).",
+"k": "Đọc kỹ “in that order”.",
+"st": "v"
+},
+{
+"id": "C3-08",
+"ch": 3,
+"tp": "Generations",
+"d": 1,
+"cog": "K",
+"pg": [
+11
+],
+"src": "original",
+"q": "According to the chapter, which generation was born between 1981 and 1996 and values meaning and growth?",
+"ty": "mcq",
+"o": [
+"Generation Z",
+"Millennials",
+"Baby Boomers",
+"Generation X"
+],
+"a": 1,
+"w": [
+"1997–2012, coi trọng tính chân thực và tác động.",
+"Đúng – xem phần Giải thích.",
+"1946–1964, coi trọng ổn định và kinh nghiệm.",
+"1965–1980, coi trọng tự chủ và cân bằng."
+],
+"e": "Millennials (1981–1996): meaning & growth, thích làm việc nhóm có mục đích.",
+"k": "Boomers–stability; X–autonomy; Y–meaning; Z–authenticity.",
+"st": "v"
+},
+{
+"id": "C3-09",
+"ch": 3,
+"tp": "Generations",
+"d": 3,
+"cog": "P",
+"pg": [
+11
+],
+"src": "original",
+"q": "Which generation and value emphasis fit this employee?",
+"sc": "An employee born in 1975 prefers to receive clear goals and then work independently, and cares about work–life balance.",
+"ty": "mcq",
+"o": [
+"Millennials – meaning and team purpose",
+"Generation Z – authenticity and impact",
+"Baby Boomers – stability and hierarchy",
+"Generation X – autonomy and balance"
+],
+"a": 3,
+"w": [
+"Millennials sinh 1981–1996.",
+"Gen Z sinh 1997–2012.",
+"Năm sinh 1975 thuộc 1965–1980.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Gen X (1965–1980): autonomy & balance, làm độc lập khi mục tiêu rõ.",
+"k": "Gen X = “cho tôi mục tiêu rõ rồi để tôi làm”.",
+"st": "v"
+},
+{
+"id": "C3-10",
+"ch": 3,
+"tp": "Generations",
+"d": 2,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "How does prosperity (versus scarcity) tend to shift values, according to the chapter?",
+"ty": "mcq",
+"o": [
+"Toward self-expression, purpose, and personal fulfillment",
+"Toward security and stability above all else",
+"Toward rejecting all lifelong learning",
+"Toward avoiding technology and remote collaboration at work"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là tác động của scarcity (khan hiếm).",
+"Giáo dục thúc đẩy học suốt đời, không bị bác bỏ.",
+"Công nghệ làm tăng nhu cầu cộng tác từ xa."
+],
+"e": "Kinh tế khan hiếm → an toàn, ổn định; thịnh vượng → tự thể hiện, mục đích, viên mãn.",
+"k": "Scarcity → security; Prosperity → self-expression.",
+"st": "v"
+},
+{
+"id": "C3-11",
+"ch": 3,
+"tp": "High and low context cultures",
+"d": 2,
+"cog": "U",
+"pg": [
+13,
+14
+],
+"src": "original",
+"q": "Which behavior is typical of a HIGH-context culture?",
+"ty": "mcq",
+"o": [
+"Valuing individualism over group membership",
+"Saying \"no\" directly and stressing literal meaning",
+"Talking around the point and avoiding a direct \"no\"",
+"Relying mainly on words and linear logic"
+],
+"a": 2,
+"w": [
+"Low-context coi trọng cá nhân.",
+"Đây là low-context.",
+"Đúng – xem phần Giải thích.",
+"Low-context dùng logic tuyến tính, dựa vào lời nói."
+],
+"e": "High-context: giao tiếp gián tiếp, dựa vào tín hiệu phi ngôn ngữ, bối cảnh, nhóm; tránh nói “không”.",
+"k": "High context: indirect – nonverbal – group. Low: direct – verbal – individual.",
+"st": "v"
+},
+{
+"id": "C3-12",
+"ch": 3,
+"tp": "High and low context cultures",
+"d": 2,
+"cog": "P",
+"pg": [
+13
+],
+"src": "original",
+"q": "Which set of cultures is listed toward the HIGH-context end?",
+"ty": "mcq",
+"o": [
+"North American, Japanese, Scandinavian, and Korean",
+"German, Swiss, Scandinavian, and North American",
+"Chinese, Japanese, Korean, and Vietnamese",
+"German, Chinese, Swiss, and Vietnamese"
+],
+"a": 2,
+"w": [
+"Trộn hai nhóm.",
+"Đây là các nền văn hóa low-context.",
+"Đúng – xem phần Giải thích.",
+"Trộn hai nhóm; German và Swiss là low-context."
+],
+"e": "Slide: Chinese, Korean, Japanese, Vietnamese thiên về high-context.",
+"k": "Việt Nam: high-context.",
+"st": "v"
+},
+{
+"id": "C3-13",
+"ch": 3,
+"tp": "Cultural dimensions",
+"d": 1,
+"cog": "K",
+"pg": [
+15
+],
+"src": "original",
+"q": "The cultural dimension that measures acceptance of unequal distribution of power is:",
+"ty": "mcq",
+"o": [
+"Indulgence versus restraint",
+"Individualism versus collectivism",
+"Uncertainty avoidance",
+"Power distance"
+],
+"a": 3,
+"w": [
+"Là mức thỏa mãn hay kiềm chế nhu cầu hưởng thụ.",
+"Là mức ưu tiên gắn kết xã hội.",
+"Là mức cảm thấy bị đe dọa bởi tình huống không chắc chắn.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Power distance: chấp nhận quyền lực phân bố không đều.",
+"k": "High PD = chênh lệch quyền lực lớn được chấp nhận.",
+"st": "v"
+},
+{
+"id": "C3-14",
+"ch": 3,
+"tp": "Cultural dimensions",
+"d": 2,
+"cog": "U",
+"pg": [
+15
+],
+"src": "original",
+"q": "A culture that emphasizes relationships, equality between men and women, and quality of life leans toward:",
+"ty": "mcq",
+"o": [
+"Masculinity",
+"Femininity",
+"Short-term orientation",
+"High power distance"
+],
+"a": 1,
+"w": [
+"Masculinity: thành tích, quyền lực, quyết đoán, vật chất.",
+"Đúng – xem phần Giải thích.",
+"Liên quan quan niệm thời gian.",
+"Liên quan bất bình đẳng quyền lực."
+],
+"e": "Femininity = relationships, emotion tốt, bình đẳng, quality of life.",
+"k": "Masculinity = quantity of life; Femininity = quality of life.",
+"st": "v"
+},
+{
+"id": "C3-15",
+"ch": 3,
+"tp": "Cultural dimensions",
+"d": 3,
+"cog": "N",
+"pg": [
+15,
+16
+],
+"src": "original",
+"q": "Which dimension best explains this, and how is it rated?",
+"sc": "A firm is entering a country whose employees strongly prefer detailed rules and feel threatened when plans are unclear.",
+"ty": "mcq",
+"o": [
+"Indulgence – high",
+"Uncertainty avoidance – high",
+"Long-term orientation – low",
+"Power distance – low"
+],
+"a": 1,
+"w": [
+"Indulgence là cho phép hưởng thụ.",
+"Đúng – xem phần Giải thích.",
+"Không nói về tương lai/tiết kiệm.",
+"Vấn đề là sự mơ hồ, không phải chênh lệch quyền lực."
+],
+"e": "Uncertainty avoidance cao: cảm thấy bị đe dọa bởi tình huống không chắc chắn và cố tránh.",
+"k": "High UA → thích quy tắc, kế hoạch.",
+"st": "v"
+},
+{
+"id": "C3-16",
+"ch": 3,
+"tp": "Cultural dimensions",
+"d": 2,
+"cog": "U",
+"pg": [
+15
+],
+"src": "original",
+"q": "Which characteristic belongs to a long-term orientation?",
+"ty": "mcq",
+"o": [
+"Focus on the future, thrift, and persistence",
+"Focus on the present and immediate clarity",
+"Free gratification of basic human desires",
+"Belonging to a group rather than standing apart"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là short-term orientation.",
+"Đây là indulgence.",
+"Đây là collectivism."
+],
+"e": "Long-term: future, thrift (tiết kiệm), persistence.",
+"k": "Long term ≠ indulgence.",
+"st": "v"
+},
+{
+"id": "C3-17",
+"ch": 3,
+"tp": "Cultural dimensions",
+"d": 3,
+"cog": "K",
+"pg": [
+16
+],
+"src": "original",
+"q": "In the country index table shown in the slides, which country ranks first (highest) on masculinity?",
+"ty": "mcq",
+"o": [
+"Denmark",
+"Malaysia",
+"Japan",
+"Australia"
+],
+"a": 2,
+"w": [
+"Denmark xếp hạng 50 – rất nữ tính.",
+"Malaysia đứng đầu về power distance.",
+"Đúng – xem phần Giải thích.",
+"Australia nổi bật ở individualism (hạng 2), không phải masculinity hạng 1."
+],
+"e": "Bảng chỉ số: Japan masculinity 95 (rank 1); Malaysia power distance 104 (rank 1).",
+"k": "Japan – masculinity; Malaysia – power distance.",
+"st": "v"
+},
+{
+"id": "C3-18",
+"ch": 3,
+"tp": "Emotions and moods",
+"d": 1,
+"cog": "K",
+"pg": [
+18
+],
+"src": "original",
+"q": "Which statement correctly distinguishes emotions from moods?",
+"ty": "mcq",
+"o": [
+"Emotions are intense and directed at something; moods are less intense and lack a contextual stimulus",
+"Moods are directed at a specific person or event, while emotions have no clear object at all",
+"Emotions and moods are identical terms for personality traits",
+"Moods are brief and intense; emotions last for days without any object"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đảo ngược.",
+"Cả hai không phải trait.",
+"Đảo ngược đặc điểm."
+],
+"e": "Emotion: mạnh, có đối tượng, do sự kiện cụ thể; mood: nhẹ hơn, thiếu kích thích rõ ràng, kéo dài hơn.",
+"k": "Emotion có đối tượng; mood thì không.",
+"st": "v"
+},
+{
+"id": "C3-19",
+"ch": 3,
+"tp": "Emotions and moods",
+"d": 2,
+"cog": "P",
+"pg": [
+18,
+19
+],
+"src": "original",
+"q": "This is best described as:",
+"sc": "For no clear reason, Tâm has felt somewhat gloomy all day.",
+"ty": "mcq",
+"o": [
+"An emotion",
+"A mood",
+"An attitude",
+"A value"
+],
+"a": 1,
+"w": [
+"Emotion mạnh, ngắn và hướng vào đối tượng/sự kiện cụ thể.",
+"Đúng – xem phần Giải thích.",
+"Attitude là đánh giá thuận/không thuận về một đối tượng.",
+"Value là niềm tin ổn định về điều đáng mong muốn."
+],
+"e": "Không có tác nhân rõ, cường độ thấp, kéo dài → mood.",
+"k": "“Không rõ vì sao, cả ngày” → mood.",
+"st": "v"
+},
+{
+"id": "C3-20",
+"ch": 3,
+"tp": "Emotions and moods",
+"d": 2,
+"cog": "K",
+"pg": [
+20
+],
+"src": "original",
+"q": "According to the chapter, the positivity ratio associated with many beneficial outcomes is:",
+"ty": "mcq",
+"o": [
+"About 3 positive emotions for every 1 negative emotion",
+"About 1 positive emotion for every 3 negative emotions",
+"Only positive emotions with no negative emotion at all",
+"Exactly equal numbers of positive and negative emotions"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đảo ngược tỷ lệ.",
+"Không cần loại bỏ hoàn toàn cảm xúc tiêu cực.",
+"Tỷ lệ 1:1 không phải ngưỡng được nêu."
+],
+"e": "Slide nêu 3:1 (positive ÷ negative): sống lâu hơn, ít bệnh, làm việc tốt hơn, quyết định tốt hơn.",
+"k": "Positivity ratio 3:1.",
+"st": "v"
+},
+{
+"id": "C3-21",
+"ch": 3,
+"tp": "Emotions and moods",
+"d": 1,
+"cog": "K",
+"pg": [
+21
+],
+"src": "original",
+"q": "Which of the following is NOT one of Ekman's six basic emotions shown in the chapter?",
+"ty": "mcq",
+"o": [
+"Jealousy",
+"Surprise",
+"Disgust",
+"Fear"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là một trong sáu cảm xúc cơ bản.",
+"Là một trong sáu cảm xúc cơ bản.",
+"Là một trong sáu cảm xúc cơ bản."
+],
+"e": "Sáu cảm xúc: happiness, sadness, fear, disgust, anger, surprise.",
+"k": "6 basic emotions (Ekman).",
+"st": "v"
+},
+{
+"id": "C3-22",
+"ch": 3,
+"tp": "Emotional dissonance",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "She is experiencing:",
+"sc": "A receptionist is upset after a quarrel at home but must smile warmly at every guest.",
+"ty": "mcq",
+"o": [
+"Emotional dissonance",
+"Emotional intelligence",
+"Cognitive dissonance",
+"Selective perception"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"EI là năng lực nhận biết, hiểu và điều chỉnh cảm xúc.",
+"Cognitive dissonance là mâu thuẫn giữa thái độ, hoặc giữa hành vi và thái độ; ở đây trọng tâm là cảm xúc cảm thấy khác cảm xúc thể hiện.",
+"Là chọn lọc thông tin khi tri giác."
+],
+"e": "Emotional dissonance: không nhất quán giữa cảm xúc thật và cảm xúc thể hiện ra.",
+"k": "Felt vs projected → emotional dissonance.",
+"st": "v"
+},
+{
+"id": "C3-23",
+"ch": 3,
+"tp": "Sources of emotion and mood",
+"d": 2,
+"cog": "U",
+"pg": [
+23,
+25
+],
+"src": "original",
+"q": "According to the weekday pattern shown in the chapter, positive affect is generally:",
+"ty": "mcq",
+"o": [
+"Highest on Monday in almost every country",
+"Completely unaffected by which day of the week it is",
+"Lowest on Sunday in all cultures",
+"Higher near the weekend and lower at the start of the week"
+],
+"a": 3,
+"w": [
+"Monday là ngày thấp nhất (trừ Nhật).",
+"Ngày trong tuần là một nguồn ảnh hưởng.",
+"Sunday cao nhất.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Positive affect cao nhất Sunday, thấp nhất Monday ở hầu hết nước trừ Nhật.",
+"k": "Day of week là nguồn của emotion & mood.",
+"st": "v"
+},
+{
+"id": "C3-24",
+"ch": 3,
+"tp": "Sources of emotion and mood",
+"d": 2,
+"cog": "P",
+"pg": [
+23
+],
+"src": "original",
+"q": "Which of the following is NOT listed as a source of emotions and moods?",
+"ty": "mcq",
+"o": [
+"Weather and stress",
+"Personality and social activities",
+"Sleep and exercise",
+"Organizational chart design"
+],
+"a": 3,
+"w": [
+"Đều nằm trong danh sách.",
+"Đều nằm trong danh sách.",
+"Đều nằm trong danh sách nguồn.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Nguồn: personality, time of day, day of week, weather, stress, social activities, sleep, exercise, age, sex.",
+"k": "10 nguồn cảm xúc và tâm trạng.",
+"st": "v"
+},
+{
+"id": "C3-25",
+"ch": 3,
+"tp": "Emotional intelligence",
+"d": 1,
+"cog": "K",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which set best describes emotional intelligence (Robbins & Judge)?",
+"ty": "mcq",
+"o": [
+"Perceive emotions, understand their meaning, and regulate one's own emotions",
+"Describe, understand, predict, and control behavior",
+"Measure IQ, memorize facts, and solve technical problems",
+"Suppress emotions, ignore others' feelings, and follow strict rules"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là 4 goals của OB.",
+"Đây là trí tuệ nhận thức.",
+"EI không phải kìm nén hay phớt lờ."
+],
+"e": "EI: (1) perceive ở mình và người khác, (2) understand, (3) regulate.",
+"k": "EI = perceive – understand – regulate.",
+"st": "v"
+},
+{
+"id": "C3-26",
+"ch": 3,
+"tp": "Emotional intelligence",
+"d": 2,
+"cog": "P",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which component of Goleman's model is most evident?",
+"sc": "A team leader notices that a member looks anxious, senses how she feels, and responds in a supportive way.",
+"ty": "mcq",
+"o": [
+"Self-awareness",
+"Self-regulation",
+"Motivation",
+"Empathy"
+],
+"a": 3,
+"w": [
+"Là nhận biết cảm xúc của chính mình.",
+"Là kiểm soát cảm xúc, xung động của mình.",
+"Là động lực nội tại theo đuổi mục tiêu.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Goleman (1995): self-awareness, self-regulation, motivation, empathy, social skills.",
+"k": "Cảm nhận người khác → empathy.",
+"st": "v"
+},
+{
+"id": "C3-27",
+"ch": 3,
+"tp": "Attitudes and ABC model",
+"d": 1,
+"cog": "K",
+"pg": [
+30
+],
+"src": "original",
+"q": "Attitudes are:",
+"ty": "mcq",
+"o": [
+"Expected behavior patterns attached to a position",
+"Evaluative statements or judgments about objects, people, or events",
+"Enduring characteristics such as being shy or aggressive",
+"Shared standards of behavior within a group"
+],
+"a": 1,
+"w": [
+"Đây là role.",
+"Đúng – xem phần Giải thích.",
+"Đây là personality traits.",
+"Đây là norms."
+],
+"e": "Attitude: phát biểu/đánh giá thuận hoặc không thuận.",
+"k": "Attitude = favorable/unfavorable evaluation.",
+"st": "v"
+},
+{
+"id": "C3-28",
+"ch": 3,
+"tp": "Attitudes and ABC model",
+"d": 1,
+"cog": "K",
+"pg": [
+31
+],
+"src": "original",
+"q": "The ABC model of attitude consists of:",
+"ty": "mcq",
+"o": [
+"Ability, belief, and commitment components",
+"Attention, balance, and consistency components",
+"Affective, behavioral, and cognitive components",
+"Action, benefit, and culture components"
+],
+"a": 2,
+"w": [
+"Không phải mô hình ABC.",
+"Không phải mô hình ABC.",
+"Đúng – xem phần Giải thích.",
+"Không phải mô hình ABC."
+],
+"e": "Cognitive = đánh giá; Affective = cảm xúc; Behavioral = hành động.",
+"k": "ABC: Affect – Behavior – Cognition.",
+"st": "v"
+},
+{
+"id": "C3-29",
+"ch": 3,
+"tp": "Attitudes and ABC model",
+"d": 2,
+"cog": "P",
+"pg": [
+31,
+32
+],
+"src": "original",
+"q": "Which part of this statement is the COGNITIVE component?",
+"sc": "\"My supervisor gives promotions unfairly. I am angry about it, so I am applying for jobs elsewhere.\"",
+"ty": "mcq",
+"o": [
+"\"I am applying for jobs elsewhere\"",
+"None, because cognition cannot be expressed in words",
+"\"I am angry about it\"",
+"\"My supervisor gives promotions unfairly\""
+],
+"a": 3,
+"w": [
+"Đây là behavioral (hành động).",
+"Cognitive chính là phần đánh giá, niềm tin – diễn đạt được.",
+"Đây là affective (cảm xúc).",
+"Đúng – xem phần Giải thích."
+],
+"e": "Cognitive = đánh giá/niềm tin; affective = cảm xúc; behavioral = hành động.",
+"k": "“Tôi nghĩ” – “tôi cảm thấy” – “tôi sẽ làm”.",
+"st": "v"
+},
+{
+"id": "C3-30",
+"ch": 3,
+"tp": "Cognitive dissonance",
+"d": 1,
+"cog": "K",
+"pg": [
+35
+],
+"src": "original",
+"q": "Cognitive dissonance refers to:",
+"ty": "mcq",
+"o": [
+"The pressure to conform to group norms",
+"The tendency to see only what supports our interests",
+"Any difference between the emotions a person feels and those the person displays",
+"Any incompatibility between two or more attitudes, or between behavior and attitudes"
+],
+"a": 3,
+"w": [
+"Đây là conformity.",
+"Đây là selective perception.",
+"Đây là emotional dissonance.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Con người tìm sự nhất quán; bất nhất giữa thái độ/hành vi tạo dissonance.",
+"k": "Attitude ≠ behavior → cognitive dissonance.",
+"st": "v"
+},
+{
+"id": "C3-31",
+"ch": 3,
+"tp": "Cognitive dissonance",
+"d": 3,
+"cog": "P",
+"pg": [
+36
+],
+"src": "original",
+"q": "Her desire to reduce dissonance is likely to be:",
+"sc": "An employee believes the sales script misleads customers but must use it. The issue matters a lot to her, she could easily raise it with the manager, and using it brings only a tiny bonus.",
+"ty": "mcq",
+"o": [
+"Weak, because a tiny bonus fully compensates the conflict",
+"Weak, because she has some control over the situation",
+"Absent, because dissonance occurs only between two attitudes, never with behavior",
+"Strong, because the issue is important, she has influence, and the reward is small"
+],
+"a": 3,
+"w": [
+"Phần thưởng nhỏ không đủ bù đắp.",
+"Càng có ảnh hưởng càng có động cơ giảm bất hòa.",
+"Dissonance gồm cả mâu thuẫn hành vi–thái độ.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Ba yếu tố: importance, degree of influence, rewards.",
+"k": "Quan trọng ↑, kiểm soát ↑, thưởng ↓ → muốn giảm dissonance mạnh.",
+"st": "v"
+},
+{
+"id": "C3-32",
+"ch": 3,
+"tp": "Cognitive dissonance",
+"d": 2,
+"cog": "P",
+"pg": [
+34
+],
+"src": "original",
+"q": "Which example best illustrates cognitive dissonance?",
+"ty": "mcq",
+"o": [
+"Buying a fuel-hungry car while strongly caring about the environment",
+"Choosing a fuel-efficient car because one cares about the environment",
+"Rating a smart-looking applicant as competent in everything",
+"Feeling gloomy all morning for no clear reason"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Hành vi nhất quán với thái độ.",
+"Đó là halo effect.",
+"Đó là mood."
+],
+"e": "Hành vi mâu thuẫn với thái độ (slide dùng đúng ví dụ này).",
+"k": "Hành vi ngược niềm tin → dissonance.",
+"st": "v"
+},
+{
+"id": "C3-33",
+"ch": 3,
+"tp": "Job attitudes",
+"d": 2,
+"cog": "U",
+"pg": [
+37
+],
+"src": "original",
+"q": "\"The degree to which a person identifies with a job, actively participates in it, and considers performance important to self-worth\" is:",
+"ty": "mcq",
+"o": [
+"Organizational commitment",
+"Job satisfaction",
+"Job involvement",
+"Employee engagement"
+],
+"a": 2,
+"w": [
+"Là gắn bó với TỔ CHỨC, không phải công việc.",
+"Là cảm giác tích cực về công việc từ việc đánh giá đặc điểm của nó.",
+"Đúng – xem phần Giải thích.",
+"Là tham gia, hài lòng và nhiệt tình với công việc – không nhấn vào self-worth."
+],
+"e": "Job involvement: đồng nhất với công việc + tham gia + hiệu suất gắn với giá trị bản thân.",
+"k": "Involvement → job; commitment → organization.",
+"st": "v"
+},
+{
+"id": "C3-34",
+"ch": 3,
+"tp": "Job attitudes",
+"d": 2,
+"cog": "U",
+"pg": [
+37
+],
+"src": "original",
+"q": "Employees' belief about their influence, competence, job meaningfulness, and autonomy is called:",
+"ty": "mcq",
+"o": [
+"Perceived organizational support",
+"Psychological empowerment",
+"Job involvement",
+"Continuance commitment"
+],
+"a": 1,
+"w": [
+"Là niềm tin rằng tổ chức trân trọng đóng góp và quan tâm mình.",
+"Đúng – xem phần Giải thích.",
+"Là mức đồng nhất và tham gia vào công việc.",
+"Là ở lại vì cái giá phải trả nếu rời đi."
+],
+"e": "Psychological empowerment: ảnh hưởng, năng lực, ý nghĩa, tự chủ.",
+"k": "Empowerment = “tôi có thể tác động”.",
+"st": "v"
+},
+{
+"id": "C3-35",
+"ch": 3,
+"tp": "Organizational commitment",
+"d": 3,
+"cog": "P",
+"pg": [
+38
+],
+"src": "original",
+"q": "Which type of commitment is this?",
+"sc": "Khoa stays at his company mainly because leaving would mean losing a large loyalty bonus and years of seniority.",
+"ty": "mcq",
+"o": [
+"Continuance commitment",
+"Affective commitment",
+"Normative commitment",
+"Job involvement"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Ở lại vì gắn bó tình cảm, muốn thuộc về tổ chức.",
+"Ở lại vì cảm thấy có nghĩa vụ đạo đức.",
+"Không phải loại organizational commitment."
+],
+"e": "Continuance: ở lại vì chi phí rời đi (need to). Affective: want to. Normative: ought to.",
+"k": "Affective = muốn; Continuance = cần; Normative = nên.",
+"st": "r",
+"nt": "Slide chỉ nêu tên ba loại commitment; phần giải nghĩa từng loại lấy theo lý thuyết chuẩn (Meyer & Allen, được Robbins & Judge trình bày). Nên xác nhận thêm trong lớp."
+},
+{
+"id": "C3-36",
+"ch": 3,
+"tp": "Organizational commitment",
+"d": 3,
+"cog": "P",
+"pg": [
+38
+],
+"src": "original",
+"q": "This reflects:",
+"sc": "\"My company paid for my degree, so I feel I ought to stay for a few more years.\"",
+"ty": "mcq",
+"o": [
+"Continuance commitment",
+"Normative commitment",
+"Perceived organizational support only",
+"Affective commitment"
+],
+"a": 1,
+"w": [
+"Không nói về thiệt hại kinh tế khi rời đi.",
+"Đúng – xem phần Giải thích.",
+"POS là niềm tin được quan tâm; câu hỏi nói về nghĩa vụ ở lại.",
+"Không nói về yêu thích hay gắn bó tình cảm."
+],
+"e": "Cảm giác “nên ở lại” vì nghĩa vụ → normative.",
+"k": "“Ought to” → normative.",
+"st": "r",
+"nt": "Slide chỉ nêu tên ba loại commitment; phần giải nghĩa theo lý thuyết chuẩn."
+},
+{
+"id": "C3-37",
+"ch": 3,
+"tp": "Job attitudes",
+"d": 2,
+"cog": "U",
+"pg": [
+38
+],
+"src": "original",
+"q": "Which concept is this?",
+"sc": "Employees believe the company values their contributions and genuinely cares about their well-being.",
+"ty": "mcq",
+"o": [
+"Job involvement",
+"Psychological empowerment",
+"Perceived organizational support",
+"Continuance commitment"
+],
+"a": 2,
+"w": [
+"Là đồng nhất với công việc.",
+"Nói về niềm tin vào khả năng ảnh hưởng, năng lực, tự chủ.",
+"Đúng – xem phần Giải thích.",
+"Là ở lại vì chi phí rời đi."
+],
+"e": "POS: nhân viên tin tổ chức trân trọng đóng góp và quan tâm đến họ.",
+"k": "POS = tổ chức quan tâm tôi.",
+"st": "v"
+},
+{
+"id": "C3-38",
+"ch": 3,
+"tp": "Job attitudes",
+"d": 2,
+"cog": "U",
+"pg": [
+38
+],
+"src": "original",
+"q": "\"An individual's involvement with, satisfaction with, and enthusiasm for the work\" defines:",
+"ty": "mcq",
+"o": [
+"Organizational commitment",
+"Job satisfaction",
+"Employee engagement",
+"Emotional intelligence"
+],
+"a": 2,
+"w": [
+"Gắn bó với tổ chức và mục tiêu.",
+"Chỉ là cảm giác tích cực từ đánh giá công việc.",
+"Đúng – xem phần Giải thích.",
+"Năng lực về cảm xúc."
+],
+"e": "Engagement = involvement + satisfaction + enthusiasm.",
+"k": "Engagement rộng hơn satisfaction.",
+"st": "v"
+},
+{
+"id": "C3-39",
+"ch": 3,
+"tp": "Values and value system",
+"d": 3,
+"cog": "N",
+"pg": [
+9,
+35
+],
+"src": "original",
+"q": "Which explanation is most accurate?",
+"sc": "Lan ranks \"honesty\" very high. Her manager asks her to hide a product defect from a client, and she feels uneasy.",
+"ty": "mcq",
+"o": [
+"Her uneasiness is a halo effect about the manager",
+"Her uneasiness shows low emotional intelligence",
+"The request conflicts with a terminal value, which creates only a passing mood with no dissonance",
+"The request conflicts with an instrumental value, creating dissonance between behavior and attitudes"
+],
+"a": 3,
+"w": [
+"Halo là suy rộng từ một đặc điểm.",
+"Cảm thấy khó chịu trước mâu thuẫn không phải thiếu EI.",
+"Honesty là instrumental; và đây là bất nhất hành vi–thái độ chứ không chỉ tâm trạng.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Honesty là instrumental value; hành vi trái giá trị tạo cognitive dissonance.",
+"k": "Values → attitudes → dissonance khi hành vi đi ngược.",
+"st": "v"
+},
+{
+"id": "C3-40",
+"ch": 3,
+"tp": "High and low context cultures",
+"d": 3,
+"cog": "N",
+"pg": [
+14
+],
+"src": "original",
+"q": "What is the best explanation?",
+"sc": "A manager from a low-context culture emails a high-context partner: \"Your proposal is rejected. Reply by Friday.\" The partner is offended.",
+"ty": "mcq",
+"o": [
+"High-context partners expect indirect wording and relationship cues, so the blunt \"no\" seemed rude",
+"High-context partners expect more literal detail and less relationship context",
+"Low-context partners usually avoid saying \"no\" directly, so the partner did not expect a refusal",
+"The problem is uncertainty avoidance, which concerns only gender roles"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đó là kỳ vọng low-context.",
+"Low-context nói thẳng.",
+"Uncertainty avoidance không nói về giới."
+],
+"e": "High-context tránh từ chối trực tiếp, đọc nhiều nghĩa từ bối cảnh và quan hệ.",
+"k": "Với high-context: thêm bối cảnh, giữ thể diện.",
+"st": "v"
+},
+{
+"id": "C3-S1",
+"ch": 3,
+"tp": "Terminal vs instrumental",
+"d": 2,
+"cog": "U",
+"pg": [
+9
+],
+"src": "original",
+"q": "Differentiate terminal values and instrumental values, and give two examples of each.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Terminal values: desirable end-states, lifetime goals",
+"Instrumental values: preferred modes of behavior, means to terminal values",
+"Two correct examples each"
+],
+"model": "Terminal values are desirable end-states that a person wants to reach in life, such as freedom or a comfortable life.\nInstrumental values are preferred ways of behaving that help reach those ends, such as honesty or ambition.",
+"rubric": [
+"Định nghĩa đúng terminal (3 điểm)",
+"Định nghĩa đúng instrumental (3 điểm)",
+"Hai ví dụ đúng cho mỗi loại (4 điểm)"
+],
+"mist": [
+"Xếp honesty/courage vào terminal",
+"Xếp freedom/world peace vào instrumental"
+],
+"e": "",
+"k": "Terminal = đích; instrumental = đường đi.",
+"st": "v"
+},
+{
+"id": "C3-S2",
+"ch": 3,
+"tp": "Cognitive dissonance",
+"d": 3,
+"cog": "P",
+"pg": [
+35,
+36
+],
+"src": "original",
+"q": "Name the phenomenon, state the factors that determine how much he wants to reduce it, and suggest two ways he might reduce it.",
+"sc": "Huy strongly believes smoking harms health but still smokes during breaks with colleagues.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Cognitive dissonance (behavior vs attitude)",
+"Importance, degree of influence, rewards",
+"Reduce by changing behavior, changing attitude, or rationalizing/adding justification"
+],
+"model": "This is cognitive dissonance: his behavior is incompatible with his attitude.\nHis motivation to reduce it depends on how important the issue is to him, how much control he believes he has, and the rewards involved (e.g., social belonging).\nHe can change the behavior (quit or smoke less), change the attitude (decide the risk is small), or justify it (e.g., \"it relieves stress\"); changing the behavior is the healthiest.",
+"rubric": [
+"Gọi đúng tên và giải thích mâu thuẫn (3 điểm)",
+"Nêu đủ 3 yếu tố (3 điểm)",
+"Đề xuất 2 cách giảm dissonance hợp lý (4 điểm)"
+],
+"mist": [
+"Nhầm với emotional dissonance",
+"Bỏ quên yếu tố rewards"
+],
+"e": "",
+"k": "Importance – influence – rewards.",
+"st": "v"
+},
+{
+"id": "C3-S3",
+"ch": 3,
+"tp": "Attitudes and ABC model",
+"d": 2,
+"cog": "P",
+"pg": [
+31,
+37
+],
+"src": "original",
+"q": "Explain the three components of an attitude with a workplace example, and distinguish job satisfaction from organizational commitment.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Cognitive: evaluation; affective: feeling; behavioral: action",
+"Workplace example covering all three",
+"Job satisfaction: positive feeling about the job; commitment: identification with the organization and wish to stay"
+],
+"model": "Cognitive: \"My workload is unfair\"; affective: \"I feel frustrated\"; behavioral: \"I will ask for a transfer\".\nJob satisfaction is a positive feeling about one's job from evaluating its characteristics, while organizational commitment is identifying with the organization and its goals and wanting to remain a member.",
+"rubric": [
+"Ba thành phần đúng kèm ví dụ (6 điểm)",
+"Phân biệt satisfaction và commitment theo đối tượng (4 điểm)"
+],
+"mist": [
+"Coi affective là hành động",
+"Cho rằng hài lòng công việc đồng nghĩa gắn bó tổ chức"
+],
+"e": "",
+"k": "Đối tượng: satisfaction → công việc; commitment → tổ chức.",
+"st": "v"
+}
+]

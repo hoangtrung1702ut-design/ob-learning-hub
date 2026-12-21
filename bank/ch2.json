@@ -1,0 +1,1285 @@
+[
+{
+"id": "C2-01",
+"ch": 2,
+"tp": "Personality and determinants",
+"d": 1,
+"cog": "K",
+"pg": [
+4
+],
+"src": "original",
+"q": "Personality is best defined as:",
+"ty": "mcq",
+"o": [
+"The sum total of ways in which an individual reacts to and interacts with others",
+"The degree to which norms and cues dictate appropriate behavior",
+"The process by which individuals interpret their sensory impressions",
+"The evaluative statements a person makes about objects, people, or events"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là định nghĩa situation strength.",
+"Đây là định nghĩa perception.",
+"Đây là định nghĩa attitudes."
+],
+"e": "Slide: “The sum total of ways in which an individual reacts to and interacts with others”.",
+"k": "Personality ≠ perception (diễn giải) ≠ attitude (đánh giá).",
+"st": "v"
+},
+{
+"id": "C2-02",
+"ch": 2,
+"tp": "Personality and determinants",
+"d": 1,
+"cog": "K",
+"pg": [
+5
+],
+"src": "original",
+"q": "Which of the following is a heredity-based determinant of personality?",
+"ty": "mcq",
+"o": [
+"Temperament determined at conception",
+"Experiences gained in different jobs",
+"Social norms learned at the workplace",
+"Values taught by a family over many years"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Kinh nghiệm là yếu tố môi trường.",
+"Đây thuộc environment/nurture.",
+"Thuộc nurture, không xác định lúc thụ thai."
+],
+"e": "Heredity gồm các yếu tố xác định lúc thụ thai: tầm vóc, khuôn mặt, giới tính, temperament, phản xạ, mức năng lượng.",
+"k": "Determinants: Heredity (nature) + Environment & situation (nurture).",
+"st": "v"
+},
+{
+"id": "C2-03",
+"ch": 2,
+"tp": "Personality and determinants",
+"d": 2,
+"cog": "U",
+"pg": [
+10
+],
+"src": "original",
+"q": "When do we call a characteristic such as \"ambitious\" a personality trait?",
+"ty": "mcq",
+"o": [
+"When a manager requires the person to show it at work",
+"When it appears across many situations and is relatively enduring over time",
+"When it changes completely from one day to the next according to mood",
+"When it appears once in a highly stressful situation"
+],
+"a": 1,
+"w": [
+"Hành vi do bị yêu cầu không phản ánh đặc điểm bền vững.",
+"Đúng – xem phần Giải thích.",
+"Thay đổi liên tục là dấu hiệu của trạng thái (mood), không phải trait.",
+"Một lần trong tình huống đặc biệt chưa đủ là trait."
+],
+"e": "Traits là đặc điểm bền vững mô tả hành vi, xuất hiện ở nhiều tình huống.",
+"k": "Trait = enduring + nhiều tình huống.",
+"st": "v"
+},
+{
+"id": "C2-04",
+"ch": 2,
+"tp": "Situation strength",
+"d": 1,
+"cog": "K",
+"pg": [
+7
+],
+"src": "original",
+"q": "Situation strength refers to the degree to which:",
+"ty": "mcq",
+"o": [
+"Norms, cues, or standards dictate appropriate behavior",
+"Heredity determines a person's physical stature",
+"Group members are attracted to each other",
+"An individual is emotionally stable under pressure"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là yếu tố heredity.",
+"Đây là cohesiveness.",
+"Đây là emotional stability trong Big Five."
+],
+"e": "Situation strength: mức độ chuẩn mực/tín hiệu/tiêu chuẩn chỉ rõ hành vi phù hợp.",
+"k": "Strong situation → ít bộc lộ tính cách; weak situation → bộc lộ tự do.",
+"st": "v"
+},
+{
+"id": "C2-05",
+"ch": 2,
+"tp": "Situation strength",
+"d": 2,
+"cog": "U",
+"pg": [
+7
+],
+"src": "original",
+"q": "In which situation is personality MOST likely to show clearly in behavior?",
+"ty": "mcq",
+"o": [
+"A formal court hearing with a fixed protocol",
+"A casual brainstorming break with no rules about how to act",
+"A final exam with strict invigilation rules",
+"A cockpit procedure that must be followed step by step"
+],
+"a": 1,
+"w": [
+"Strong situation, ít chỗ cho khác biệt cá nhân.",
+"Đúng – xem phần Giải thích.",
+"Quy tắc rõ, áp lực tuân thủ cao – strong situation.",
+"Đây là strong situation, hành vi bị quy định chặt."
+],
+"e": "Weak situation (“anything goes”) cho phép tính cách bộc lộ. Strong situation ép mọi người hành xử giống nhau.",
+"k": "Weak situation → personality matters more.",
+"st": "v"
+},
+{
+"id": "C2-06",
+"ch": 2,
+"tp": "Situation strength",
+"d": 1,
+"cog": "K",
+"pg": [
+8
+],
+"src": "original",
+"q": "Which set lists the four elements of situation strength in organizations?",
+"ty": "mcq",
+"o": [
+"Clarity, consistency, constraints, and consequences",
+"Challenge, commitment, control, and confidence",
+"Context, culture, climate, and conflict",
+"Distinctiveness, consensus, consistency, and causality"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Không phải bốn yếu tố của lý thuyết này.",
+"Không phải các yếu tố của situation strength.",
+"Ba yếu tố đầu thuộc attribution theory."
+],
+"e": "Bốn chữ C: Clarity, Consistency, Constraints, Consequences.",
+"k": "4C của situation strength.",
+"st": "v"
+},
+{
+"id": "C2-07",
+"ch": 2,
+"tp": "Situation strength",
+"d": 3,
+"cog": "P",
+"pg": [
+8
+],
+"src": "original",
+"q": "Which element of situation strength is weak here?",
+"sc": "A new employee receives job instructions from two supervisors. One says to prioritize speed; the other says to prioritize quality even if it is slow.",
+"ty": "mcq",
+"o": [
+"Consequences",
+"Constraints",
+"Clarity",
+"Consistency"
+],
+"a": 3,
+"w": [
+"Consequences là mức hệ quả quan trọng của hành động.",
+"Constraints là giới hạn quyền tự do hành động do lực bên ngoài.",
+"Mỗi chỉ dẫn riêng lẻ đều rõ; vấn đề là chúng mâu thuẫn nhau.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Consistency là mức độ các tín hiệu về nhiệm vụ tương thích với nhau. Bẫy: clarity là tín hiệu có sẵn và rõ, consistency là không mâu thuẫn.",
+"k": "Mâu thuẫn chỉ dẫn → thiếu consistency (cũng gây role conflict).",
+"st": "v"
+},
+{
+"id": "C2-08",
+"ch": 2,
+"tp": "MBTI",
+"d": 1,
+"cog": "K",
+"pg": [
+11
+],
+"src": "original",
+"q": "The Myers-Briggs Type Indicator classifies people on which four dimensions?",
+"ty": "mcq",
+"o": [
+"O, C, E, A, and N",
+"D, I, S, and C",
+"R, I, A, S, E, and C",
+"E/I, S/N, T/F, and J/P"
+],
+"a": 3,
+"w": [
+"Đây là Big Five (OCEAN).",
+"Đây là mô hình DISC.",
+"Đây là sáu kiểu của Holland.",
+"Đúng – xem phần Giải thích."
+],
+"e": "MBTI (100 câu hỏi): Extraverted/Introverted, Sensing/Intuitive, Thinking/Feeling, Judging/Perceiving → 16 types.",
+"k": "MBTI: 4 cặp → 16 loại.",
+"st": "v"
+},
+{
+"id": "C2-09",
+"ch": 2,
+"tp": "MBTI",
+"d": 2,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "According to the MBTI, which description fits a \"Sensing\" type?",
+"ty": "mcq",
+"o": [
+"Relies on unconscious processes and looks at the big picture",
+"Uses reason and logic to handle problems",
+"Practical, prefers routine and order, and focuses on details",
+"Flexible and spontaneous"
+],
+"a": 2,
+"w": [
+"Đây là Intuitive (N).",
+"Đây là Thinking (T).",
+"Đúng – xem phần Giải thích.",
+"Đây là Perceiving (P)."
+],
+"e": "Sensing: thực tế, thích trật tự, chú ý chi tiết. Intuitive: nhìn tổng thể.",
+"k": "S = chi tiết; N = big picture.",
+"st": "v"
+},
+{
+"id": "C2-10",
+"ch": 2,
+"tp": "MBTI",
+"d": 3,
+"cog": "P",
+"pg": [
+13
+],
+"src": "original",
+"q": "Which MBTI preference does she most likely show?",
+"sc": "Linh likes to plan every task in advance, keeps a strict schedule, and feels uncomfortable when plans change at the last minute.",
+"ty": "mcq",
+"o": [
+"Feeling",
+"Intuitive",
+"Perceiving",
+"Judging"
+],
+"a": 3,
+"w": [
+"Feeling liên quan cách ra quyết định dựa trên giá trị, cảm xúc.",
+"Intuitive liên quan cách tiếp nhận thông tin (big picture).",
+"Perceiving linh hoạt, tự phát – ngược lại.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Judging: muốn kiểm soát, thích trật tự và cấu trúc.",
+"k": "J = cấu trúc; P = linh hoạt. “Judging” không có nghĩa là hay phán xét.",
+"st": "v"
+},
+{
+"id": "C2-11",
+"ch": 2,
+"tp": "MBTI",
+"d": 3,
+"cog": "N",
+"pg": [
+12,
+13
+],
+"src": "original",
+"q": "Which MBTI preference is illustrated?",
+"sc": "A manager explains a decision: \"I set emotions aside and compared the costs and risks logically.\"",
+"ty": "mcq",
+"o": [
+"Introversion",
+"Thinking",
+"Feeling",
+"Sensing"
+],
+"a": 1,
+"w": [
+"I/E nói về hướng năng lượng, xã giao.",
+"Đúng – xem phần Giải thích.",
+"Feeling dựa vào giá trị cá nhân và cảm xúc.",
+"Sensing là cách thu thập thông tin chi tiết, không phải cách quyết định bằng logic."
+],
+"e": "Thinking types dùng reason & logic để giải quyết vấn đề.",
+"k": "T/F = cách ra quyết định; S/N = cách nhận thông tin.",
+"st": "v"
+},
+{
+"id": "C2-12",
+"ch": 2,
+"tp": "DISC",
+"d": 1,
+"cog": "K",
+"pg": [
+20,
+21
+],
+"src": "original",
+"q": "In the DISC model, which dimension is task-oriented and action-oriented, focusing on results?",
+"ty": "mcq",
+"o": [
+"Steadiness",
+"Conscientiousness",
+"Dominance",
+"Influence"
+],
+"a": 2,
+"w": [
+"Steadiness thiên về ổn định, hỗ trợ.",
+"C thiên về chính xác, tuân thủ quy chuẩn.",
+"Đúng – xem phần Giải thích.",
+"Influence thiên về con người, giao tiếp, thuyết phục."
+],
+"e": "DISC: Dominance (nhiệm vụ, hành động), Influence (con người), Steadiness, Conscientiousness/Compliance.",
+"k": "D – I – S – C.",
+"st": "v"
+},
+{
+"id": "C2-13",
+"ch": 2,
+"tp": "Big Five",
+"d": 1,
+"cog": "K",
+"pg": [
+22
+],
+"src": "original",
+"q": "Which Big Five factor describes a person who is responsible, dependable, persistent, and organized?",
+"ty": "mcq",
+"o": [
+"Extraversion",
+"Openness to experience",
+"Agreeableness",
+"Conscientiousness"
+],
+"a": 3,
+"w": [
+"Extraversion: hòa đồng, quảng giao, quyết đoán.",
+"Openness: tưởng tượng, nhạy cảm, tò mò.",
+"Agreeableness: tốt tính, hợp tác, tin người.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Conscientiousness (tận tâm) gắn với trách nhiệm, đáng tin, kiên trì, ngăn nắp.",
+"k": "C = responsible, dependable, persistent, organized.",
+"st": "v"
+},
+{
+"id": "C2-14",
+"ch": 2,
+"tp": "Big Five",
+"d": 1,
+"cog": "K",
+"pg": [
+22
+],
+"src": "original",
+"q": "\"Good natured, cooperative, and trusting\" describes which Big Five factor?",
+"ty": "mcq",
+"o": [
+"Conscientiousness",
+"Extraversion",
+"Emotional stability",
+"Agreeableness"
+],
+"a": 3,
+"w": [
+"Conscientiousness: responsible, organized.",
+"Extraversion: sociable, gregarious, assertive.",
+"Ổn định cảm xúc: bình tĩnh, tự tin, an tâm.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Agreeableness (dễ chịu) = good natured, cooperative, trusting.",
+"k": "A = hợp tác, tin tưởng.",
+"st": "v"
+},
+{
+"id": "C2-15",
+"ch": 2,
+"tp": "Big Five",
+"d": 2,
+"cog": "U",
+"pg": [
+22
+],
+"src": "original",
+"q": "An individual who is often nervous, depressed, and insecure would score:",
+"ty": "mcq",
+"o": [
+"Low on emotional stability",
+"High on extraversion",
+"Low on openness to experience",
+"High on conscientiousness"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Extraversion cao là hòa đồng, quyết đoán.",
+"Openness thấp là ít tò mò, thích quen thuộc.",
+"Conscientiousness cao là trách nhiệm, ngăn nắp."
+],
+"e": "Emotional stability (ngược với neuroticism): tích cực là calm, self-confident, secure; tiêu cực là nervous, depressed, insecure.",
+"k": "Neuroticism cao = emotional stability thấp.",
+"st": "v"
+},
+{
+"id": "C2-16",
+"ch": 2,
+"tp": "Big Five at work",
+"d": 2,
+"cog": "U",
+"pg": [
+24,
+25
+],
+"src": "original",
+"q": "According to the chapter, which trait is most directly linked to developing more job knowledge, exerting greater effort, and performing better?",
+"ty": "mcq",
+"o": [
+"Extraversion",
+"Agreeableness",
+"Openness",
+"Conscientiousness"
+],
+"a": 3,
+"w": [
+"Extroverts vui hơn trong công việc và có kỹ năng xã hội tốt.",
+"Agreeable people tốt trong bối cảnh xã hội.",
+"Open people sáng tạo, có thể là lãnh đạo tốt.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Slide: người tận tâm tích lũy nhiều kiến thức công việc, nỗ lực hơn và có hiệu suất cao hơn.",
+"k": "Conscientiousness → performance.",
+"st": "v"
+},
+{
+"id": "C2-17",
+"ch": 2,
+"tp": "Big Five at work",
+"d": 2,
+"cog": "U",
+"pg": [
+24,
+25
+],
+"src": "original",
+"q": "Which trait is most strongly associated with creativity and adaptability to change?",
+"ty": "mcq",
+"o": [
+"Conscientiousness",
+"Openness to experience",
+"Emotional stability",
+"Agreeableness"
+],
+"a": 1,
+"w": [
+"Liên quan hiệu suất, tính bền bỉ, không phải sáng tạo.",
+"Đúng – xem phần Giải thích.",
+"Liên quan sự hài lòng công việc/cuộc sống và ít stress.",
+"Liên quan được yêu mến, tuân thủ, ít hành vi lệch chuẩn."
+],
+"e": "Openness: sáng tạo hơn, học tập/đào tạo tốt, thích nghi thay đổi, tiềm năng lãnh đạo.",
+"k": "Openness → creativity, adaptability.",
+"st": "v"
+},
+{
+"id": "C2-18",
+"ch": 2,
+"tp": "Big Five at work",
+"d": 3,
+"cog": "P",
+"pg": [
+24
+],
+"src": "original",
+"q": "Which Big Five trait should the firm weigh most heavily?",
+"sc": "A firm needs a person for a role where lower deviant behavior and being well liked by colleagues matter most.",
+"ty": "mcq",
+"o": [
+"Emotional stability",
+"Agreeableness",
+"Extraversion",
+"Openness to experience"
+],
+"a": 1,
+"w": [
+"Gắn với hài lòng và ít stress.",
+"Đúng – xem phần Giải thích.",
+"Extraversion gắn với kỹ năng giao tiếp, nổi bật xã hội, lãnh đạo.",
+"Gắn với sáng tạo và học hỏi."
+],
+"e": "Biểu đồ: agreeableness → được yêu mến hơn, tuân thủ hơn → hiệu suất cao hơn và ít deviant behavior.",
+"k": "Agreeableness → liked, compliant → ít deviance.",
+"st": "v"
+},
+{
+"id": "C2-19",
+"ch": 2,
+"tp": "Big Five at work",
+"d": 3,
+"cog": "N",
+"pg": [
+24,
+25
+],
+"src": "original",
+"q": "Which statement about the Big Five and work behavior is NOT supported by the chapter?",
+"ty": "mcq",
+"o": [
+"Conscientiousness is linked to higher performance and leadership",
+"Openness is linked to training performance and adapting to change",
+"Extraversion mainly lowers performance because extroverts dislike social contact",
+"Emotional stability is linked to higher job satisfaction and lower stress"
+],
+"a": 2,
+"w": [
+"Đúng theo chương.",
+"Đúng theo chương.",
+"Đúng – xem phần Giải thích.",
+"Đúng theo chương."
+],
+"e": "Ngược lại: extraversion gắn với hiệu suất cao hơn, lãnh đạo và sự hài lòng nhờ kỹ năng giao tiếp.",
+"k": "Extraversion → social skills, performance, leadership, satisfaction.",
+"st": "v"
+},
+{
+"id": "C2-20",
+"ch": 2,
+"tp": "Big Five and learning styles",
+"d": 2,
+"cog": "K",
+"pg": [
+26
+],
+"src": "original",
+"q": "\"Connecting and applying new ideas to existing knowledge and personal experiences\" is:",
+"ty": "mcq",
+"o": [
+"Methodical study",
+"Fact retention",
+"Synthesis-analysis",
+"Elaborative processing"
+],
+"a": 3,
+"w": [
+"Là học cẩn thận, có phương pháp, hoàn thành bài đúng hạn.",
+"Là ghi nhớ ý chính để làm bài thi.",
+"Là xử lý thông tin, phân loại và sắp xếp thành hệ thống thứ bậc.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Elaborative processing: liên hệ và áp dụng ý mới vào kiến thức, trải nghiệm của mình.",
+"k": "4 styles: synthesis-analysis, elaborative, methodical, fact retention.",
+"st": "v"
+},
+{
+"id": "C2-21",
+"ch": 2,
+"tp": "Big Five and learning styles",
+"d": 2,
+"cog": "U",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which Big Five factor is negatively related to all four learning styles?",
+"ty": "mcq",
+"o": [
+"Conscientiousness",
+"Neuroticism",
+"Agreeableness",
+"Extraversion"
+],
+"a": 1,
+"w": [
+"Conscientiousness tương quan dương với cả 4.",
+"Đúng – xem phần Giải thích.",
+"Agreeableness dương với synthesis-analysis và elaborative.",
+"Extraversion dương với elaborative processing."
+],
+"e": "Neuroticism (bất ổn cảm xúc) (−) với cả bốn phong cách học.",
+"k": "Conscientiousness (+4), Neuroticism (−4).",
+"st": "v"
+},
+{
+"id": "C2-22",
+"ch": 2,
+"tp": "Big Five and learning styles",
+"d": 3,
+"cog": "N",
+"pg": [
+27
+],
+"src": "original",
+"q": "According to the research cited, which learning styles is this student most likely to favor?",
+"sc": "A student scores high on openness but average on all other traits.",
+"ty": "mcq",
+"o": [
+"Methodical study and fact retention",
+"Only fact retention",
+"All four styles equally",
+"Synthesis-analysis and elaborative processing"
+],
+"a": 3,
+"w": [
+"Hai phong cách này gắn chủ yếu với conscientiousness.",
+"Openness không được nêu là liên quan fact retention.",
+"Tương quan dương cả 4 là của conscientiousness.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Agreeableness và openness tương quan dương với synthesis-analysis và elaborative processing.",
+"k": "Openness/Agreeableness → synthesis-analysis + elaborative.",
+"st": "v"
+},
+{
+"id": "C2-23",
+"ch": 2,
+"tp": "Holland and fit",
+"d": 1,
+"cog": "K",
+"pg": [
+28
+],
+"src": "original",
+"q": "According to Holland's personality–job fit theory, the fit between personality type and occupational environment determines:",
+"ty": "mcq",
+"o": [
+"Satisfaction and turnover",
+"Heredity and temperament",
+"Group norms and status",
+"Salary and job title"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là yếu tố quyết định tính cách, không phải kết quả của fit.",
+"Thuộc chủ đề nhóm.",
+"Lý thuyết không nói về lương hay chức danh."
+],
+"e": "Holland: sáu kiểu tính cách; mức phù hợp với môi trường nghề quyết định sự hài lòng và nghỉ việc.",
+"k": "Person–job fit → satisfaction, turnover.",
+"st": "v"
+},
+{
+"id": "C2-24",
+"ch": 2,
+"tp": "Holland and fit",
+"d": 2,
+"cog": "P",
+"pg": [
+29
+],
+"src": "original",
+"q": "A social worker, a teacher, and a counselor are typical of which Holland type?",
+"ty": "mcq",
+"o": [
+"Conventional",
+"Social",
+"Enterprising",
+"Investigative"
+],
+"a": 1,
+"w": [
+"Conventional: kế toán, giao dịch viên, nhân viên lưu trữ.",
+"Đúng – xem phần Giải thích.",
+"Enterprising: luật sư, môi giới, PR, quản lý doanh nghiệp nhỏ.",
+"Investigative: nhà sinh học, kinh tế, toán, phóng viên."
+],
+"e": "Social (helpers): nhân viên xã hội, giáo viên, tư vấn, tâm lý lâm sàng.",
+"k": "Social = helpers.",
+"st": "v"
+},
+{
+"id": "C2-25",
+"ch": 2,
+"tp": "Holland and fit",
+"d": 3,
+"cog": "P",
+"pg": [
+29
+],
+"src": "original",
+"q": "Which Holland type fits him best?",
+"sc": "Minh enjoys persuading people, leading a small shop, and negotiating deals.",
+"ty": "mcq",
+"o": [
+"Artistic",
+"Realistic",
+"Enterprising",
+"Conventional"
+],
+"a": 2,
+"w": [
+"Artistic: họa sĩ, nhạc sĩ, nhà văn, trang trí nội thất.",
+"Realistic: thợ máy, nông dân, công nhân lắp ráp.",
+"Đúng – xem phần Giải thích.",
+"Conventional: thích quy củ, số liệu, hồ sơ."
+],
+"e": "Enterprising (persuaders): luật sư, môi giới bất động sản, PR, quản lý doanh nghiệp nhỏ.",
+"k": "Enterprising = persuaders; Conventional = organizers.",
+"st": "v"
+},
+{
+"id": "C2-26",
+"ch": 2,
+"tp": "Holland and fit",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which statement describes person–organization fit rather than person–job fit?",
+"ty": "mcq",
+"o": [
+"People are attracted to organizations that match their values and leave when incompatible",
+"Job satisfaction depends on matching personality type to the occupation",
+"Six personality types are matched with six occupational environments",
+"A person with a realistic type is always placed in a farming, mechanical, or assembly job"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây vẫn là person–job fit.",
+"Đây là personality–job fit của Holland.",
+"Ví dụ của person–job fit."
+],
+"e": "Person–organization fit: phù hợp giữa giá trị cá nhân và tổ chức.",
+"k": "P–J fit: nghề; P–O fit: tổ chức & values.",
+"st": "v"
+},
+{
+"id": "C2-27",
+"ch": 2,
+"tp": "Perception and factors",
+"d": 1,
+"cog": "K",
+"pg": [
+32
+],
+"src": "original",
+"q": "Perception is the process by which individuals:",
+"ty": "mcq",
+"o": [
+"Influence a group toward the achievement of goals",
+"Organize and interpret sensory impressions to give meaning to their environment",
+"Feel intense emotions directed at a specific object",
+"React to and interact with other people in relatively consistent ways"
+],
+"a": 1,
+"w": [
+"Đây là leadership.",
+"Đúng – xem phần Giải thích.",
+"Đây là emotion.",
+"Đây là personality."
+],
+"e": "Perception: tổ chức và diễn giải cảm giác để tạo ý nghĩa; hành vi dựa trên cái ta nhận thức, không hẳn là thực tế.",
+"k": "Perception = organize + interpret.",
+"st": "v"
+},
+{
+"id": "C2-28",
+"ch": 2,
+"tp": "Perception and factors",
+"d": 2,
+"cog": "P",
+"pg": [
+34
+],
+"src": "original",
+"q": "Which factor influencing perception is mainly at work?",
+"sc": "Because he has just been studying electric cars, Nam now notices them everywhere on the street.",
+"ty": "mcq",
+"o": [
+"A factor in heredity, such as temperament",
+"A factor in the situation, such as time of day",
+"A factor in the target, such as its size",
+"A factor in the perceiver, such as his interests"
+],
+"a": 3,
+"w": [
+"Heredity là yếu tố tính cách, không phải ba nhóm yếu tố tri giác.",
+"Tình huống không đề cập thời điểm hay bối cảnh.",
+"Ở đây xe không đổi; thay đổi nằm ở người quan sát.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Ba nhóm: perceiver (attitudes, motives, interests, experience, expectations), target, situation.",
+"k": "Perceiver – Target – Situation.",
+"st": "v"
+},
+{
+"id": "C2-29",
+"ch": 2,
+"tp": "Perception and factors",
+"d": 2,
+"cog": "U",
+"pg": [
+34
+],
+"src": "original",
+"q": "Which of the following is a characteristic of the TARGET that affects perception?",
+"ty": "mcq",
+"o": [
+"Novelty",
+"Work setting",
+"Expectations",
+"Motives"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là yếu tố của situation.",
+"Là yếu tố của perceiver.",
+"Là yếu tố của perceiver."
+],
+"e": "Target: novelty, motion, sounds, size, background, proximity, similarity.",
+"k": "Target ≠ perceiver: cái được nhìn vs người nhìn.",
+"st": "v"
+},
+{
+"id": "C2-30",
+"ch": 2,
+"tp": "Perception and factors",
+"d": 3,
+"cog": "K",
+"pg": [
+35
+],
+"src": "original",
+"q": "Which order correctly describes the perceptual process?",
+"ty": "mcq",
+"o": [
+"Selection → observation → response → organization → interpretation",
+"Observation → interpretation → selection → response → organization",
+"Observation → selection → organization → interpretation → response",
+"Organization → observation → interpretation → selection → response"
+],
+"a": 2,
+"w": [
+"Phải quan sát trước khi chọn lọc.",
+"Diễn giải diễn ra sau khi chọn lọc và tổ chức.",
+"Đúng – xem phần Giải thích.",
+"Không thể tổ chức thông tin chưa quan sát."
+],
+"e": "Quan sát → chọn lọc → tổ chức → diễn giải → phản ứng; các bước giữa dùng short-cuts nên dễ sai lệch.",
+"k": "O – S – O – I – R.",
+"st": "v"
+},
+{
+"id": "C2-31",
+"ch": 2,
+"tp": "Attribution theory",
+"d": 2,
+"cog": "U",
+"pg": [
+37
+],
+"src": "original",
+"q": "In attribution theory, \"consensus\" asks whether:",
+"ty": "mcq",
+"o": [
+"Other people facing a similar situation respond in the same way",
+"The person behaves differently in different situations",
+"The observer agrees with the person's values",
+"The person responds the same way over time"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là distinctiveness.",
+"Không phải tiêu chí quy kết.",
+"Đây là consistency."
+],
+"e": "Distinctiveness: khác nhau giữa các tình huống; consensus: người khác có làm giống không; consistency: lặp lại theo thời gian.",
+"k": "Consensus = nhiều NGƯỜI; consistency = nhiều LẦN; distinctiveness = nhiều TÌNH HUỐNG.",
+"st": "v"
+},
+{
+"id": "C2-32",
+"ch": 2,
+"tp": "Attribution theory",
+"d": 3,
+"cog": "P",
+"pg": [
+38
+],
+"src": "original",
+"q": "What attribution is most likely?",
+"sc": "Hoa is often late for work, her classes, and meetings with friends. Her colleagues are almost never late. She has been late like this for months.",
+"ty": "mcq",
+"o": [
+"External, because distinctiveness is low, consensus is low, and consistency is high",
+"External, because distinctiveness is high, consensus is high, and consistency is low",
+"Internal, because distinctiveness is low, consensus is low, and consistency is high",
+"Internal, because distinctiveness is high, consensus is high, and consistency is low"
+],
+"a": 2,
+"w": [
+"Bộ ba low–low–high chỉ về nguyên nhân bên trong.",
+"Không khớp dữ kiện: cô ấy trễ ở mọi nơi và thường xuyên.",
+"Đúng – xem phần Giải thích.",
+"Nhãn nguyên nhân và bộ tiêu chí đều không khớp."
+],
+"e": "Trễ ở nhiều nơi (distinctiveness thấp), người khác không trễ (consensus thấp), kéo dài (consistency cao) → internal.",
+"k": "Internal: Low D, Low Cns, High Csy.",
+"st": "v"
+},
+{
+"id": "C2-33",
+"ch": 2,
+"tp": "Attribution theory",
+"d": 3,
+"cog": "N",
+"pg": [
+37,
+38
+],
+"src": "original",
+"q": "How should a manager most reasonably attribute Tuan's lateness?",
+"sc": "One morning a heavy flood blocks the main road, and almost every employee arrives late, including Tuan, who is normally punctual.",
+"ty": "mcq",
+"o": [
+"Externally, because his consistency of lateness is very high",
+"Internally, because consensus among employees is high",
+"Externally, because consensus is high and the behavior is unusual for him",
+"Internally, because he arrived later than the official start time"
+],
+"a": 2,
+"w": [
+"Anh ấy thường đúng giờ, consistency của việc trễ thấp.",
+"Consensus cao chỉ về nguyên nhân bên ngoài.",
+"Đúng – xem phần Giải thích.",
+"Chỉ nhìn kết quả là fundamental attribution error."
+],
+"e": "Nhiều người cùng trễ (consensus cao), anh ấy hiếm khi trễ (consistency thấp, distinctiveness cao) → external.",
+"k": "High consensus → external.",
+"st": "v"
+},
+{
+"id": "C2-34",
+"ch": 2,
+"tp": "Perceptual biases",
+"d": 2,
+"cog": "U",
+"pg": [
+40,
+41
+],
+"src": "original",
+"q": "Which two biases are illustrated, in that order?",
+"sc": "A manager says, \"My team missed the target because they are lazy,\" but when the manager misses a target, \"the market was bad.\"",
+"ty": "mcq",
+"o": [
+"Projection and fundamental attribution error",
+"Self-serving bias and halo effect",
+"Stereotyping and selective perception",
+"Fundamental attribution error and self-serving bias"
+],
+"a": 3,
+"w": [
+"Projection là gán đặc điểm của mình cho người khác.",
+"Câu đầu là đánh giá người khác, không phải self-serving.",
+"Không có đánh giá theo nhóm hay chọn lọc thông tin.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Đánh giá người khác: phóng đại yếu tố bên trong (FAE). Đánh giá mình: thất bại do bên ngoài (self-serving).",
+"k": "FAE: về người khác; Self-serving: về bản thân.",
+"st": "v"
+},
+{
+"id": "C2-35",
+"ch": 2,
+"tp": "Perceptual biases",
+"d": 2,
+"cog": "P",
+"pg": [
+43
+],
+"src": "original",
+"q": "Which error is this?",
+"sc": "An interviewer is impressed that a candidate dresses elegantly and therefore assumes she is also intelligent and hardworking.",
+"ty": "mcq",
+"o": [
+"Halo effect",
+"Stereotyping",
+"Projection",
+"Contrast effect"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Stereotyping dựa trên nhóm mà người đó thuộc về, không phải một đặc điểm cá nhân.",
+"Projection là gán đặc điểm của chính mình cho người khác.",
+"Contrast là đánh giá bằng cách so với người khác."
+],
+"e": "Halo effect: từ một đặc điểm suy ra ấn tượng chung (tích cực hoặc tiêu cực).",
+"k": "Halo: 1 đặc điểm → toàn bộ; Stereotype: 1 nhóm → cá nhân.",
+"st": "v"
+},
+{
+"id": "C2-36",
+"ch": 2,
+"tp": "Perceptual biases",
+"d": 3,
+"cog": "P",
+"pg": [
+44
+],
+"src": "original",
+"q": "Which effect explains the high rating?",
+"sc": "A candidate gives an average interview, but the panel rates him highly because the two candidates before him were very weak.",
+"ty": "mcq",
+"o": [
+"Similar-to-me effect",
+"Contrast effect",
+"Primacy effect",
+"Halo effect"
+],
+"a": 1,
+"w": [
+"Không nói về sự giống nhau giữa ứng viên và hội đồng.",
+"Đúng – xem phần Giải thích.",
+"Primacy là nhớ rõ cái đầu tiên; ở đây là so sánh với người trước.",
+"Không có một đặc điểm nổi bật nào lan sang đánh giá chung."
+],
+"e": "Contrast effect: đánh giá bị ảnh hưởng bởi so sánh với người xếp cao/thấp hơn.",
+"k": "“Con nhà người ta” → contrast.",
+"st": "v"
+},
+{
+"id": "C2-37",
+"ch": 2,
+"tp": "Perceptual biases",
+"d": 2,
+"cog": "U",
+"pg": [
+46
+],
+"src": "original",
+"q": "A supervisor bases the annual appraisal mostly on what the employee did in the last two weeks. This is the:",
+"ty": "mcq",
+"o": [
+"Anchoring bias",
+"Hindsight bias",
+"Recency effect",
+"Primacy effect"
+],
+"a": 2,
+"w": [
+"Anchoring là bám vào thông tin ban đầu.",
+"Hindsight là tin rằng mình đã đoán được sau khi biết kết quả.",
+"Đúng – xem phần Giải thích.",
+"Primacy là ấn tượng từ thông tin đầu tiên."
+],
+"e": "Recency: thông tin gần nhất được nhớ rõ nhất.",
+"k": "Recency = gần đây; Primacy = đầu tiên.",
+"st": "v"
+},
+{
+"id": "C2-38",
+"ch": 2,
+"tp": "Decision biases",
+"d": 3,
+"cog": "P",
+"pg": [
+47,
+48
+],
+"src": "original",
+"q": "Which bias is this?",
+"sc": "A recruiter believes a candidate is excellent and then searches only for evidence that supports this view, ignoring warning signs in references.",
+"ty": "mcq",
+"o": [
+"Overconfidence bias",
+"Confirmation bias",
+"Anchoring bias",
+"Availability bias"
+],
+"a": 1,
+"w": [
+"Overconfidence là quá tin vào năng lực của mình.",
+"Đúng – xem phần Giải thích.",
+"Anchoring là không điều chỉnh đủ khỏi thông tin ban đầu (con số, mốc), trọng tâm không phải tìm bằng chứng ủng hộ.",
+"Availability là dựa vào thông tin sẵn có, dễ nhớ."
+],
+"e": "Confirmation: tìm thông tin khẳng định lựa chọn cũ, xem nhẹ thông tin trái ngược.",
+"k": "Confirmation = chỉ nghe điều ủng hộ mình.",
+"st": "v"
+},
+{
+"id": "C2-39",
+"ch": 2,
+"tp": "Decision biases",
+"d": 3,
+"cog": "P",
+"pg": [
+49
+],
+"src": "original",
+"q": "Which bias is shown?",
+"sc": "A company has spent large sums on a failing software project. The director adds even more money because \"we have already invested so much.\"",
+"ty": "mcq",
+"o": [
+"Hindsight bias",
+"Randomness error",
+"Escalation of commitment",
+"Availability bias"
+],
+"a": 2,
+"w": [
+"Hindsight là ảo tưởng “tôi biết trước mà” sau khi có kết quả.",
+"Randomness error là tin dự đoán được kết quả ngẫu nhiên.",
+"Đúng – xem phần Giải thích.",
+"Availability là phán đoán theo thông tin dễ nhớ."
+],
+"e": "Escalation of commitment: tăng cam kết với quyết định cũ bất chấp thông tin tiêu cực.",
+"k": "“Đã lỡ đầu tư” → escalation of commitment.",
+"st": "v"
+},
+{
+"id": "C2-40",
+"ch": 2,
+"tp": "Decision biases",
+"d": 2,
+"cog": "U",
+"pg": [
+49
+],
+"src": "original",
+"q": "\"The tendency to believe falsely, after an outcome is known, that one would have accurately predicted it\" is:",
+"ty": "mcq",
+"o": [
+"Overconfidence bias",
+"Confirmation bias",
+"Hindsight bias",
+"Randomness error"
+],
+"a": 2,
+"w": [
+"Là quá tự tin vào khả năng, không gắn với việc đã biết kết quả.",
+"Là tìm thông tin ủng hộ niềm tin.",
+"Đúng – xem phần Giải thích.",
+"Là tin rằng dự đoán được sự kiện ngẫu nhiên (trước khi xảy ra)."
+],
+"e": "Hindsight: “I knew it all along” sau khi đã biết kết quả.",
+"k": "Hindsight = sau khi biết; Randomness = tưởng đoán được ngẫu nhiên.",
+"st": "v"
+},
+{
+"id": "C2-S1",
+"ch": 2,
+"tp": "Attribution theory",
+"d": 2,
+"cog": "U",
+"pg": [
+37,
+38
+],
+"src": "original",
+"q": "Explain the three factors of attribution theory and how their combination points to an internal or external cause.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Distinctiveness: different behavior in different situations",
+"Consensus: others in the same situation respond the same way",
+"Consistency: same response over time",
+"Internal: low distinctiveness, low consensus, high consistency"
+],
+"model": "Attribution theory says we try to decide whether behavior is internally or externally caused.\nDistinctiveness asks whether the person behaves differently in different situations; consensus asks whether others facing the same situation behave the same way; consistency asks whether the person behaves this way over time.\nLow distinctiveness, low consensus and high consistency suggest an internal cause; high distinctiveness, high consensus and low consistency suggest an external cause.",
+"rubric": [
+"Định nghĩa đúng 3 yếu tố (6 điểm)",
+"Nêu đúng tổ hợp internal (2 điểm)",
+"Nêu đúng tổ hợp external hoặc có ví dụ (2 điểm)"
+],
+"mist": [
+"Đảo nghĩa consensus và consistency",
+"Cho rằng high consensus dẫn đến internal"
+],
+"e": "",
+"k": "Consensus = người khác; consistency = theo thời gian; distinctiveness = tình huống khác.",
+"st": "v"
+},
+{
+"id": "C2-S2",
+"ch": 2,
+"tp": "Perceptual biases",
+"d": 3,
+"cog": "P",
+"pg": [
+40,
+43,
+46
+],
+"src": "original",
+"q": "Identify at least two perceptual errors and suggest how to make the appraisal fairer.",
+"sc": "During appraisal, a manager rates Mai \"poor\" on every criterion because she was late last week, and says she is careless by nature, although heavy road construction affected the whole office that week.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Halo (horn) effect: one negative feature colors all criteria",
+"Fundamental attribution error: ignores external cause",
+"Recency effect: only last week considered",
+"Remedy: evidence across the whole period, separate criteria, check external causes"
+],
+"model": "The manager shows a negative halo effect (lateness colors every criterion), the fundamental attribution error (blaming her nature despite an external cause) and possibly a recency effect (judging by last week only).\nA fairer appraisal rates each criterion separately, uses evidence from the whole period, checks whether others were also late (consensus) and asks for Mai's explanation.",
+"rubric": [
+"Nêu đúng ít nhất hai lỗi và gắn với dữ kiện (6 điểm)",
+"Đề xuất cách khắc phục cụ thể, khả thi (4 điểm)"
+],
+"mist": [
+"Chỉ gọi tên lỗi mà không chỉ dấu hiệu trong tình huống",
+"Gọi nhầm là stereotyping dù không có đánh giá theo nhóm"
+],
+"e": "",
+"k": "Luôn nêu: tên lỗi + dấu hiệu trong case + cách giảm.",
+"st": "v"
+},
+{
+"id": "C2-S3",
+"ch": 2,
+"tp": "Holland and fit",
+"d": 2,
+"cog": "U",
+"pg": [
+28,
+29
+],
+"src": "original",
+"q": "Differentiate person–job fit and person–organization fit. Give one example of each.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Person–job fit: six personality types matched with occupational environments; affects satisfaction and turnover",
+"Person–organization fit: values match attracts and selects people; incompatibility leads to leaving",
+"Example for each"
+],
+"model": "Person–job fit (Holland) matches personality type to the occupation; a good fit raises satisfaction and lowers turnover, e.g., a Social type working as a counselor.\nPerson–organization fit is about matching the person's values with the organization; people are attracted to and selected by compatible organizations and leave when incompatible, e.g., someone who values sustainability joining a green company.",
+"rubric": [
+"Giải thích đúng P–J fit (4 điểm)",
+"Giải thích đúng P–O fit (4 điểm)",
+"Ví dụ phù hợp (2 điểm)"
+],
+"mist": [
+"Lẫn values (P–O) với loại công việc (P–J)"
+],
+"e": "",
+"k": "P–J: tính cách–nghề; P–O: giá trị–tổ chức.",
+"st": "v"
+}
+]

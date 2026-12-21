@@ -1,0 +1,14 @@
+# Không đưa slide, giáo trình, tài liệu gốc của môn học lên kho công khai
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+slides/
+sources/
+materials/
+
+# Tệp sinh ra khi chạy
+__pycache__/
+*.pyc
+test/*.png

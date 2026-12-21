@@ -1,0 +1,1280 @@
+[
+{
+"id": "C1-01",
+"ch": 1,
+"tp": "Organization, management, behavior",
+"d": 1,
+"cog": "K",
+"pg": [
+5
+],
+"src": "original",
+"q": "According to the chapter, an organization is best described as:",
+"ty": "mcq",
+"o": [
+"A single structure in which all parts act independently",
+"A complex system that includes a variety of subsystems",
+"A group of two people who share the same personal goals",
+"A set of rules that controls employees without any interaction"
+],
+"a": 1,
+"w": [
+"Slide nhấn mạnh tổ chức là hệ thống phức hợp; các bộ phận liên hệ với nhau chứ không độc lập.",
+"Đúng – xem phần Giải thích.",
+"Đây không phải định nghĩa tổ chức; mục tiêu cá nhân giống nhau chưa tạo ra hệ thống.",
+"Luật lệ chỉ là một phần của cấu trúc, không phải bản thân tổ chức."
+],
+"e": "Slide định nghĩa organization là “a complex system including variety of subsystems” – một hệ thống gồm nhiều hệ thống con tương tác.",
+"k": "Organization = hệ thống phức hợp gồm nhiều subsystems.",
+"st": "v"
+},
+{
+"id": "C1-02",
+"ch": 1,
+"tp": "Organization, management, behavior",
+"d": 1,
+"cog": "K",
+"pg": [
+6
+],
+"src": "original",
+"q": "Which statement best defines management?",
+"ty": "mcq",
+"o": [
+"Studying how societies and cultures shape human activities",
+"Getting things done efficiently and effectively through and with other people",
+"Predicting individual behavior from gut feelings and common sense",
+"Doing all technical tasks personally so that quality is guaranteed"
+],
+"a": 1,
+"w": [
+"Đó là mô tả gần với Anthropology, không phải management.",
+"Đúng – xem phần Giải thích.",
+"Đây là cách tiếp cận intuition, không phải định nghĩa management.",
+"Quản trị là làm việc THÔNG QUA và CÙNG người khác, không phải tự làm hết."
+],
+"e": "Management là quá trình hoàn thành công việc một cách hiệu suất (efficiently) và hiệu quả (effectively), thông qua và cùng với người khác.",
+"k": "Management = getting things done efficiently & effectively through and with others.",
+"st": "v"
+},
+{
+"id": "C1-03",
+"ch": 1,
+"tp": "Organization, management, behavior",
+"d": 1,
+"cog": "K",
+"pg": [
+6
+],
+"src": "original",
+"q": "A person who coordinates and oversees the work of other people so that organizational goals can be accomplished is called a:",
+"ty": "mcq",
+"o": [
+"Follower",
+"Manager",
+"Mediator",
+"Specialist"
+],
+"a": 1,
+"w": [
+"Follower là người đi theo sự dẫn dắt, không chịu trách nhiệm điều phối người khác.",
+"Đúng – xem phần Giải thích.",
+"Mediator là bên thứ ba trung lập giúp giải quyết xung đột/đàm phán.",
+"Specialist giỏi một chuyên môn, không nhất thiết điều phối công việc của người khác."
+],
+"e": "Đây đúng là định nghĩa manager trên slide: người điều phối và giám sát công việc của người khác để đạt mục tiêu tổ chức.",
+"k": "Manager = coordinates & oversees others’ work to accomplish organizational goals.",
+"st": "v"
+},
+{
+"id": "C1-04",
+"ch": 1,
+"tp": "Organization, management, behavior",
+"d": 2,
+"cog": "U",
+"pg": [
+7
+],
+"src": "original",
+"q": "Which of the following is NOT consistent with the chapter's view of behavior?",
+"ty": "mcq",
+"o": [
+"Behavior is always predictable, so every organizational problem has one perfect solution",
+"Behavior is an action or reaction to a situation or stimulus",
+"Behavior can be conscious or unconscious and overt or covert",
+"Behavior can be partially understood even though it is sometimes unpredictable"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là định nghĩa behavior trên slide nên nhất quán.",
+"Slide nêu đúng các cặp đặc điểm này.",
+"Slide nói đúng như vậy: đôi khi khó đoán nhưng hiểu được một phần."
+],
+"e": "Vì behavior đôi khi không đoán được và chỉ hiểu được một phần, chương kết luận: không có giải pháp hoàn hảo cho các vấn đề tổ chức. Bẫy: từ “always” và “perfect”.",
+"k": "There are no perfect solutions to organizational problems.",
+"st": "v"
+},
+{
+"id": "C1-05",
+"ch": 1,
+"tp": "OB definition and core topics",
+"d": 1,
+"cog": "K",
+"pg": [
+8
+],
+"src": "original",
+"q": "Organizational behavior (OB) investigates the impact of which three factors on behavior within organizations?",
+"ty": "mcq",
+"o": [
+"Individuals, markets, and technology",
+"Groups, strategy, and finance",
+"Leaders, customers, and suppliers",
+"Individuals, groups, and structure"
+],
+"a": 3,
+"w": [
+"Market và technology là yếu tố môi trường, không nằm trong định nghĩa OB.",
+"Strategy và finance thuộc môn khác.",
+"Đây là các bên liên quan, không phải ba yếu tố trong định nghĩa.",
+"Đúng – xem phần Giải thích."
+],
+"e": "OB là lĩnh vực nghiên cứu tác động của individuals, groups và structure lên hành vi trong tổ chức, nhằm cải thiện effectiveness.",
+"k": "OB: individuals + groups + structure → behavior → improve organizational effectiveness.",
+"st": "v"
+},
+{
+"id": "C1-06",
+"ch": 1,
+"tp": "OB definition and core topics",
+"d": 2,
+"cog": "U",
+"pg": [
+8
+],
+"src": "original",
+"q": "What is the ultimate purpose of applying OB knowledge?",
+"ty": "mcq",
+"o": [
+"To describe national cultures for academic interest only",
+"To reduce every employee to a single personality type",
+"To improve an organization's effectiveness",
+"To replace managerial judgment with fixed universal laws"
+],
+"a": 2,
+"w": [
+"OB có mục đích ứng dụng, không chỉ mô tả để biết.",
+"Trái với “the whole person” và sự khác biệt cá nhân.",
+"Đúng – xem phần Giải thích.",
+"OB không đưa ra quy luật tuyệt đối; nó hỗ trợ phán đoán của quản lý."
+],
+"e": "Định nghĩa nhấn mạnh “for the purpose of applying such knowledge toward improving an organization’s effectiveness”.",
+"k": "Mục đích của OB: cải thiện hiệu quả tổ chức.",
+"st": "v"
+},
+{
+"id": "C1-07",
+"ch": 1,
+"tp": "OB definition and core topics",
+"d": 2,
+"cog": "U",
+"pg": [
+9
+],
+"src": "original",
+"q": "Which of the following is NOT listed among the core topics of OB?",
+"ty": "mcq",
+"o": [
+"Attitude development and perception",
+"Leader behavior and power",
+"Work design and work stress",
+"Preparation of financial statements"
+],
+"a": 3,
+"w": [
+"Có trong danh sách core topics.",
+"Có trong danh sách core topics.",
+"Có trong danh sách core topics.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Core topics gồm motivation, leader behavior & power, communication, group structure, attitude & perception, change processes, conflict & negotiation, work design và work stress. Báo cáo tài chính thuộc kế toán.",
+"k": "OB nghiên cứu con người trong tổ chức, không nghiên cứu kỹ thuật kế toán.",
+"st": "v"
+},
+{
+"id": "C1-08",
+"ch": 1,
+"tp": "Goals of OB",
+"d": 1,
+"cog": "K",
+"pg": [
+12
+],
+"src": "original",
+"q": "According to the chapter (Newstrom, 2007), which set lists the four goals of studying OB?",
+"ty": "mcq",
+"o": [
+"Observe, record, reward, and punish",
+"Describe, understand, predict, and control",
+"Plan, organize, lead, and evaluate",
+"Forecast, budget, recruit, and promote"
+],
+"a": 1,
+"w": [
+"Không phải mục tiêu của môn học.",
+"Đúng – xem phần Giải thích.",
+"Đây là các chức năng quản trị, không phải 4 goals của OB.",
+"Là hoạt động quản lý/nhân sự, không phải goals của OB."
+],
+"e": "Bốn mục tiêu: describe (hành xử thế nào), understand (vì sao), predict (hành vi tương lai), control (kiểm soát hành vi tại nơi làm việc).",
+"k": "Goals: Describe → Understand → Predict → Control.",
+"st": "v"
+},
+{
+"id": "C1-09",
+"ch": 1,
+"tp": "Goals of OB",
+"d": 2,
+"cog": "U",
+"pg": [
+12
+],
+"src": "original",
+"q": "A manager investigates WHY employees in one shift complain more than those in other shifts. Which goal of OB is the manager mainly pursuing?",
+"ty": "mcq",
+"o": [
+"Understanding",
+"Controlling",
+"Describing",
+"Predicting"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Control là tác động để điều chỉnh hành vi, chưa phải tìm nguyên nhân.",
+"Describe chỉ trả lời “hành vi xảy ra như thế nào”, chưa hỏi nguyên nhân.",
+"Predict là dự đoán hành vi trong tương lai."
+],
+"e": "Câu hỏi “why” tương ứng mục tiêu understand. Bẫy: nếu chỉ ghi nhận ai phàn nàn bao nhiêu lần thì mới là describe.",
+"k": "Describe = how; Understand = why; Predict = future; Control = influence.",
+"st": "v"
+},
+{
+"id": "C1-10",
+"ch": 1,
+"tp": "Goals of OB",
+"d": 3,
+"cog": "P",
+"pg": [
+12
+],
+"src": "original",
+"q": "Which goal of OB is illustrated?",
+"sc": "Before introducing a new shift schedule, an HR manager uses past data to estimate how many employees are likely to resign if the schedule is adopted.",
+"ty": "mcq",
+"o": [
+"Predicting",
+"Understanding",
+"Describing",
+"Controlling"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Understand là giải thích nguyên nhân; tình huống không hỏi “tại sao”.",
+"Describe là mô tả hiện trạng; ở đây là ước lượng điều chưa xảy ra.",
+"Chưa có hành động nào tác động lên hành vi; mới chỉ dự đoán."
+],
+"e": "Ước lượng hành vi tương lai (ai sẽ nghỉ việc) là mục tiêu predict. Nếu sau đó HR đổi chính sách để giữ người thì đó là control.",
+"k": "Predict ≠ control: dự đoán trước, tác động sau.",
+"st": "v"
+},
+{
+"id": "C1-11",
+"ch": 1,
+"tp": "Three levels of analysis",
+"d": 1,
+"cog": "K",
+"pg": [
+13
+],
+"src": "original",
+"q": "The three levels of analysis in OB are:",
+"ty": "mcq",
+"o": [
+"Input, process, and outcome",
+"Operational, tactical, and strategic",
+"Individual, group, and organization",
+"Employee, customer, and shareholder"
+],
+"a": 2,
+"w": [
+"Đây là ba thành phần của basic OB model, không phải ba cấp độ.",
+"Đây là cấp quản trị, không phải cấp phân tích của OB.",
+"Đúng – xem phần Giải thích.",
+"Đây là nhóm stakeholders."
+],
+"e": "OB phân tích ở ba cấp: individual, group (formal/informal) và organizational. Dễ nhầm với Inputs–Processes–Outcomes.",
+"k": "3 levels: Individual – Group – Organization.",
+"st": "v"
+},
+{
+"id": "C1-12",
+"ch": 1,
+"tp": "Three levels of analysis",
+"d": 2,
+"cog": "U",
+"pg": [
+13
+],
+"src": "original",
+"q": "Which topic is analyzed mainly at the organizational level?",
+"ty": "mcq",
+"o": [
+"One worker's individual performance on a task",
+"Interpersonal interaction and groupthink among teammates",
+"The influence of structure and culture on individuals and groups",
+"An employee's personal motives and attitudes"
+],
+"a": 2,
+"w": [
+"Đây là kết quả ở cấp individual.",
+"Teamwork, groupthink, conflict thuộc cấp group.",
+"Đúng – xem phần Giải thích.",
+"Attitude, personality, motives thuộc cấp individual."
+],
+"e": "Cấp tổ chức bàn về structure, culture và tác động của chúng lên cá nhân và nhóm.",
+"k": "Organizational level: structure, culture.",
+"st": "v"
+},
+{
+"id": "C1-13",
+"ch": 1,
+"tp": "Three levels of analysis",
+"d": 3,
+"cog": "N",
+"pg": [
+13
+],
+"src": "original",
+"q": "At which level of analysis does the main problem lie?",
+"sc": "A software firm notices that one developer is highly motivated, but his team keeps failing because members avoid disagreeing with each other to keep harmony.",
+"ty": "mcq",
+"o": [
+"Disciplinary level, because it belongs only to anthropology",
+"Group level, because it concerns interaction among team members",
+"Organizational level, because every team problem comes from structure",
+"Individual level, because the developer's motivation is the cause"
+],
+"a": 1,
+"w": [
+"Không tồn tại “disciplinary level” trong ba cấp độ.",
+"Đúng – xem phần Giải thích.",
+"Tình huống không nhắc đến cấu trúc/văn hóa toàn công ty; “every” là khẳng định quá mức.",
+"Developer có động lực cao; vấn đề không nằm ở cá nhân anh ta."
+],
+"e": "Né tránh bất đồng để giữ hòa khí (gần với groupthink) là tương tác giữa các thành viên → group level.",
+"k": "Teamwork, leadership, groupthink, conflicts → group level.",
+"st": "v"
+},
+{
+"id": "C1-14",
+"ch": 1,
+"tp": "Intuition vs systematic study",
+"d": 1,
+"cog": "K",
+"pg": [
+14
+],
+"src": "original",
+"q": "Which of the following belongs to the intuition approach to explaining behavior?",
+"ty": "mcq",
+"o": [
+"Attempting to attribute causes and effects",
+"Basing conclusions on scientific evidence",
+"Examining relationships between variables",
+"Relying on gut feelings and common sense"
+],
+"a": 3,
+"w": [
+"Thuộc systematic approach.",
+"Thuộc systematic approach.",
+"Đây là đặc điểm của systematic approach.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Intuition = gut feelings, individual observation, common sense. Systematic = relationships, cause–effect, scientific evidence.",
+"k": "Intuition (trực giác) vs Systematic study (hệ thống).",
+"st": "v"
+},
+{
+"id": "C1-15",
+"ch": 1,
+"tp": "Intuition vs systematic study",
+"d": 2,
+"cog": "U",
+"pg": [
+14
+],
+"src": "original",
+"q": "How does the chapter describe the relationship between intuition and systematic study?",
+"ty": "mcq",
+"o": [
+"They are complementary means of predicting behavior",
+"They can never be used for the same decision",
+"Intuition is more reliable than scientific evidence",
+"Systematic study makes intuition completely useless"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Nhà quản trị có thể và nên dùng cả hai.",
+"Chương không xếp intuition cao hơn bằng chứng khoa học.",
+"Slide nói hai cách bổ sung cho nhau, không loại trừ."
+],
+"e": "“The two are complementary means of predicting behavior” – trực giác gợi ý giả thuyết, nghiên cứu hệ thống kiểm chứng.",
+"k": "Intuition + systematic study: bổ sung cho nhau.",
+"st": "v"
+},
+{
+"id": "C1-16",
+"ch": 1,
+"tp": "Intuition vs systematic study",
+"d": 3,
+"cog": "P",
+"pg": [
+14
+],
+"src": "original",
+"q": "What is she doing?",
+"sc": "A supervisor believes \"happy workers are always productive\" because it seems obvious. Before redesigning the reward system, she collects performance and satisfaction data to check whether the two are actually related.",
+"ty": "mcq",
+"o": [
+"Applying unethical manipulation techniques in order to control employee behavior",
+"Replacing evidence with common sense to save time",
+"Using systematic study to test a belief that came from intuition",
+"Committing the law of diminishing returns"
+],
+"a": 2,
+"w": [
+"Thu thập dữ liệu để kiểm chứng không phải thao túng.",
+"Ngược lại: cô ấy đang dùng bằng chứng để kiểm tra common sense.",
+"Đúng – xem phần Giải thích.",
+"Đây là một limitation của OB, không liên quan việc kiểm chứng giả thuyết."
+],
+"e": "Niềm tin ban đầu là intuition/common sense; việc xem xét quan hệ giữa dữ liệu là systematic study.",
+"k": "Systematic study: examine relationships, cause–effect, evidence.",
+"st": "v"
+},
+{
+"id": "C1-17",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 1,
+"cog": "K",
+"pg": [
+16,
+20
+],
+"src": "original",
+"q": "Which discipline seeks to measure, explain, and sometimes change the behavior of humans and other animals?",
+"ty": "mcq",
+"o": [
+"Anthropology",
+"Economics",
+"Sociology",
+"Psychology"
+],
+"a": 3,
+"w": [
+"Anthropology nghiên cứu các xã hội để hiểu con người và hoạt động của họ.",
+"Economics không nằm trong bốn ngành đóng góp được nêu trong slide.",
+"Sociology nghiên cứu con người trong quan hệ với môi trường xã hội/văn hóa.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Psychology tập trung vào hành vi cá nhân: đo lường, giải thích, đôi khi thay đổi hành vi.",
+"k": "Psychology → individual level.",
+"st": "v"
+},
+{
+"id": "C1-18",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 1,
+"cog": "K",
+"pg": [
+17,
+20
+],
+"src": "original",
+"q": "Which field blends concepts from psychology and sociology and focuses on people's influence on one another?",
+"ty": "mcq",
+"o": [
+"Anthropology",
+"Sociology",
+"Social psychology",
+"Industrial engineering"
+],
+"a": 2,
+"w": [
+"Anthropology tập trung vào xã hội và văn hóa.",
+"Sociology là một trong hai ngành được pha trộn, nhưng bản thân nó không phải ngành “blend”.",
+"Đúng – xem phần Giải thích.",
+"Không thuộc bốn ngành trong slide."
+],
+"e": "Social psychology được coi là một nhánh của psychology, kết hợp psychology và sociology để nghiên cứu ảnh hưởng qua lại giữa người với người.",
+"k": "Social psychology → group level: interaction, influence.",
+"st": "v"
+},
+{
+"id": "C1-19",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 2,
+"cog": "U",
+"pg": [
+21
+],
+"src": "original",
+"q": "A company wants to study cross-cultural differences in values and attitudes among its subsidiaries. Which discipline contributes most directly?",
+"ty": "mcq",
+"o": [
+"Psychology",
+"Anthropology",
+"Operations research",
+"Social psychology"
+],
+"a": 1,
+"w": [
+"Psychology chủ yếu đóng góp ở cấp cá nhân (learning, motivation, personality…).",
+"Đúng – xem phần Giải thích.",
+"Không thuộc các ngành đóng góp trong slide.",
+"Social psychology tập trung behavioral/attitude change, communication, group processes."
+],
+"e": "Anthropology đóng góp comparative values, comparative attitudes, cross-cultural analysis, organizational culture.",
+"k": "Anthropology → culture, cross-cultural analysis.",
+"st": "v"
+},
+{
+"id": "C1-20",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 2,
+"cog": "U",
+"pg": [
+21
+],
+"src": "original",
+"q": "Which group of topics is mainly contributed by sociology?",
+"ty": "mcq",
+"o": [
+"Communication, power, conflict, and intergroup behavior",
+"Behavioral change, attitude change, and group decision making",
+"Learning, motivation, personality, and emotions",
+"Comparative values and cross-cultural analysis"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là đóng góp của social psychology.",
+"Đây là đóng góp của psychology.",
+"Đây là đóng góp của anthropology."
+],
+"e": "Sociology đóng góp: group dynamics, communication, power, conflict, intergroup behavior, formal organization theory, organizational change và culture.",
+"k": "Sociology → group & organization systems.",
+"st": "v"
+},
+{
+"id": "C1-21",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 3,
+"cog": "N",
+"pg": [
+21
+],
+"src": "original",
+"q": "Which discipline provides the main foundation for this work?",
+"sc": "A consultant designs an employee selection test, measures job attitudes, and analyzes job stress for individual workers.",
+"ty": "mcq",
+"o": [
+"Social psychology",
+"Anthropology",
+"Psychology",
+"Sociology"
+],
+"a": 2,
+"w": [
+"Social psychology chủ yếu về ảnh hưởng giữa người với người trong nhóm.",
+"Anthropology nghiên cứu văn hóa, không phải đo lường cá nhân.",
+"Đúng – xem phần Giải thích.",
+"Sociology nhìn vào hệ thống xã hội/tổ chức, không phải trắc nghiệm tuyển chọn cá nhân."
+],
+"e": "Employee selection, attitude measurement, work stress đều nằm trong danh sách đóng góp của psychology ở cấp individual.",
+"k": "Psychology: selection, appraisal, attitude measurement, work design, stress.",
+"st": "v"
+},
+{
+"id": "C1-22",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 2,
+"cog": "U",
+"pg": [
+20
+],
+"src": "original",
+"q": "Which pairing of discipline and focus is INCORRECT?",
+"ty": "mcq",
+"o": [
+"Sociology – measuring and changing the behavior of animals",
+"Social psychology – how people interact in groups",
+"Anthropology – organizational culture and cross-cultural differences",
+"Psychology – understanding individual behavior"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Cặp đúng.",
+"Cặp đúng.",
+"Cặp đúng theo slide tóm tắt."
+],
+"e": "Đo lường và thay đổi hành vi người/động vật là của psychology. Sociology xem xét nhóm, cấu trúc tổ chức và quan hệ xã hội.",
+"k": "Nhớ 4 cặp: Psychology–individual; Social psych–interaction; Sociology–groups/structure; Anthropology–culture.",
+"st": "v"
+},
+{
+"id": "C1-23",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 1,
+"cog": "K",
+"pg": [
+23
+],
+"src": "original",
+"q": "\"Organizations are becoming more heterogeneous in terms of gender, age, race, ethnicity, sexual orientation, and other characteristics.\" This describes:",
+"ty": "mcq",
+"o": [
+"Workforce demographics",
+"Networked organizations",
+"Continuing globalization",
+"Workforce diversity"
+],
+"a": 3,
+"w": [
+"Demographics nói về biến động tuổi thọ, tỷ lệ sinh, điều kiện kinh tế–xã hội; định nghĩa “heterogeneous” là diversity.",
+"Đây là việc con người làm việc cùng nhau dù ở xa qua mạng.",
+"Globalization nói về làm việc xuyên quốc gia: assignment nước ngoài, chuyển việc sang nước chi phí thấp.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Workforce diversity = lực lượng lao động ngày càng không đồng nhất. Bẫy: demographics ≠ diversity.",
+"k": "Workforce diversity = heterogeneous workforce.",
+"st": "v"
+},
+{
+"id": "C1-24",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 2,
+"cog": "U",
+"pg": [
+24
+],
+"src": "original",
+"q": "In a networked organization, the manager's job differs mainly because:",
+"ty": "mcq",
+"o": [
+"Employees no longer need any leadership or trust",
+"Cultural differences largely disappear once employees begin to work together online",
+"Motivating, leading, and collaborating online require different techniques",
+"All communication automatically becomes face-to-face"
+],
+"a": 2,
+"w": [
+"Làm việc từ xa càng cần leadership và trust.",
+"Công nghệ không xóa khác biệt văn hóa.",
+"Đúng – xem phần Giải thích.",
+"Ngược lại, giao tiếp chủ yếu qua mạng."
+],
+"e": "Tổ chức mạng cho phép làm việc dù cách xa hàng nghìn dặm, nên cách tạo động lực, lãnh đạo và ra quyết định tập thể phải khác.",
+"k": "Networked organization → new ways to motivate, lead, decide online.",
+"st": "v"
+},
+{
+"id": "C1-25",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 1,
+"cog": "K",
+"pg": [
+25
+],
+"src": "original",
+"q": "Employee well-being refers to employees':",
+"ty": "mcq",
+"o": [
+"Overall physical, mental, and emotional health in the workplace",
+"The monthly salary and annual bonus that a person receives in the workplace",
+"Number of years they have stayed with the employer",
+"Ability to finish tasks faster than their coworkers"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Lương thưởng chỉ là một yếu tố, không phải định nghĩa well-being.",
+"Đó là thâm niên (tenure).",
+"Đó là năng suất, không phải well-being."
+],
+"e": "Well-being là sức khỏe tổng thể về thể chất, tinh thần và cảm xúc; thúc đẩy nó giúp tăng động lực, hiệu suất, giảm vắng mặt và giữ chân người.",
+"k": "Well-being → motivation ↑, performance ↑, absenteeism ↓, retention ↑.",
+"st": "v"
+},
+{
+"id": "C1-26",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 3,
+"cog": "P",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which workplace issue and relevant topics best match this case?",
+"sc": "A company's project team has members from Vietnam, Japan, and Germany. Different communication styles cause misunderstandings and conflict.",
+"ty": "mcq",
+"o": [
+"Networked organization – teamwork, leadership, and trust among remote staff",
+"Employee well-being – job design, work stress, and job satisfaction",
+"Economic pressure – managing layoffs and cost cutting in tough times",
+"Diversity and globalization – communication, perception, diversity management, culture"
+],
+"a": 3,
+"w": [
+"Cặp này cho nhóm làm từ xa ở nhiều thành phố, ít liên lạc.",
+"Đây là cặp dành cho trường hợp làm thêm giờ, burnout, turnover.",
+"Tình huống không nói gì về khó khăn kinh tế.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Bảng trong slide nối trường hợp nhóm đa quốc gia với workforce diversity & globalization và các chủ đề communication, perception, diversity management, organizational culture.",
+"k": "Đọc dấu hiệu: đa quốc gia → diversity/globalization; làm xa → networked; OT, burnout → well-being.",
+"st": "v"
+},
+{
+"id": "C1-27",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 3,
+"cog": "P",
+"pg": [
+26
+],
+"src": "original",
+"q": "Which set of OB topics is most relevant?",
+"sc": "Employees frequently work overtime, experience burnout, and turnover is rising.",
+"ty": "mcq",
+"o": [
+"Communication channels, filtering, and channel richness only",
+"Diversity management, perception, and cross-cultural values",
+"Group stages, group size, and nominal group technique",
+"Motivation, job satisfaction, work stress, and job design"
+],
+"a": 3,
+"w": [
+"Vấn đề chính không phải truyền thông.",
+"Dấu hiệu là kiệt sức và nghỉ việc, không phải khác biệt văn hóa.",
+"Không liên quan trực tiếp đến burnout.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Đây là ví dụ Employee well-being trong slide, gắn với motivation, job satisfaction, work stress, job design.",
+"k": "Burnout + turnover → well-being topics.",
+"st": "v"
+},
+{
+"id": "C1-28",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 2,
+"cog": "U",
+"pg": [
+25
+],
+"src": "original",
+"q": "Which statement about ethical behavior is consistent with the chapter?",
+"ty": "mcq",
+"o": [
+"Ethical behavior matters only for public organizations",
+"Unethical conduct such as fraud or harassment can damage morale and long-term success",
+"Ethical behavior is unrelated to organizational culture",
+"Ethical behavior affects how customers react but has no effect on how employees act"
+],
+"a": 1,
+"w": [
+"Đạo đức quan trọng cho mọi tổ chức.",
+"Đúng – xem phần Giải thích.",
+"Slide nói hành vi đạo đức giúp xây dựng văn hóa lành mạnh.",
+"Slide nêu rõ cả employee morale lẫn customer trust."
+],
+"e": "Ethical behavior xây dựng niềm tin, danh tiếng và văn hóa tốt; hành vi phi đạo đức làm tổn hại tinh thần nhân viên, lòng tin khách hàng và thành công dài hạn.",
+"k": "Ethics ↔ trust, reputation, culture.",
+"st": "v"
+},
+{
+"id": "C1-29",
+"ch": 1,
+"tp": "Limitations of OB",
+"d": 1,
+"cog": "K",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which of the following is listed as a limitation of OB?",
+"ty": "mcq",
+"o": [
+"Social loafing",
+"The halo effect",
+"Span of control",
+"The law of diminishing returns"
+],
+"a": 3,
+"w": [
+"Là hiện tượng trong nhóm.",
+"Đây là lỗi nhận thức (perception), không phải limitation của OB.",
+"Là khái niệm cấu trúc tổ chức.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Ba limitations: the whole person, law of diminishing returns, unethical manipulation of people.",
+"k": "Limitations: whole person – diminishing returns – unethical manipulation.",
+"st": "v"
+},
+{
+"id": "C1-30",
+"ch": 1,
+"tp": "Limitations of OB",
+"d": 3,
+"cog": "P",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which limitation of OB does this illustrate?",
+"sc": "A manager attends many motivation seminars and keeps adding more recognition programs. After a certain point, each new program produces less benefit than the previous one.",
+"ty": "mcq",
+"o": [
+"Law of diminishing returns",
+"Neglecting the whole person",
+"Fundamental attribution error",
+"Unethical manipulation of people"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Vấn đề không phải bỏ qua cuộc sống cá nhân của nhân viên.",
+"Là lỗi quy kết nguyên nhân, không phải limitation của OB.",
+"Không có ý đồ lợi dụng nhân viên trong tình huống."
+],
+"e": "Tăng thêm một biện pháp sau một ngưỡng thì lợi ích tăng thêm giảm dần (diminishing returns). Hiểu biết OB cũng cần dùng vừa đủ.",
+"k": "Nhiều hơn không phải lúc nào cũng tốt hơn.",
+"st": "v"
+},
+{
+"id": "C1-31",
+"ch": 1,
+"tp": "Limitations of OB",
+"d": 3,
+"cog": "P",
+"pg": [
+27
+],
+"src": "original",
+"q": "Which limitation or risk of OB is shown?",
+"sc": "A manager uses knowledge of motivation and perception to pressure employees into unpaid overtime by misleading them about promotion chances.",
+"ty": "mcq",
+"o": [
+"The whole person principle",
+"Systematic study of behavior",
+"Unethical manipulation of people",
+"Law of diminishing returns"
+],
+"a": 2,
+"w": [
+"“Whole person” nhắc rằng tổ chức thuê cả con người, không phải mô tả hành vi lừa dối này.",
+"Đây là phương pháp nghiên cứu, không phải rủi ro.",
+"Đúng – xem phần Giải thích.",
+"Vấn đề không phải lợi ích giảm dần."
+],
+"e": "Kiến thức OB có thể bị dùng sai để thao túng người khác – cần dùng có đạo đức.",
+"k": "OB knowledge phải đi cùng đạo đức.",
+"st": "v"
+},
+{
+"id": "C1-32",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 1,
+"cog": "K",
+"pg": [
+28,
+29
+],
+"src": "original",
+"q": "The basic OB model consists of which three elements?",
+"ty": "mcq",
+"o": [
+"Inputs, processes, and outcomes",
+"Planning, doing, and checking",
+"Individual, group, and society",
+"Stimulus, response, and reward"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Đây là chu trình quản lý chất lượng.",
+"Ba cấp của mô hình là individual, group, organization; còn ba thành phần là I-P-O.",
+"Gần với lý thuyết học tập, không phải basic OB model."
+],
+"e": "Mô hình cơ bản (Robbins, 2012): Inputs → Processes → Outcomes, xét ở ba cấp individual, group, organization.",
+"k": "Basic OB model: Inputs → Processes → Outcomes.",
+"st": "v"
+},
+{
+"id": "C1-33",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 2,
+"cog": "U",
+"pg": [
+29
+],
+"src": "original",
+"q": "In the basic OB model, inputs are best defined as:",
+"ty": "mcq",
+"o": [
+"Key factors that are affected by other variables",
+"Variables such as personality, group structure, and culture that lead to processes",
+"Actions that individuals and groups engage in that lead to outcomes",
+"Rewards that managers give to individual employees after their performance is evaluated"
+],
+"a": 1,
+"w": [
+"Đây là định nghĩa outcomes.",
+"Đúng – xem phần Giải thích.",
+"Đây là định nghĩa processes.",
+"Không phải định nghĩa inputs."
+],
+"e": "Inputs là biến có trước, dẫn đến processes. Đừng nhầm: processes = hành động; outcomes = yếu tố bị ảnh hưởng.",
+"k": "Inputs → (lead to) processes → (lead to) outcomes.",
+"st": "v"
+},
+{
+"id": "C1-34",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which of the following is an input at the individual level?",
+"ty": "mcq",
+"o": [
+"Perception",
+"Motivation",
+"Task performance",
+"Personality"
+],
+"a": 3,
+"w": [
+"Perception là process ở cấp cá nhân.",
+"Motivation là process ở cấp cá nhân.",
+"Đây là outcome ở cấp cá nhân.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Inputs cá nhân: diversity, personality, values. Processes cá nhân: emotions/moods, motivation, perception, decision making.",
+"k": "Individual inputs: diversity, personality, values.",
+"st": "v"
+},
+{
+"id": "C1-35",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which of the following is classified as a group-level process?",
+"ty": "mcq",
+"o": [
+"Team responsibilities",
+"Conflict and negotiation",
+"Group structure",
+"Group cohesion"
+],
+"a": 1,
+"w": [
+"Team responsibilities là input cấp nhóm.",
+"Đúng – xem phần Giải thích.",
+"Structure là input cấp nhóm.",
+"Cohesion là outcome cấp nhóm."
+],
+"e": "Processes cấp nhóm: communication, leadership, power & politics, conflict & negotiation.",
+"k": "Group: inputs (structure, roles, team responsibilities) – processes (communication, leadership, power, conflict) – outcomes (cohesion, functioning).",
+"st": "v"
+},
+{
+"id": "C1-36",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 2,
+"cog": "U",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which pair consists of outcomes at the organizational level?",
+"ty": "mcq",
+"o": [
+"HRM and change practices",
+"Structure and culture",
+"Productivity and survival",
+"Cohesion and functioning"
+],
+"a": 2,
+"w": [
+"Đây là processes cấp tổ chức.",
+"Đây là inputs cấp tổ chức.",
+"Đúng – xem phần Giải thích.",
+"Đây là outcomes cấp nhóm."
+],
+"e": "Outcomes cấp tổ chức: productivity và survival.",
+"k": "Organization: structure/culture → HRM/change → productivity/survival.",
+"st": "v"
+},
+{
+"id": "C1-37",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 3,
+"cog": "N",
+"pg": [
+28
+],
+"src": "original",
+"q": "In the basic OB model, \"HR practices\" and \"productivity\" are respectively:",
+"sc": "Researchers examine whether a firm's HR practices raise the organization's productivity.",
+"ty": "mcq",
+"o": [
+"Two inputs at the organizational level",
+"An input and a process",
+"A process and an outcome",
+"An outcome and an input"
+],
+"a": 2,
+"w": [
+"Productivity không phải input.",
+"HRM được xếp vào processes, productivity là outcome.",
+"Đúng – xem phần Giải thích.",
+"Đảo ngược quan hệ nhân quả."
+],
+"e": "HRM và change practices là processes cấp tổ chức; productivity là outcome.",
+"k": "Phân loại theo vai trò trong chuỗi I–P–O.",
+"st": "v"
+},
+{
+"id": "C1-38",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 3,
+"cog": "N",
+"pg": [
+28
+],
+"src": "original",
+"q": "Which of the following is NOT an individual-level outcome in the basic OB model?",
+"ty": "mcq",
+"o": [
+"Decision making",
+"Citizenship behavior",
+"Task performance",
+"Withdrawal behavior"
+],
+"a": 0,
+"w": [
+"Đúng – xem phần Giải thích.",
+"Là outcome cá nhân.",
+"Là outcome cá nhân.",
+"Là outcome cá nhân."
+],
+"e": "Decision making là process cá nhân. Outcomes cá nhân: attitudes & stress, task performance, citizenship, withdrawal.",
+"k": "Bẫy EXCEPT: phân biệt process với outcome.",
+"st": "v"
+},
+{
+"id": "C1-39",
+"ch": 1,
+"tp": "OB definition and core topics",
+"d": 3,
+"cog": "N",
+"pg": [
+8,
+29
+],
+"src": "original",
+"q": "Why are there so few absolutes in OB?",
+"ty": "mcq",
+"o": [
+"Behavior is random, so it cannot be studied or understood at all",
+"OB relies mainly on intuition and common sense rather than on systematic scientific evidence",
+"OB studies organizations but never studies individual people",
+"Human behavior is complex, so the effect of one variable often depends on the situation"
+],
+"a": 3,
+"w": [
+"Chương nói behavior hiểu được một phần.",
+"OB dùng systematic study dựa trên bằng chứng.",
+"OB nghiên cứu cả cá nhân.",
+"Đúng – xem phần Giải thích."
+],
+"e": "Con người khác nhau và bối cảnh khác nhau nên kết luận thường là “còn tùy tình huống” – gắn với ý “no perfect solutions”.",
+"k": "OB ít quy luật tuyệt đối vì hành vi phức tạp và phụ thuộc bối cảnh.",
+"st": "v"
+},
+{
+"id": "C1-40",
+"ch": 1,
+"tp": "Today's workplace",
+"d": 3,
+"cog": "N",
+"pg": [
+11
+],
+"src": "original",
+"q": "According to that data, companies with highly personalized employee experiences tend to see:",
+"sc": "A firm introduces personalized onboarding, personalized benefit recommendations, and data-driven feedback. The chapter cites HR trend data about such practices.",
+"ty": "mcq",
+"o": [
+"Higher productivity because feedback is removed",
+"Higher employee engagement and higher overall productivity",
+"No change at all in engagement, combined with higher employee turnover",
+"Higher engagement but lower overall productivity"
+],
+"a": 1,
+"w": [
+"Cá nhân hóa gồm cả feedback dựa trên dữ liệu.",
+"Đúng – xem phần Giải thích.",
+"Trái với số liệu được nêu.",
+"Số liệu cho thấy cả hai đều tăng."
+],
+"e": "Slide dẫn HR trends 2025: khoảng +30% engagement và +20% productivity.",
+"k": "Personalized employee experience → engagement ↑, productivity ↑.",
+"st": "v"
+},
+{
+"id": "C1-S1",
+"ch": 1,
+"tp": "Intuition vs systematic study",
+"d": 2,
+"cog": "U",
+"pg": [
+14
+],
+"src": "original",
+"q": "Compare the intuition approach and the systematic study approach to understanding behavior. Why does the chapter call them complementary?",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Intuition: gut feelings, individual observation, common sense",
+"Systematic study: examine relationships, attribute cause and effect, use scientific evidence",
+"Complementary: both are means of predicting behavior"
+],
+"model": "Intuition relies on gut feelings, personal observation and common sense; it is fast but can be biased.\nSystematic study examines relationships, tries to identify causes and effects and bases conclusions on scientific evidence.\nThey are complementary: experience and intuition suggest what may be happening, and systematic evidence checks whether it is true before a manager acts.",
+"rubric": [
+"Nêu đúng đặc điểm intuition (3 điểm)",
+"Nêu đúng đặc điểm systematic study (3 điểm)",
+"Giải thích tính bổ sung, có ví dụ ngắn (4 điểm)"
+],
+"mist": [
+"Viết rằng systematic study thay thế hoàn toàn intuition",
+"Chỉ liệt kê mà không so sánh"
+],
+"e": "",
+"k": "Intuition gợi ý, systematic study kiểm chứng.",
+"st": "v"
+},
+{
+"id": "C1-S2",
+"ch": 1,
+"tp": "Contributing disciplines",
+"d": 2,
+"cog": "U",
+"pg": [
+16,
+17,
+20,
+21
+],
+"src": "original",
+"q": "Identify the four main disciplines that contribute to OB and state what each mainly helps us understand.",
+"ty": "essay",
+"kind": "theory",
+"kc": [
+"Psychology – individual behavior (learning, motivation, personality, perception…)",
+"Social psychology – people's influence on one another, group processes, attitude change",
+"Sociology – groups, organizational structure, power, conflict, culture",
+"Anthropology – organizational culture and cross-cultural differences"
+],
+"model": "Psychology helps explain individual behavior (e.g., motivation, personality, perception).\nSocial psychology explains how people influence and interact with one another in groups.\nSociology examines groups, organizational structure and social relationships (power, conflict, communication).\nAnthropology studies societies and helps explain organizational culture and cross-cultural differences.",
+"rubric": [
+"Kể đủ 4 ngành (4 điểm)",
+"Nêu đúng trọng tâm mỗi ngành (4 điểm)",
+"Nêu được ví dụ ứng dụng cho ít nhất một ngành (2 điểm)"
+],
+"mist": [
+"Nhầm sociology với social psychology",
+"Bỏ sót anthropology"
+],
+"e": "",
+"k": "Psychology – individual; Social psychology – interaction; Sociology – system; Anthropology – culture.",
+"st": "v"
+},
+{
+"id": "C1-S3",
+"ch": 1,
+"tp": "Basic OB model",
+"d": 3,
+"cog": "P",
+"pg": [
+28,
+29
+],
+"src": "original",
+"q": "Use the basic OB model (inputs – processes – outcomes) to analyze the case and suggest one action.",
+"sc": "A retail chain hires staff with very different backgrounds. Store teams communicate poorly and argue about shift duties; turnover and absenteeism are rising and store productivity is falling.",
+"ty": "essay",
+"kind": "scenario",
+"kc": [
+"Inputs: diversity of staff (individual), team roles/responsibilities (group)",
+"Processes: poor communication, conflict",
+"Outcomes: withdrawal (absenteeism, turnover), falling productivity",
+"Action should target a process or input (e.g., clarify roles, improve communication)"
+],
+"model": "Inputs: a diverse workforce and unclear team responsibilities.\nProcesses: ineffective communication and conflict about shift duties.\nOutcomes: withdrawal behavior (absenteeism, turnover) and lower productivity.\nAction: clarify roles and shift rules with the team and set up a regular communication routine, then track absenteeism and turnover.",
+"rubric": [
+"Phân loại đúng inputs (3 điểm)",
+"Phân loại đúng processes (3 điểm)",
+"Phân loại đúng outcomes (2 điểm)",
+"Đề xuất hành động gắn với phân tích (2 điểm)"
+],
+"mist": [
+"Xếp turnover vào inputs",
+"Đề xuất giải pháp chung chung không gắn với process nào"
+],
+"e": "",
+"k": "Đọc tình huống theo chuỗi Inputs → Processes → Outcomes.",
+"st": "v"
+}
+]
