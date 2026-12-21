@@ -38,7 +38,9 @@ nav.main a{color:#dbe6fb;text-decoration:none;padding:8px 12px;border-radius:10p
 nav.main a:hover{background:rgba(255,255,255,.1)}
 nav.main a[aria-current=page]{background:#fff;color:var(--navy2)}
 .who{font-size:13px;color:#cfe0fb;white-space:nowrap;text-decoration:none;border:1px solid rgba(255,255,255,.25);padding:6px 10px;border-radius:999px}
-@media(max-width:720px){.topin{gap:8px}nav.main{order:3;flex-basis:100%}}
+.topin{max-width:1320px;gap:12px;padding-inline:20px}nav.main a{padding:8px 10px}
+@media(max-width:1239px){.topin{gap:8px}.who{margin-left:auto}nav.main{order:3;flex-basis:100%;flex-wrap:wrap}}
+@media(max-width:720px){nav.main{flex-wrap:nowrap}}
 </style>
 <header class="top">
  <div class="topin">
