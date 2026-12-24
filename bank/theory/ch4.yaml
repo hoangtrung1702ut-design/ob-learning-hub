@@ -1,0 +1,359 @@
+n: 4
+title: "Job Satisfaction and Individual Motivation"
+minutes: 25
+topics: [Job satisfaction – factors & outcomes, Responses to dissatisfaction (EVLN), Motivation definition, "Early theories: Maslow, McGregor X/Y, Herzberg", "Reinforcement, McClelland, Vroom", Self-determination theory, Goal-setting & MBO, Equity theory & organizational justice, Job characteristics model & job redesign, Alternative work arrangements]
+map:
+  center: "Điều gì làm nhân viên HÀI LÒNG và CÓ ĐỘNG LỰC?"
+  branches:
+    - name: JOB SATISFACTION
+      items: ["Factors: work itself, pay, advancement, supervisor, coworkers, environment", "Outcomes: performance, OCB, customer satisfaction, life satisfaction", "Dissatisfaction → Exit, Voice, Loyalty, Neglect"]
+    - name: "NEEDS (cái gì thúc đẩy)"
+      items: [Maslow 5 levels, "Herzberg: motivators vs hygiene", "McClelland: achievement, power, affiliation", "McGregor: Theory X vs Y (giả định của quản lý)"]
+    - name: "PROCESS (động lực vận hành ra sao)"
+      items: ["Vroom: expectancy – instrumentality – valence", Goal-setting + self-efficacy + MBO, "Equity theory + organizational justice", "Reinforcement: +R, −R, punishment, extinction", "Self-determination: intrinsic vs extrinsic, CET, self-concordance"]
+    - name: "JOB DESIGN (thiết kế việc)"
+      items: ["JCM: 5 core dimensions → 3 psychological states → outcomes; MPS", "Job rotation, relational job design", "Flextime, job sharing, telecommuting"]
+links:
+  - "Job satisfaction là một job attitude (Chapter 3); dissatisfaction dẫn tới 4 phản ứng EVLN."
+  - "Need theories trả lời CÁI GÌ thúc đẩy; process theories (Vroom, equity, goal-setting) trả lời THẾ NÀO."
+  - "JCM và job redesign là cách quản lý biến lý thuyết thành thiết kế công việc cụ thể."
+sections:
+  - title: "Job satisfaction & dissatisfaction"
+    pr: high
+    cards:
+      - term: Job satisfaction
+        def: "A positive attitude toward a job, resulting from an evaluation of its characteristics."
+        src: slide
+        vi: "Người hài lòng cao có cảm xúc tích cực về công việc."
+        ex: "Thích công việc vì được học hỏi và đồng nghiệp tốt."
+        kw: [positive attitude, evaluation of its characteristics]
+      - term: "Factors affecting overall job satisfaction"
+        def: "Work itself, pay, advancement opportunities, relationship with supervisor, relationship with coworkers, organizational environment / work conditions."
+        src: slide
+        vi: "Pay có thể KHÔNG còn tương quan sau khi đạt mức sống thoải mái. Slide: gần 75% nhân viên “bỏ sếp chứ không bỏ việc”. Nghiên cứu Kien et al. (2013) trong slide: relationship with peers có hệ số lớn nhất (0.601)."
+        ex: "Lương tăng nhưng sếp tệ → vẫn nghỉ việc."
+        kw: [work itself, pay not correlated after comfortable living, quit their boss]
+      - term: Outcomes of job satisfaction
+        def: "Job performance, organizational citizenship behavior (OCB), customer satisfaction, life satisfaction."
+        src: slide
+        vi: "Nhân viên hài lòng làm tốt hơn, sẵn sàng làm việc ngoài phận sự (OCB), khách hài lòng hơn, đời sống vui hơn. Slide: nhân viên vui vẻ ở lại lâu gấp 7 lần."
+        ex: "Nhân viên vui vẻ tự nguyện giúp đồng nghiệp mới (OCB)."
+        kw: [performance, OCB, customer satisfaction, life satisfaction]
+    diagram:
+      type: matrix
+      title: "Responses to dissatisfaction (EVLN)"
+      cols: [Constructive, Destructive]
+      rows: [Active, Passive]
+      cells:
+        - [{t: VOICE, d: "chủ động góp ý, đề xuất cải thiện"}, {t: EXIT, d: "rời tổ chức, tìm việc mới"}]
+        - [{t: LOYALTY, d: "thụ động chờ điều kiện tốt lên, tin tổ chức"}, {t: NEGLECT, d: "để mọi thứ tệ đi: vắng mặt, đi trễ, giảm nỗ lực"}]
+  - title: "Motivation & early theories"
+    pr: high
+    cards:
+      - term: Motivation
+        def: "The process that accounts for an individual's intensity, direction, and persistence of effort toward attaining a goal."
+        src: slide
+        vi: "3 yếu tố: Intensity (cố gắng bao nhiêu), Direction (hướng tới mục tiêu đúng), Persistence (duy trì bao lâu)."
+        ex: "Ôn thi 3 tiếng liên tục, đúng trọng tâm, không bỏ cuộc."
+        kw: [intensity, direction, persistence, toward a goal]
+      - term: "Maslow's hierarchy of needs"
+        def: "Five levels: Physiological, Safety (lower levels); Belonging, Esteem, Self-realization (higher levels)."
+        src: slide
+        vi: "Nhu cầu thấp được thỏa mãn thì nhu cầu cao hơn mới thúc đẩy. Physiological: ăn, ngủ, thở. Safety: an toàn thân thể, việc làm, sức khỏe, tài sản. Belonging: bạn bè, gia đình. Esteem: tự trọng, tự tin, thành tích, được tôn trọng. Self-realization (self-actualization): sáng tạo, đạo đức, giải quyết vấn đề."
+        ex: "Nhân viên mới chưa đủ tiền thuê nhà sẽ ít quan tâm danh hiệu “nhân viên xuất sắc”."
+        kw: ["lower: physiological, safety", "higher: belonging, esteem, self-realization", hierarchy]
+      - term: "McGregor's Theory X and Theory Y"
+        def: "Theory X: employees dislike work, are lazy, avoid responsibility, must be coerced. Theory Y: employees are creative, enjoy work, seek responsibility, can exercise self-direction."
+        src: slide
+        vi: "Đây là GIẢ ĐỊNH của nhà quản lý về nhân viên → quyết định cách quản lý (giám sát chặt vs trao quyền)."
+        ex: "Sếp gắn camera, bắt chấm công từng giờ → giả định Theory X."
+        kw: [dislike work / coerced = X, self-direction / seek responsibility = Y, assumption]
+      - term: "Herzberg's two-factor theory"
+        def: "Motivators (achievement, recognition, work itself, responsibility, advancement, growth) lead to satisfaction; hygiene factors (supervision, company policy, relationships, working conditions, salary, status, security…) prevent dissatisfaction."
+        src: slide
+        vi: "Quan điểm Herzberg: đối lập của Satisfaction là NO satisfaction; đối lập của Dissatisfaction là NO dissatisfaction (2 thang riêng biệt). Cải thiện hygiene chỉ làm hết bất mãn, KHÔNG tạo động lực."
+        ex: "Tăng lương, sửa máy lạnh → nhân viên hết than phiền nhưng chưa hăng hái hơn; giao trách nhiệm và ghi nhận → có động lực."
+        kw: [motivators = intrinsic, hygiene = extrinsic/context, no satisfaction vs no dissatisfaction]
+    diagram:
+      type: pyramid
+      title: "Maslow (từ đỉnh xuống)"
+      levels:
+        - {t: Self-realization, d: "higher – sáng tạo, phát huy tiềm năng"}
+        - {t: Esteem, d: "higher – tự trọng, được tôn trọng"}
+        - {t: Belonging, d: "higher – bạn bè, gia đình"}
+        - {t: Safety, d: "lower – an toàn, việc làm ổn định"}
+        - {t: Physiological, d: "lower – ăn, ngủ, thở"}
+  - title: "Reinforcement, McClelland, Vroom"
+    pr: high
+    cards:
+      - term: Reinforcement theory
+        def: "An individual's behavior directly results from the consequences they received for that behavior; reinforced behavior is repeated, unrewarded or punished behavior is less likely to be repeated."
+        src: slide
+        vi: "Hành vi do HỆ QUẢ quyết định (không quan tâm suy nghĩ bên trong)."
+        ex: "Đạt doanh số được thưởng → tiếp tục cố gắng."
+        kw: [consequences, reinforced, repeated]
+      - term: "Three-needs theory (McClelland)"
+        def: "Three needs – achievement, power, affiliation – as major motives in work."
+        src: slide
+        vi: "nAch: muốn làm tốt, vượt chuẩn. nPow: muốn ảnh hưởng, kiểm soát người khác. nAff: muốn được yêu mến, quan hệ thân thiện."
+        ex: "Người thích việc khó vừa sức và cần phản hồi về kết quả → need for achievement."
+        kw: [achievement, power, affiliation]
+        flag: "Slide chỉ nêu tên 3 nhu cầu; đặc điểm chi tiết theo Robbins & Judge."
+      - term: "Vroom's expectancy theory"
+        def: "Individual effort → individual performance → organizational rewards → individual goals. A = Expectancy (effort–performance linkage), B = Instrumentality (performance–reward linkage), C = Valence (attractiveness of reward)."
+        src: slide
+        vi: "Nhân viên có động lực khi tin: cố gắng → làm tốt (E), làm tốt → được thưởng (I), phần thưởng → có giá trị với họ (V). Một mắt xích yếu → động lực giảm."
+        ex: "Thưởng là chuyến du lịch nhưng nhân viên không thích đi xa → valence thấp."
+        kw: [expectancy = effort→performance, instrumentality = performance→reward, valence = attractiveness of reward]
+    diagram:
+      type: flow
+      title: "Vroom: chuỗi E → I → V"
+      steps:
+        - {t: Individual effort, d: ""}
+        - {t: "Individual performance", d: "A. Expectancy"}
+        - {t: Organizational rewards, d: "B. Instrumentality"}
+        - {t: Individual goals, d: "C. Valence"}
+  - title: "Reinforcement types"
+    pr: high
+    diagram:
+      type: table
+      title: "4 types of reinforcement (slide p.18)"
+      head: [Type, Purpose, How it works, Workplace example]
+      rows:
+        - [Positive reinforcement, Increase desirable behavior, Add a positive consequence/reward, Exceed sales target → bonus / public recognition]
+        - [Negative reinforcement, Increase desirable behavior, REMOVE an unpleasant condition, Always meets deadlines → no longer submits daily reports]
+        - [Punishment, Decrease undesirable behavior, Apply an unpleasant consequence, Repeatedly late → formal warning]
+        - [Extinction, Eliminate undesirable behavior, Remove the reinforcement that maintained it, Manager stops giving attention to people interrupting meetings]
+  - title: "Self-determination theory"
+    pr: high
+    cards:
+      - term: Self-determination theory
+        def: "People prefer to feel they have control over their actions."
+        src: slide
+        vi: "Khi việc bị biến thành nghĩa vụ vì phần thưởng, động lực nội tại có thể giảm (ví dụ slide: tình nguyện viên Humane Society được trả lương thì thấy công việc kém vui)."
+        ex: "Bạn thích vẽ, nhưng khi vẽ để lấy tiền theo đơn hàng thì hết hứng."
+        kw: [control over their actions]
+      - term: Cognitive evaluation theory
+        def: "Extrinsic rewards will reduce intrinsic interest in a task."
+        src: slide
+        vi: "Phần thưởng bên ngoài có thể làm GIẢM hứng thú nội tại."
+        ex: "Trả tiền cho trẻ đọc sách → trẻ chỉ đọc khi có tiền."
+        kw: [extrinsic rewards reduce intrinsic interest]
+      - term: "Intrinsic vs Extrinsic motivation"
+        def: "Intrinsic: doing an activity for the inherent satisfaction of the activity itself. Extrinsic: performing an activity to attain some separable outcome (Ryan & Deci, 2000)."
+        src: slide
+        vi: "Nội tại = vì thích chính việc đó; ngoại tại = vì kết quả tách rời (tiền, điểm, khen)."
+        ex: "Học tiếng Pháp vì mê văn hóa (intrinsic) vs để lấy chứng chỉ xin việc (extrinsic)."
+        kw: [inherent satisfaction, separable outcome]
+      - term: Self-concordance
+        def: "How strongly people's reasons for pursuing goals are consistent with their interests and core values."
+        src: slide
+        vi: "Mục tiêu khớp sở thích & giá trị cốt lõi; người theo đuổi mục tiêu vì lý do nội tại hài lòng với công việc hơn."
+        ex: "Bạn yêu giáo dục nên chọn mục tiêu dạy học → self-concordance cao."
+        kw: [consistent with interests and core values]
+    diagram:
+      type: flow
+      title: "Continuum of regulation (Ryan & Deci) – từ ngoài vào trong"
+      steps:
+        - {t: External regulation, d: "extrinsic – tuân thủ, thưởng/phạt"}
+        - {t: Introjected regulation, d: "extrinsic – tránh tội lỗi/xấu hổ, giữ thể diện (pride)"}
+        - {t: Identified regulation, d: "extrinsic – thấy việc quan trọng với bản thân"}
+        - {t: Integrated regulation, d: "extrinsic – hòa hợp với bản sắc, giá trị"}
+        - {t: Intrinsic regulation, d: "intrinsic – vì thích, thỏa mãn nội tại"}
+  - title: "Goal-setting theory & MBO"
+    pr: high
+    cards:
+      - term: Goal-setting theory
+        def: "Specific goals increase performance and difficult goals, when accepted, result in higher performance than do easy goals. Specific and difficult goals, with feedback, lead to higher performance."
+        src: slide
+        vi: "Mục tiêu CỤ THỂ + KHÓ (được chấp nhận) + PHẢN HỒI → hiệu suất cao. Mô hình slide: goals → committed/accepted (tăng nhờ participation, goals public, internal locus of control, self-set) → motivation (chịu ảnh hưởng self-efficacy, national culture) → self-generated feedback → higher performance."
+        ex: "“Tăng doanh số 15% trong quý 3” tốt hơn “cố gắng bán nhiều hơn”."
+        kw: [specific, difficult, accepted, feedback, higher performance]
+      - term: Self-efficacy
+        def: "An individual's belief that he or she is capable of performing a task."
+        src: slide
+        vi: "TIN mình làm được → đặt mục tiêu cao hơn, kiên trì hơn."
+        ex: "Đã từng đạt IELTS 7.5 nên tự tin luyện tiếp lên 8.0."
+        kw: [belief, capable of performing a task]
+      - term: Management by objectives (MBO)
+        def: "Four ingredients: goal specificity, participation in decision making, an explicit time period, performance feedback."
+        src: slide
+        vi: "Ứng dụng goal-setting: quản lý và nhân viên CÙNG đặt mục tiêu cụ thể, có thời hạn, có phản hồi."
+        ex: "Đầu năm trưởng phòng và nhân viên cùng thống nhất 3 KPI, xem lại mỗi quý."
+        kw: [goal specificity, participation, explicit time period, feedback]
+  - title: "Equity theory & organizational justice"
+    pr: high
+    cards:
+      - term: Equity theory
+        def: "Employees compare their outcomes/inputs ratio with that of a referent: A < B → inequity (underrewarded); A = B → equity; A > B → inequity (overrewarded)."
+        src: slide
+        vi: "Công bằng là CẢM NHẬN khi so sánh tỷ lệ (kết quả nhận được / đóng góp) của mình với người khác."
+        ex: "Cùng làm như nhau nhưng đồng nghiệp lương cao hơn → thấy bị thiệt."
+        kw: [outcomes/inputs ratio, referent, underrewarded, overrewarded]
+      - term: "Six choices when perceiving inequity"
+        def: "Change inputs; change outcomes; distort perceptions of self; distort perceptions of others; choose a different referent; leave the field."
+        src: slide
+        vi: "Giảm nỗ lực, đòi tăng lương, tự nhủ “mình làm ít hơn tưởng”, nghĩ “họ vất vả hơn mình”, so với người khác, hoặc nghỉ việc."
+        ex: "“Thôi so với bạn cùng lớp chứ so với anh trưởng phòng làm gì” → choose a different referent."
+        kw: [change inputs, change outcomes, distort perceptions, different referent, leave the field]
+      - term: Organizational justice
+        def: "Distributive justice, procedural justice, interactional justice (informational justice + interpersonal justice)."
+        src: slide
+        vi: "Distributive = công bằng về KẾT QUẢ phân bổ; Procedural = công bằng của QUY TRÌNH ra quyết định; Interactional = được đối xử: informational (được giải thích, thông tin minh bạch) + interpersonal (được tôn trọng, lịch sự)."
+        ex: "Bị từ chối thăng chức nhưng được giải thích rõ tiêu chí → informational justice."
+        kw: [distributive = outcome, procedural = process, interactional = treatment, informational, interpersonal]
+        flag: "Slide chỉ nêu tên các loại justice; định nghĩa từng loại theo lý thuyết chuẩn."
+  - title: "Job design, redesign & work arrangements"
+    pr: high
+    cards:
+      - term: Job characteristics model (JCM)
+        def: "Describes jobs in terms of five core job dimensions: skill variety, task identity, task significance, autonomy, feedback."
+        src: slide
+        vi: "Skill variety: dùng nhiều kỹ năng khác nhau. Task identity: làm trọn vẹn một phần việc nhận diện được. Task significance: việc ảnh hưởng tới người khác. Autonomy: tự do quyết định cách làm. Feedback: biết kết quả công việc. Moderator: employee growth-need strength."
+        ex: "Thợ mộc làm cả chiếc bàn từ đầu đến cuối → task identity cao."
+        kw: [skill variety, task identity, task significance, autonomy, feedback, growth-need strength]
+      - term: Motivating potential score (MPS)
+        def: "A predictive index that suggests the motivating potential in a job."
+        src: slide
+        vi: "Chỉ số dự đoán mức tạo động lực của công việc. Công thức chuẩn: MPS = [(SV + TI + TS)/3] × Autonomy × Feedback."
+        ex: "Autonomy = 0 → MPS = 0 dù công việc đa dạng."
+        kw: [predictive index, motivating potential]
+        flag: "Slide chỉ có định nghĩa MPS, công thức lấy theo Robbins & Judge."
+      - term: "Job rotation & Relational job design"
+        def: "Job rotation: the periodic shifting of an employee from one task to another. Relational job design: constructing jobs so employees see the positive difference they can make in the lives of others directly through their work."
+        src: slide
+        vi: "Cách làm việc bớt nhàm chán (“every day was the same thing”)."
+        ex: "Cho kỹ sư gặp bệnh nhân dùng thiết bị y tế mình thiết kế → relational job design."
+        kw: [periodic shifting, positive difference in the lives of others]
+      - term: Alternative work arrangements
+        def: "Flextime, job sharing, telecommuting."
+        src: slide
+        vi: "Flextime: linh hoạt giờ làm; job sharing: hai người chia một công việc toàn thời gian; telecommuting: làm việc từ xa."
+        ex: "Hai mẹ bỉm chia nhau một vị trí kế toán → job sharing."
+        kw: [flextime, job sharing, telecommuting]
+      - term: Implications for managers
+        def: "Recognize individual differences; use goals and feedback; allow participation in decisions; link rewards to performance; check the system for equity."
+        src: slide
+        vi: "Tóm tắt cách áp dụng tất cả lý thuyết động lực."
+        ex: ""
+        kw: [individual differences, goals and feedback, participation, link rewards to performance, equity]
+    diagram:
+      type: flow
+      title: "JCM: dimensions → psychological states → outcomes"
+      steps:
+        - {t: "Skill variety + Task identity + Task significance", d: "→ experienced meaningfulness of the work"}
+        - {t: Autonomy, d: "→ experienced responsibility for outcomes"}
+        - {t: Feedback, d: "→ knowledge of the actual results"}
+        - {t: Outcomes, d: "high internal motivation, high-quality performance, high satisfaction, low absenteeism & turnover"}
+compare:
+  - title: "Herzberg: Motivators vs Hygiene factors"
+    head: [Tiêu chí, Motivators, Hygiene factors]
+    rows:
+      - [Danh sách slide, "Achievement, recognition, work itself, responsibility, advancement, growth", "Supervision, company policy, relationship with supervisor/peers/subordinates, working conditions, salary, personal life, status, security"]
+      - [Tác dụng, Tạo SATISFACTION (động lực), Ngăn DISSATISFACTION]
+      - [Thiếu thì, No satisfaction, Dissatisfaction]
+    key: "Salary, policy, working conditions, security = HYGIENE (bẫy thường gặp: salary không phải motivator)."
+  - title: "Positive vs Negative reinforcement vs Punishment vs Extinction"
+    head: [Loại, Thêm/bớt, Mục đích]
+    rows:
+      - [Positive reinforcement, THÊM điều dễ chịu, Tăng hành vi tốt]
+      - [Negative reinforcement, BỚT điều khó chịu, Tăng hành vi tốt]
+      - [Punishment, THÊM điều khó chịu, Giảm hành vi xấu]
+      - [Extinction, BỎ phần thưởng đang duy trì hành vi, Xóa hành vi xấu]
+    key: "Negative reinforcement KHÔNG phải trừng phạt – nó vẫn làm hành vi TĂNG."
+  - title: "Theory X vs Theory Y"
+    head: [Tiêu chí, Theory X, Theory Y]
+    rows:
+      - [Giả định, "Lười, ghét việc, né trách nhiệm", "Sáng tạo, thích việc, tìm trách nhiệm"]
+      - [Cách quản lý, "Ép buộc, kiểm soát chặt", "Trao quyền, tự định hướng (self-direction)"]
+    key: "Đây là giả định của QUẢN LÝ, không phải loại nhân viên."
+  - title: "Need theories so sánh"
+    head: [Theory, Thành phần, Điểm nhận diện]
+    rows:
+      - [Maslow, "5 cấp: physiological → self-realization", "thứ bậc, thỏa mãn cấp thấp trước"]
+      - [Herzberg, Motivators vs hygiene, "satisfaction và dissatisfaction là 2 thang riêng"]
+      - [McClelland, "Achievement, power, affiliation", "3 nhu cầu, không có thứ bậc"]
+    key: "“lower vs higher levels” → Maslow; “two factors / hygiene” → Herzberg."
+  - title: "Distributive vs Procedural vs Interactional justice"
+    head: [Loại, Câu hỏi nhân viên đặt ra, Ví dụ]
+    rows:
+      - [Distributive, "Kết quả tôi nhận có công bằng?", Mức thưởng so với đồng nghiệp]
+      - [Procedural, "Cách ra quyết định có công bằng?", "Tiêu chí đánh giá rõ, nhất quán"]
+      - ["Interactional – informational", "Tôi có được giải thích đầy đủ?", Sếp giải thích lý do cắt giảm]
+      - ["Interactional – interpersonal", "Tôi có được đối xử tôn trọng?", Thông báo tin xấu một cách lịch sự]
+    key: "OUTCOME → distributive; PROCESS → procedural; TREATMENT → interactional."
+  - title: "Intrinsic vs Extrinsic motivation"
+    head: [Tiêu chí, Intrinsic, Extrinsic]
+    rows:
+      - [Nguồn, Bản thân hoạt động, "Kết quả tách rời (tiền, điểm, khen)"]
+      - [Slide liên quan, "Intrinsic regulation; self-concordance", "External / introjected / identified / integrated regulation"]
+    key: "Introjected (tránh xấu hổ, tội lỗi) vẫn là EXTRINSIC dù xuất phát từ bên trong."
+scenarios:
+  - s: "Employees work hard only when they believe their effort will lead to good performance appraisal and a reward they value."
+    th: Vroom's expectancy theory
+    kw: "effort → performance → reward → valued"
+    why: "Ba mắt xích E–I–V."
+    not: "Goal-setting nói về mục tiêu cụ thể/khó; equity nói về so sánh với người khác."
+  - s: "After learning a colleague with the same workload earns more, Hoa reduces her effort."
+    th: "Equity theory – change inputs"
+    kw: "compare with referent, reduce effort"
+    why: "So sánh tỷ lệ outcomes/inputs và điều chỉnh đóng góp."
+    not: "Không phải Herzberg dù liên quan lương: trọng tâm là SO SÁNH."
+  - s: "A manager stops requiring daily reports from a team that always meets deadlines."
+    th: Negative reinforcement
+    kw: "remove an unpleasant condition to increase behavior"
+    why: "Bỏ điều khó chịu để khuyến khích hành vi tốt tiếp tục."
+    not: "Không phải extinction (extinction loại bỏ phần thưởng để XÓA hành vi xấu)."
+  - s: "Raising salaries and improving the office stopped complaints, but employees were not more motivated."
+    th: Herzberg – hygiene factors
+    kw: "removes dissatisfaction, no motivation"
+    why: "Hygiene chỉ làm hết bất mãn."
+    not: "Maslow không phân biệt satisfaction/dissatisfaction."
+  - s: "An unhappy employee keeps quiet, trusts management to fix things and waits patiently."
+    th: Loyalty (EVLN)
+    kw: "passive + constructive"
+    why: "Thụ động nhưng mang tính xây dựng."
+    not: "Neglect = thụ động & phá hoại; voice = chủ động góp ý."
+  - s: "A volunteer who loved her job became less interested after being paid for it."
+    th: Cognitive evaluation theory (self-determination)
+    kw: "extrinsic reward reduces intrinsic interest"
+    why: "Đúng ví dụ Humane Society trong slide."
+    not: "Không phải equity (không có so sánh với người khác)."
+  - s: "A manager and an employee jointly set specific quarterly targets with regular feedback."
+    th: Management by objectives (MBO)
+    kw: "participation, specific, time period, feedback"
+    why: "Bốn thành phần của MBO."
+    not: "Goal-setting là lý thuyết nền; MBO là chương trình áp dụng có sự tham gia."
+  - s: "Engineers meet patients who use the devices they design."
+    th: Relational job design
+    kw: "see positive difference in others' lives"
+    why: "Cho thấy tác động trực tiếp tới người khác."
+    not: "Task significance là một chiều của JCM; relational job design là cách thiết kế lại công việc theo slide."
+memorize:
+  - "Job satisfaction = positive attitude toward a job from evaluating its characteristics."
+  - "Outcomes: performance, OCB, customer satisfaction, life satisfaction."
+  - "EVLN: Voice (active-constructive), Exit (active-destructive), Loyalty (passive-constructive), Neglect (passive-destructive)."
+  - "Motivation = intensity, direction, persistence of effort toward a goal."
+  - "Maslow: physiological, safety (lower); belonging, esteem, self-realization (higher)."
+  - "Theory X (lazy, coerced) vs Theory Y (self-direction)."
+  - "Herzberg: motivators (achievement, recognition, work itself, responsibility, advancement, growth) vs hygiene (supervision, policy, relationships, conditions, salary, status, security)."
+  - "Reinforcement: +R add reward; −R remove unpleasant; punishment add unpleasant; extinction remove reinforcement."
+  - "McClelland: achievement, power, affiliation."
+  - "Vroom: Expectancy (effort–performance), Instrumentality (performance–reward), Valence (attractiveness)."
+  - "CET: extrinsic rewards reduce intrinsic interest. 5 regulations: external, introjected, identified, integrated (extrinsic) → intrinsic."
+  - "Goal-setting: specific + difficult + accepted + feedback. Self-efficacy = belief in capability. MBO: specificity, participation, time period, feedback."
+  - "Equity: 6 choices – change inputs, change outcomes, distort self, distort others, different referent, leave the field. Justice: distributive, procedural, interactional (informational, interpersonal)."
+  - "JCM: skill variety, task identity, task significance, autonomy, feedback. MPS = predictive index."
+  - "Job rotation, relational job design; flextime, job sharing, telecommuting."
+traps:
+  - {t: "Salary / pay là HYGIENE factor theo Herzberg, không phải motivator.", fix: "Motivators gắn với nội dung công việc."}
+  - {t: "Negative reinforcement ≠ punishment.", fix: "Negative reinforcement LÀM TĂNG hành vi bằng cách bỏ điều khó chịu."}
+  - {t: "Valence = mức hấp dẫn của phần thưởng; Instrumentality = niềm tin làm tốt sẽ được thưởng.", fix: "Có chữ “attractive / value the reward” → valence."}
+  - {t: "Loyalty là PASSIVE dù mang nghĩa tốt; Voice mới là active.", fix: "Thuộc ma trận active/passive × constructive/destructive."}
+  - {t: "Goal-setting: mục tiêu khó CHỈ hiệu quả khi được CHẤP NHẬN.", fix: "Đáp án “difficult goals always increase performance” là thiếu."}
+  - {t: "Task identity (làm trọn vẹn) ≠ task significance (ảnh hưởng người khác).", fix: "“whole and identifiable piece” → identity."}
+  - {t: "Introjected regulation vẫn là extrinsic motivation.", fix: "Chỉ “intrinsic regulation” mới là intrinsic."}
+  - {t: "Maslow trong slide dùng tên “Self-realization” (tương đương self-actualization).", fix: "Nhận cả hai tên."}
+check:
+  - "Định nghĩa chi tiết các loại organizational justice và công thức MPS không có trên slide (chỉ có tên/định nghĩa ngắn) – lấy theo Robbins & Judge."
+  - "McClelland: slide chỉ nêu tên 3 nhu cầu."

@@ -1,0 +1,324 @@
+n: 2
+title: "Personality, Perception and Learning Style"
+minutes: 25
+topics: [Personality & determinants, Situation strength, MBTI / DISC / Big Five, Holland's personality–job fit, Perception & perceptual process, Attribution theory, Biases & errors]
+map:
+  center: "Individual differences: vì sao mỗi người hành xử khác nhau?"
+  branches:
+    - name: "PERSONALITY (ai bạn là)"
+      items: ["Determinants: heredity vs environment & situation", Situation strength (4 elements), "MBTI (E/I, S/N, T/F, J/P)", DISC, Big Five → behavior at work & learning styles, Holland (RIASEC) + person–organization fit]
+    - name: "PERCEPTION (bạn nhìn thế giới thế nào)"
+      items: [Definition, "Factors: perceiver – target – context", Perceptual process, Attribution theory (3 cues), Fundamental attribution error / self-serving bias]
+    - name: "BIASES & ERRORS (nhìn sai ở đâu)"
+      items: ["Perception shortcuts: selective perception, halo, projection, contrast, similar-to-me, stereotyping, recency, primacy", "Decision biases: overconfidence, anchoring, confirmation, availability, escalation of commitment, randomness, hindsight"]
+links:
+  - "Personality = xu hướng TỰ NHIÊN; nhưng tình huống mạnh (strong situation) có thể lấn át personality."
+  - "Perception quyết định cách ta HIỂU hành vi người khác → attribution (nội/ngoại) → dễ mắc biases."
+  - "Big Five vừa dự đoán hành vi ở nơi làm việc vừa liên quan tới learning style (phần “Learning style” của chương)."
+sections:
+  - title: "Personality & determinants"
+    pr: high
+    cards:
+      - term: Personality
+        def: "The sum total of ways in which an individual reacts to and interacts with others."
+        src: slide
+        vi: "Tổng thể cách một người phản ứng và tương tác với người khác. Slide nhấn mạnh: đó là những hành vi THOẢI MÁI NHẤT, có tính nhất quán; đo personality là đo cách bạn TỰ NHIÊN thích làm việc."
+        ex: "Một bạn luôn chủ động bắt chuyện ở mọi nhóm mới → nét hướng ngoại khá ổn định."
+        kw: [sum total, reacts to and interacts with others, most comfortable behaviors, naturally prefer]
+      - term: "Personality determinants: Heredity vs Environment & Situation"
+        def: "Heredity: factors determined at conception — biological, physiological, inherent psychological makeup. Environment & situation = nurture."
+        src: slide
+        vi: "Di truyền (bẩm sinh: vóc dáng, nét mặt, giới tính, temperament, năng lượng…) không đổi được; môi trường & tình huống (nuôi dưỡng) là phần THAY ĐỔI ĐƯỢC."
+        ex: "Chiều cao, khí chất trời sinh = heredity; tự tin hơn nhờ CLB thuyết trình = environment."
+        kw: [heredity, determined at conception, nurture, changeable = environment]
+      - term: Personality traits
+        def: "Enduring characteristics that describe an individual's behavior (shy, aggressive, submissive, lazy, ambitious, loyal…)."
+        src: slide
+        vi: "Gọi là trait khi đặc điểm xuất hiện trong NHIỀU tình huống và BỀN theo thời gian."
+        ex: "Luôn đúng hẹn ở trường, ở chỗ làm, khi đi chơi → trait “conscientious”."
+        kw: [enduring, large number of situations, over time]
+  - title: "Situation strength theory"
+    pr: high
+    cards:
+      - term: Situation strength
+        def: "The degree to which norms, cues, or standards dictate appropriate behavior. The way personality translates into behavior depends on the strength of the situation."
+        src: slide
+        vi: "Tình huống càng MẠNH (luật, chuẩn mực rõ) thì personality càng ít thể hiện; tình huống YẾU (“anything goes”) thì personality bộc lộ tự do."
+        ex: "Phòng thi (mạnh) → ai cũng im lặng. Giờ giải lao (yếu) → người hướng ngoại nói nhiều, người hướng nội ngồi yên."
+        kw: [norms, cues, standards dictate, strong situation, weak situation, anything goes]
+    diagram:
+      type: boxes
+      title: "4 elements of situation strength (4C)"
+      items:
+        - {t: Clarity, d: "Cues về nhiệm vụ, trách nhiệm có sẵn và rõ ràng"}
+        - {t: Consistency, d: "Các cues tương thích, không mâu thuẫn nhau"}
+        - {t: Constraints, d: "Tự do quyết định bị giới hạn bởi lực bên ngoài"}
+        - {t: Consequences, d: "Quyết định/hành động có hệ quả quan trọng"}
+  - title: "Assessing personality: MBTI, DISC, Big Five"
+    pr: high
+    cards:
+      - term: "MBTI – Myers-Briggs Type Indicator"
+        def: "A 100-question personality test classifying people as E or I, S or N, T or F, J or P (→ 16 types)."
+        src: slide
+        vi: "E/I: hướng ngoại (outgoing, sociable, assertive) vs hướng nội (quiet, shy). S/N: thực tế, chi tiết, thích routine vs trực giác, nhìn “big picture”. T/F: lý trí, logic vs giá trị cá nhân, cảm xúc. J/P: thích kiểm soát, trật tự vs linh hoạt, tự phát."
+        ex: "ISFJ (Defender trong slide): supportive, reliable, patient; hợp nghề teaching, medicine."
+        kw: [100-question, E/I, S/N, T/F, J/P, 16 types, big picture = Intuitive]
+      - term: DISC
+        def: "Four styles: Dominance, Influence, Steadiness, Compliance (slide labels in Vietnamese)."
+        src: slide
+        vi: "D – Thống lĩnh: chủ động, hướng kết quả, ý chí mạnh, tự tin. I – Ảnh hưởng: hướng ngoại, nhiệt tình, lạc quan, sáng tạo. S – Kiên định: bình tĩnh, trách nhiệm, kiên nhẫn, khiêm tốn. C – Tuân thủ: tư duy phân tích, kín đáo, thận trọng, chính xác, hệ thống."
+        ex: "Bạn luôn kiểm tra số liệu từng dòng trước khi nộp báo cáo → C."
+        kw: [Dominance = results, Influence = enthusiasm, Steadiness = calm/patient, Compliance = accurate/analytical]
+      - term: Big Five personality model
+        def: "Conscientiousness, Emotional stability (vs Neuroticism), Extraversion, Openness to experience, Agreeableness."
+        src: slide
+        vi: "Conscientiousness: trách nhiệm, đáng tin, kiên trì, ngăn nắp. Emotional stability: bình tĩnh, tự tin, an tâm (cực ngược = Neuroticism: lo âu, chán nản, bất an). Extraversion: hòa đồng, thích giao du, quyết đoán. Openness: giàu tưởng tượng, nhạy cảm, tò mò. Agreeableness: tốt bụng, hợp tác, tin người."
+        ex: "Đồng nghiệp hay tò mò thử công cụ mới, nghĩ ra ý tưởng lạ → Openness cao."
+        kw: [OCEAN, responsible/dependable/organized = Conscientiousness, calm vs nervous = Emotional stability, curious/imaginative = Openness, cooperative/trusting = Agreeableness]
+      - term: "Big Five at work (slide p.24–25)"
+        def: "Conscientious → more job knowledge, effort, better performance. Emotional stability → job satisfaction. Extroverts → happier, good social skills. Open → more creative, good leaders. Agreeable → good in social settings."
+        src: slide
+        vi: "Bảng slide: Emotional stability → hài lòng công việc & cuộc sống, ít stress. Extraversion → hiệu suất, lãnh đạo, hài lòng. Openness → học tập/đào tạo tốt, lãnh đạo, thích nghi thay đổi. Agreeableness → hiệu suất, ít hành vi lệch chuẩn. Conscientiousness → hiệu suất, lãnh đạo, sống thọ hơn."
+        ex: "Câu hỏi “trait nào dự đoán job performance mạnh nhất?” → Conscientiousness."
+        kw: [conscientiousness → performance, emotional stability → satisfaction / lower stress, openness → creativity / adaptable to change, agreeableness → lower deviant behavior]
+      - term: "Learning styles & the Big Five"
+        def: "Four learning styles: Synthesis-analysis, Elaborative processing, Methodical study, Fact retention."
+        src: slide
+        vi: "Synthesis-analysis: xử lý, phân loại, sắp xếp thành thứ bậc. Elaborative processing: nối ý mới với kiến thức & trải nghiệm cũ. Methodical study: cẩn thận, làm bài đúng hạn. Fact retention: học thuộc ý chính để thi tốt, không cần hiểu sâu. Kết quả nghiên cứu: Conscientiousness (+) cả 4 style; Neuroticism (−) cả 4; Agreeableness & Openness (+) synthesis-analysis & elaborative; Extraversion (+) elaborative."
+        ex: "Học thuộc đề cương để qua môn mà không hiểu → fact retention."
+        kw: [synthesis-analysis = categories/hierarchies, elaborative = connect to experience, methodical = on time/careful, fact retention = memorize for tests]
+  - title: "Holland's personality–job fit"
+    pr: high
+    cards:
+      - term: Personality–job fit theory
+        def: "Identifies six personality types and proposes that the fit between personality type and occupational environment determines satisfaction and turnover."
+        src: slide
+        vi: "6 kiểu (RIASEC): Realistic (thích hoạt động thể chất, kỹ năng → thợ máy, nông dân); Investigative (tư duy, tìm hiểu → nhà sinh học, kinh tế học); Social (giúp đỡ, phát triển người khác → giáo viên, công tác xã hội); Conventional (quy tắc, trật tự → kế toán, giao dịch viên ngân hàng); Enterprising (thuyết phục, giành quyền lực → luật sư, PR, chủ doanh nghiệp nhỏ); Artistic (mơ hồ, sáng tạo tự do → họa sĩ, nhà văn)."
+        ex: "Một người “conforming, efficient, inflexible” làm kế toán → fit (Conventional) → hài lòng, ít nghỉ việc."
+        kw: [six personality types, occupational environment, satisfaction and turnover, RIASEC]
+      - term: Person–organization fit
+        def: "People are attracted to and selected by organizations that match their values, and leave when there is not compatibility."
+        src: slide
+        vi: "Khác job fit: so với GIÁ TRỊ/văn hóa của TỔ CHỨC, không phải với loại công việc."
+        ex: "Bạn coi trọng sáng tạo nên rời công ty quá cứng nhắc dù công việc đúng chuyên môn."
+        kw: [match their values, attracted / selected / leave, organization]
+  - title: "Perception"
+    pr: high
+    cards:
+      - term: Perception
+        def: "A process by which individuals organize and interpret their sensory impressions in order to give meaning to their environment."
+        src: slide
+        vi: "Hành vi của con người dựa trên CÁI HỌ NHẬN THỨC chứ không phải thực tế khách quan. Não dùng “short-cut” → nhanh nhưng dễ sai (cùng một cái cây: người thấy gỗ, người thấy bàn ghế)."
+        ex: "Sếp im lặng trong họp → nhân viên A nghĩ sếp giận, nhân viên B nghĩ sếp mệt."
+        kw: [organize and interpret, sensory impressions, give meaning, short-cut]
+      - term: "Factors that influence perception"
+        def: "Perceiver, Target (characteristics of the target), Context (time, location, light, heat, situational factors)."
+        src: slide
+        vi: "Người nhận thức (thái độ, động cơ, kinh nghiệm…), đối tượng được nhìn, và bối cảnh."
+        ex: "Cùng bộ vest: ở đám cưới thấy bình thường, ở bãi biển thấy lạ → context."
+        kw: [perceiver, target, context, situation]
+        flag: "Phần chữ của slide chỉ ghi Target và Context; 'Perceiver' nằm trong hình/khung lý thuyết chuẩn (Robbins & Judge). Hãy kiểm tra lại hình slide trang 34."
+    diagram:
+      type: flow
+      title: "Perceptual process (slide p.35)"
+      steps:
+        - {t: Observations, d: "cảm nhận đối tượng trong môi trường"}
+        - {t: Perceptual selection, d: "chọn lọc cái để chú ý"}
+        - {t: Perceptual organization, d: "sắp xếp (short-cut)"}
+        - {t: Interpretation, d: "diễn giải ý nghĩa"}
+        - {t: Response, d: "phản ứng / hành vi"}
+  - title: "Attribution theory"
+    pr: high
+    cards:
+      - term: Attribution theory
+        def: "When we observe an individual's behavior, we attempt to determine whether it is internally or externally caused, depending on distinctiveness, consensus and consistency."
+        src: slide
+        vi: "Internal = do bản thân người đó (năng lực, nỗ lực, tính cách). External = do hoàn cảnh. 3 câu hỏi: Distinctiveness – người này có hành xử KHÁC ở tình huống khác không? Consensus – NGƯỜI KHÁC cùng hoàn cảnh có làm giống không? Consistency – người này có lặp lại THEO THỜI GIAN không?"
+        ex: "An đi trễ mọi buổi họp (low distinctiveness), không ai khác trễ (low consensus), tháng nào cũng vậy (high consistency) → INTERNAL: An thiếu kỷ luật."
+        kw: [internally or externally caused, distinctiveness = different situations, consensus = different people, consistency = over time]
+      - term: Fundamental attribution error
+        def: "The tendency to underestimate the influence of external factors and overestimate the influence of internal factors when making judgments about the behavior of OTHERS."
+        src: slide
+        vi: "Khi đánh giá NGƯỜI KHÁC: đổ lỗi cho con người trước, quên hoàn cảnh."
+        ex: "Đồng nghiệp nộp trễ → nghĩ ngay “lười”, không nghĩ do hệ thống lỗi."
+        kw: [others, underestimate external, overestimate internal, blame people first]
+      - term: Self-serving bias
+        def: "The tendency for individuals to attribute their OWN successes to internal factors and put the blame for failures on external factors."
+        src: slide
+        vi: "Về BẢN THÂN: thành công nhờ tôi, thất bại tại hoàn cảnh/người khác."
+        ex: "Thi tốt: “mình giỏi”; thi tệ: “đề khó, thầy chấm gắt”."
+        kw: [own successes → internal, failures → external, they should change not me]
+    diagram:
+      type: table
+      title: "Attribution decision table"
+      head: [Cue, "→ Internal", "→ External"]
+      rows:
+        - [Distinctiveness, Low (hành xử giống nhau ở mọi tình huống), High (chỉ khác thường ở tình huống này)]
+        - [Consensus, Low (người khác không làm vậy), High (ai cũng làm vậy)]
+        - [Consistency, High (lặp lại thường xuyên), Low (hiếm khi xảy ra)]
+  - title: "Biases & errors in perception and decision making"
+    pr: high
+    cards:
+      - term: Selective perception
+        def: "The tendency to selectively interpret what one sees on the basis of one's interests, background, experience, and attitudes."
+        src: slide
+        vi: "Chỉ thấy cái hợp với mối quan tâm/kinh nghiệm của mình."
+        ex: "Trưởng phòng marketing đọc báo cáo chỉ thấy vấn đề marketing."
+        kw: [interests, background, experience, selectively interpret]
+      - term: Halo effect (positive/negative)
+        def: "The tendency to draw a general impression about an individual on the basis of a single characteristic."
+        src: slide
+        vi: "Một đặc điểm → suy ra toàn bộ con người."
+        ex: "Ứng viên nói tiếng Anh hay → nghĩ giỏi luôn chuyên môn."
+        kw: [general impression, single characteristic]
+      - term: Projection
+        def: "Attributing one's own characteristics to others."
+        src: slide
+        vi: "“Suy bụng ta ra bụng người”."
+        ex: "Mình thích làm việc một mình → cho rằng cả nhóm cũng không thích họp."
+        kw: [own characteristics, to others]
+      - term: Contrast effects
+        def: "Evaluating a person's characteristics by comparisons with others who rank higher or lower on the same characteristics."
+        src: slide
+        vi: "“Con nhà người ta”: đánh giá bị kéo bởi người đứng ngay trước/sau."
+        ex: "Ứng viên trung bình phỏng vấn ngay sau 3 người yếu → được chấm cao."
+        kw: [comparison with others, rank higher or lower]
+      - term: Similar-to-me effect
+        def: "Unconscious tendency to favor people who are physically and professionally similar to them."
+        src: slide
+        vi: "Thiên vị người giống mình."
+        ex: "Người phỏng vấn cùng trường cũ chấm điểm cao hơn."
+        kw: [favor, similar to them, unconscious]
+      - term: Stereotyping
+        def: "Judging someone on the basis of one's perception of the group to which that person belongs."
+        src: slide
+        vi: "“Vơ đũa cả nắm” theo NHÓM."
+        ex: "“Dân IT chắc giao tiếp kém”."
+        kw: [group to which that person belongs]
+      - term: "Recency effect vs Primacy effect"
+        def: "Recency: the most recently presented items are remembered best. Primacy: items at the beginning are remembered more (first impression)."
+        src: slide
+        vi: "Recency = cái GẦN NHẤT; Primacy = cái ĐẦU TIÊN (ấn tượng ban đầu, “love at first sight”)."
+        ex: "Đánh giá cuối năm chỉ nhớ lỗi tháng 12 → recency."
+        kw: [most recently, beginning of the list, first impression]
+      - term: "Overconfidence bias & Anchoring bias"
+        def: "Overconfidence: being overconfident about our abilities. Anchoring: fixating on initial information and failing to adjust for subsequent information."
+        src: slide
+        vi: "Anchoring = bám vào con số/thông tin ĐẦU TIÊN."
+        ex: "Người bán đưa giá 10 triệu trước → bạn trả 8 triệu và thấy “hời”."
+        kw: [overconfident, initial information, fails to adjust]
+      - term: "Confirmation bias & Availability bias"
+        def: "Confirmation: seeking information that reaffirms past choices, discounting contradicting information. Availability: basing judgments on information readily available."
+        src: slide
+        vi: "Confirmation = chỉ tìm cái ủng hộ quyết định cũ. Availability = dùng thông tin DỄ NHỚ/có sẵn."
+        ex: "Sợ đi máy bay vì vừa xem tin tai nạn → availability."
+        kw: [reaffirms past choices, readily available]
+      - term: "Escalation of commitment, Randomness error, Hindsight bias"
+        def: "Escalation: increased commitment to a previous decision despite negative information. Randomness: believing one can predict random events. Hindsight: falsely believing, after the outcome is known, one would have predicted it."
+        src: slide
+        vi: "Escalation = cố đấm ăn xôi. Randomness = tin vào “vận may/quy luật” ngẫu nhiên. Hindsight = “biết ngay mà”."
+        ex: "Dự án lỗ liên tục vẫn rót thêm tiền vì đã lỡ đầu tư nhiều → escalation."
+        kw: [despite negative information, predict random events, after the outcome is known]
+compare:
+  - title: "MBTI vs Big Five vs DISC"
+    head: [Tiêu chí, MBTI, Big Five, DISC]
+    rows:
+      - [Kết quả, "Phân LOẠI (16 types, 4 cặp đối lập)", "Mức độ trên 5 chiều (trait dimensions)", 4 phong cách D/I/S/C]
+      - [Từ khóa, "E/I, S/N, T/F, J/P; 100 questions", "Conscientiousness, Emotional stability, Extraversion, Openness, Agreeableness", "Dominance, Influence, Steadiness, Compliance"]
+      - [Slide nhấn mạnh, "Strengths, weaknesses, suitable jobs, learning styles", Dự đoán hành vi ở nơi làm việc & learning style, "Đặc điểm hành vi (chủ động, nhiệt tình, kiên nhẫn, chính xác)"]
+    key: "Nghe “predict job performance / behavior at work” → Big Five. Nghe “16 types / Sensing vs Intuitive” → MBTI."
+  - title: "Fundamental attribution error vs Self-serving bias"
+    head: [Tiêu chí, Fundamental attribution error, Self-serving bias]
+    rows:
+      - [Đánh giá ai, NGƯỜI KHÁC, BẢN THÂN]
+      - [Xu hướng, Quy cho yếu tố bên trong (đánh giá thấp hoàn cảnh), "Thành công → bên trong; thất bại → bên ngoài"]
+      - [Câu nói điển hình, "“Nó lười”", "“Tôi giỏi / tại đề khó”"]
+    key: "Hỏi ai đang được đánh giá: người khác hay chính mình."
+  - title: "Halo vs Contrast vs Stereotyping vs Similar-to-me vs Projection"
+    head: [Bias, Căn cứ để đánh giá, Dấu hiệu nhận ra]
+    rows:
+      - [Halo effect, MỘT đặc điểm của chính người đó, "“vì đẹp/nói hay nên chắc giỏi”"]
+      - [Contrast effect, So với người KHÁC ngay bên cạnh, "phỏng vấn sau người yếu/giỏi"]
+      - [Stereotyping, NHÓM mà người đó thuộc về, "giới tính, tuổi, quê, ngành…"]
+      - [Similar-to-me, Mức GIỐNG MÌNH, "cùng trường, cùng sở thích"]
+      - [Projection, Đặc điểm của CHÍNH MÌNH gán cho họ, "“ai cũng nghĩ như mình”"]
+    key: "Hỏi: người đánh giá đang dựa vào cái gì?"
+  - title: "Decision biases dễ nhầm"
+    head: [Bias, Bản chất, Từ khóa]
+    rows:
+      - [Anchoring, Bám thông tin ĐẦU TIÊN, initial information / first offer]
+      - [Confirmation, Tìm thông tin ỦNG HỘ lựa chọn cũ, reaffirm / discount contradicting]
+      - [Availability, Dùng thông tin DỄ NHỚ, readily available / recent news]
+      - [Escalation of commitment, Tiếp tục quyết định cũ dù tin xấu, sunk / despite negative information]
+      - [Hindsight, Sau khi biết kết quả mới “biết trước”, "after the outcome / I knew it"]
+      - [Recency vs Primacy, Gần nhất vs đầu tiên, most recent vs first impression]
+    key: "Confirmation = chọn lọc thông tin để bảo vệ quyết định; Escalation = tiếp tục ĐẦU TƯ vào quyết định."
+  - title: "Personality–job fit vs Person–organization fit"
+    head: [Tiêu chí, Personality–job fit (Holland), Person–organization fit]
+    rows:
+      - [So khớp với, Loại CÔNG VIỆC / môi trường nghề, GIÁ TRỊ / văn hóa tổ chức]
+      - [Kết quả, Satisfaction & turnover, "Được thu hút, được chọn, hoặc rời đi"]
+    key: "“occupation / six types” → job fit; “values / organization” → P–O fit."
+scenarios:
+  - s: "Every employee who used the new software made the same error in the first week."
+    th: "Attribution → EXTERNAL (high consensus)"
+    kw: "every employee… the same"
+    why: "Ai cũng mắc lỗi giống nhau → nguyên nhân nằm ở phần mềm/hoàn cảnh."
+    not: "Không phải fundamental attribution error vì đề không nói người đánh giá đổ lỗi sai cho cá nhân."
+  - s: "A manager rates a new hire highly in every area because she graduated from a top university."
+    th: Halo effect
+    kw: "single characteristic → every area"
+    why: "Một đặc điểm (trường top) → ấn tượng chung tốt."
+    not: "Không phải similar-to-me (không nói manager học cùng trường); không phải stereotyping (không suy theo một nhóm xã hội rộng)."
+  - s: "After the project failed, Nam said the client kept changing requirements; when it succeeded last year he credited his own planning."
+    th: Self-serving bias
+    kw: "own success internal / own failure external"
+    why: "Nam đang tự đánh giá chính mình."
+    not: "Fundamental attribution error là khi đánh giá NGƯỜI KHÁC."
+  - s: "The company keeps funding a failing product because it has already invested $2 million."
+    th: Escalation of commitment
+    kw: "keeps funding despite negative information"
+    why: "Tăng cam kết với quyết định cũ dù tín hiệu xấu."
+    not: "Confirmation bias là chọn lọc thông tin, không phải tiếp tục đầu tư."
+  - s: "In an exam hall with strict rules, even very talkative students stay silent."
+    th: Strong situation (Situation strength theory)
+    kw: "strict rules dictate behavior"
+    why: "Chuẩn mực rõ ràng lấn át personality."
+    not: "Không phải conformity (Chapter 5) vì không có áp lực nhóm, mà là quy định của tình huống."
+  - s: "A detail-oriented, rule-following employee is most satisfied working as an accountant."
+    th: "Holland's personality–job fit (Conventional)"
+    kw: "rule-regulated, orderly; satisfaction"
+    why: "Kiểu tính cách khớp môi trường nghề."
+    not: "Person–organization fit nói về giá trị của tổ chức, không phải loại nghề."
+  - s: "The interviewer paid most attention to what the candidate said at the end of the interview."
+    th: Recency effect
+    kw: "most recently presented"
+    why: "Thông tin cuối cùng được nhớ nhất."
+    not: "Primacy = thông tin ĐẦU TIÊN (first impression)."
+  - s: "When buying a used motorbike, Lan cannot stop thinking about the seller's first price."
+    th: Anchoring bias
+    kw: "fixate on initial information"
+    why: "Bị neo vào con số đầu tiên."
+    not: "Availability là thông tin dễ nhớ (tin tức), không phải con số đầu tiên."
+memorize:
+  - "Personality = sum total of ways an individual reacts to and interacts with others."
+  - "Determinants: Heredity (determined at conception) + Environment & Situation (nurture, changeable)."
+  - "Situation strength: degree norms/cues/standards dictate behavior. 4C: Clarity, Consistency, Constraints, Consequences."
+  - "MBTI: E/I, S/N, T/F, J/P – 100 questions – 16 types. DISC: Dominance, Influence, Steadiness, Compliance."
+  - "Big Five: Conscientiousness (→ performance), Emotional stability (→ satisfaction), Extraversion (→ happier, social skills), Openness (→ creative, leaders), Agreeableness (→ social settings)."
+  - "Learning styles: synthesis-analysis, elaborative processing, methodical study, fact retention. Conscientiousness (+) all 4; Neuroticism (−) all 4."
+  - "Holland: 6 types (Realistic, Investigative, Social, Conventional, Enterprising, Artistic); fit → satisfaction & turnover."
+  - "Perception = organize & interpret sensory impressions to give meaning. Process: observe → select → organize → interpret → respond."
+  - "Attribution: Internal = LOW distinctiveness + LOW consensus + HIGH consistency."
+  - "FAE = judging others: overestimate internal. Self-serving = me: success internal, failure external."
+  - "Biases: selective perception, halo, projection, contrast, similar-to-me, stereotyping, recency, primacy, overconfidence, anchoring, confirmation, availability, escalation, randomness, hindsight."
+traps:
+  - {t: "Consensus = hành vi của NHIỀU NGƯỜI; Consistency = một người THEO THỜI GIAN; Distinctiveness = một người ở NHIỀU TÌNH HUỐNG.", fix: "Đề hỏi “others in the same situation” → consensus."}
+  - {t: "High consensus / high distinctiveness / low consistency → EXTERNAL; đừng đảo ngược.", fix: "Thuộc công thức internal: L-L-H (distinctiveness – consensus – consistency)."}
+  - {t: "Big Five dùng “Emotional stability” hoặc “Neuroticism” – hai cực của CÙNG một chiều.", fix: "Nervous, insecure = low emotional stability (high neuroticism)."}
+  - {t: "Sensing (S) ≠ Intuitive (N): S = chi tiết, routine; N = big picture, quá trình vô thức.", fix: "“big picture” luôn là N."}
+  - {t: "Halo dựa trên MỘT đặc điểm của CHÍNH người đó; stereotyping dựa trên NHÓM.", fix: "Có chữ “group / women / young people” → stereotyping."}
+  - {t: "Escalation of commitment là decision bias, khác confirmation bias.", fix: "Có hành động “tiếp tục đầu tư” → escalation."}
+  - {t: "Holland dự đoán satisfaction & TURNOVER, không phải performance.", fix: "Đáp án có “satisfaction and turnover” mới đúng định nghĩa slide."}
+check:
+  - "Slide trang 34 (Factors that influence perception): phần chữ chỉ ghi Target và Context; yếu tố Perceiver lấy theo lý thuyết chuẩn."

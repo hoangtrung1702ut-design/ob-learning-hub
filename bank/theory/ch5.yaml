@@ -1,0 +1,266 @@
+n: 5
+title: "Groups and Teams"
+minutes: 20
+topics: [Defining & classifying groups, Social identity theory, "Group properties: roles, norms, status, size, cohesiveness, diversity", From group to team, Life cycle (5 stages), Team effectiveness, Types of teams, Group decision making & groupthink, Turning individuals into team players]
+map:
+  center: "Từ một tập hợp người → nhóm (group) → đội hiệu quả (team)"
+  branches:
+    - name: GROUP BASICS
+      items: [Definition, Formal vs informal group, Social identity theory]
+    - name: "GROUP PROPERTIES (6)"
+      items: ["Roles: perception vs expectations, psychological vs economic contract, ambiguity, conflict", "Norms: conformity, reference groups (Asch)", "Status: 3 sources", "Size: social loafing", "Cohesiveness: 7 ways to encourage", "Diversity: pros & cons"]
+    - name: GROUP → TEAM
+      items: ["Synergy 1+1>2", "Forming – Storming – Norming – Performing – Adjourning", "Team effectiveness: context, composition, process", "Types: problem-solving, self-managed, cross-functional, virtual, multiteam system"]
+    - name: DECISIONS & PEOPLE
+      items: [Groupthink, "Interacting groups, brainstorming, nominal group technique", "Team players: selecting, training, rewarding"]
+links:
+  - "Group properties quyết định nhóm có trở thành team hiệu quả hay không (ví dụ: size lớn → social loafing; norms mạnh → conformity → groupthink)."
+  - "Cohesiveness cao giúp gắn kết nhưng cũng làm tăng áp lực tuân thủ → nguy cơ groupthink."
+  - "Life cycle (Forming → Adjourning) mô tả nhóm trưởng thành dần thành team."
+sections:
+  - title: "Defining & classifying groups"
+    pr: high
+    cards:
+      - term: Group
+        def: "Two or more individuals, interacting and interdependent, who have come together to achieve particular objectives."
+        src: slide
+        vi: "Điều kiện: ≥ 2 người + TƯƠNG TÁC + PHỤ THUỘC lẫn nhau + mục tiêu chung."
+        ex: "5 bạn làm bài tập lớn chung. Ngược lại: người xếp hàng mua vé không phải group."
+        kw: [two or more, interacting and interdependent, particular objectives]
+      - term: "Formal group vs Informal group"
+        def: "Formal: a designated workgroup defined by an organization's structure. Informal: neither formally structured nor organizationally determined; appears in response to the need for social contact."
+        src: slide
+        vi: "Formal = tổ chức giao (phòng ban, dự án). Informal = tự hình thành vì nhu cầu xã hội (nhóm ăn trưa)."
+        ex: "Nhóm “cà phê sáng” của nhân viên các phòng → informal."
+        kw: [defined by organization's structure, need for social contact]
+      - term: Social identity theory
+        def: "People have emotional reactions to the failure or success of their group because their self-esteem gets tied to whatever happens to the group."
+        src: slide
+        vi: "Bản sắc xã hội giúp ta biết mình là ai, thuộc về đâu; nhóm thắng → mình tự hào."
+        ex: "Đội bóng trường thắng → sinh viên cả trường thấy vui như chính mình thắng."
+        kw: [emotional reactions, self-esteem tied to the group, who we are]
+  - title: "Group properties: Roles"
+    pr: high
+    cards:
+      - term: Role
+        def: "A set of expected behavior patterns attributed to someone occupying a given position in a social unit."
+        src: slide
+        vi: "Hành vi mà người khác KỲ VỌNG ở một vị trí."
+        ex: "Trưởng nhóm được kỳ vọng phân công và theo dõi tiến độ."
+        kw: [expected behavior patterns, given position]
+      - term: "Role perception vs Role expectations"
+        def: "Role perception: an individual's view of how he or she is supposed to act in a given situation. Role expectations: how others believe a person should act in a given situation."
+        src: std
+        vi: "Perception = TÔI nghĩ mình nên làm gì; Expectations = NGƯỜI KHÁC nghĩ tôi nên làm gì."
+        ex: "Thực tập sinh nghĩ chỉ cần làm việc được giao (perception), sếp mong em chủ động đề xuất (expectation)."
+        kw: [own view = perception, others believe = expectations]
+        flag: "Slide chỉ nêu cặp tên; định nghĩa theo Robbins & Judge (trùng đáp án câu ôn của giảng viên)."
+      - term: "Psychological contract vs Economic contract"
+        def: "Psychological contract: an unwritten agreement that sets out what management expects from an employee and vice versa. Economic contract: the formal, written terms (pay, hours, duties)."
+        src: std
+        vi: "Psychological = kỳ vọng NGẦM, không viết ra; economic = điều khoản chính thức trong hợp đồng."
+        ex: "Công ty ngầm hứa cơ hội thăng tiến cho người làm thêm giờ → psychological contract."
+        kw: [unwritten = psychological, formal / written = economic]
+        flag: "Slide chỉ nêu cặp tên; giải nghĩa theo lý thuyết chuẩn."
+      - term: "Role ambiguity vs Role conflict"
+        def: "Role ambiguity: employees have insufficient information to perform their jobs adequately or performance evaluation methods are unclear. Role conflict: compliance with one role requirement may make it difficult to comply with another."
+        src: slide
+        vi: "Ambiguity = THIẾU thông tin / không rõ; Conflict = các vai trò MÂU THUẪN nhau."
+        ex: "Vừa là trưởng nhóm phải chấm điểm vừa là bạn thân của thành viên → role conflict."
+        kw: [insufficient information / unclear = ambiguity, comply with one makes another difficult = conflict]
+  - title: "Group properties: Norms, Status, Size"
+    pr: high
+    cards:
+      - term: Norms
+        def: "Acceptable standards of behavior within a group that are shared by the group's members."
+        src: slide
+        vi: "Chuẩn mực ngầm hoặc rõ của nhóm."
+        ex: "Nhóm có quy ước trả lời tin nhắn trong 2 tiếng."
+        kw: [acceptable standards, shared by members]
+      - term: "Conformity & Reference groups"
+        def: "Conformity: the adjustment of one's behavior to align with the norms of the group. Reference groups: important groups to which individuals belong or hope to belong and with whose norms they are likely to conform."
+        src: slide
+        vi: "Thí nghiệm Solomon Asch: nhiều người chọn đáp án sai về độ dài đoạn thẳng chỉ vì cả nhóm chọn vậy."
+        ex: "Sinh viên mới ăn mặc giống nhóm đàn anh mình ngưỡng mộ → reference group."
+        kw: [adjust behavior to norms, belong or hope to belong, Asch]
+      - term: Status
+        def: "A socially defined position or rank given to groups or group members by others. Status is a significant motivator and has major behavioral consequences."
+        src: slide
+        vi: "3 nguồn: (1) quyền lực đối với người khác, (2) khả năng đóng góp vào mục tiêu nhóm, (3) đặc điểm cá nhân."
+        ex: "Bạn giỏi code nhất nhóm được mọi người nghe theo dù không phải trưởng nhóm → nguồn (2)."
+        kw: [socially defined position, given by others, power / contribution / personal characteristics]
+      - term: "Size & Social loafing"
+        def: "Number of members affects group effectiveness. Social loafing: the tendency for individuals to expend less effort when working collectively than when working individually (1+1<2)."
+        src: slide
+        vi: "Nhóm càng lớn càng dễ “ăn theo”. Cách ngăn (theo lý thuyết chuẩn): nhóm nhỏ, đặt mục tiêu nhóm, đo đóng góp từng người, thưởng theo cá nhân + nhóm."
+        ex: "Nhóm 10 người làm BTL, 3 người gánh, 7 người ăn theo."
+        kw: [less effort collectively, 1+1<2]
+        flag: "Slide chỉ đặt câu hỏi “How to prevent social loafing?”; các biện pháp theo Robbins & Judge."
+  - title: "Group properties: Cohesiveness & Diversity"
+    pr: high
+    cards:
+      - term: Cohesiveness
+        def: "The degree to which group members are attracted to each other and are motivated to stay in the group."
+        src: slide
+        vi: "Mức độ gắn kết. 7 cách tăng (slide): nhóm nhỏ hơn; đồng thuận mục tiêu; tăng thời gian bên nhau; tăng địa vị & độ khó gia nhập; khuyến khích cạnh tranh với nhóm khác; thưởng cho NHÓM thay vì cá nhân; cách ly nhóm về không gian."
+        ex: "CLB tuyển thành viên qua 3 vòng khó → thành viên tự hào, gắn bó hơn."
+        kw: [attracted to each other, motivated to stay, smaller, group rewards, compete with other groups, isolate]
+      - term: Diversity
+        def: "The extent to which members of a group are similar to, or different from, one another."
+        src: slide
+        vi: "Nhược: xung đột nhóm, social loafing. Ưu: nếu vượt qua xung đột ban đầu, nhóm cởi mở, sáng tạo hơn, giải quyết vấn đề theo cách độc đáo."
+        ex: "Nhóm có bạn kỹ thuật + kinh tế + thiết kế: lúc đầu cãi nhau, sau đó ra giải pháp tốt."
+        kw: [similar to or different from, conflict, creative, open-minded]
+  - title: "From group to team"
+    pr: high
+    cards:
+      - term: Synergy
+        def: "1 + 1 > 2: a team generates positive synergy through coordinated effort."
+        src: slide
+        vi: "Team tạo ra kết quả LỚN HƠN tổng các cá nhân; ngược với social loafing (1+1<2)."
+        ex: "Nhóm 4 người phối hợp tốt ra sản phẩm mà 4 người làm riêng không thể làm."
+        kw: ["1+1>2", synergy]
+      - term: "Team effectiveness: Context – Composition – Process"
+        def: "Context: adequate resources, leadership & structure, climate of trust, performance evaluation & reward systems. Composition: abilities, personality, allocating roles, diversity, size, member flexibility, member preferences. Process: common purpose, specific goals, team efficacy, conflict levels, social loafing."
+        src: slide
+        vi: "3 nhóm yếu tố. Mẹo: Context = môi trường bên ngoài đội; Composition = ai trong đội; Process = đội làm việc với nhau thế nào."
+        ex: "Đội không đủ ngân sách → yếu tố context (adequate resources)."
+        kw: [context, composition, process, climate of trust, team efficacy]
+    diagram:
+      type: flow
+      title: "Life cycle of a group/team (Tuckman)"
+      steps:
+        - {t: Forming, d: "chia sẻ thông tin cá nhân, lịch sự, dè dặt"}
+        - {t: Storming, d: "tranh giành địa vị, kiểm soát, cãi về hướng đi"}
+        - {t: Norming, d: "hợp tác, cân bằng, CHUẨN MỰC hình thành"}
+        - {t: Performing, d: "trưởng thành, vai trò linh hoạt, làm việc hiệu quả"}
+        - {t: Adjourning, d: "giải tán – đội nào rồi cũng kết thúc"}
+  - title: "Types of teams"
+    pr: high
+    diagram:
+      type: table
+      title: "5 types of teams"
+      head: [Type, Đặc điểm nhận diện]
+      rows:
+        - [Problem-solving teams, "5–12 người CÙNG phòng ban, họp vài giờ mỗi tuần để cải tiến chất lượng, hiệu quả, môi trường làm việc"]
+        - [Self-managed work teams, "10–15 người làm việc liên quan chặt chẽ, NHẬN MỘT PHẦN trách nhiệm giám sát"]
+        - [Cross-functional teams, "Cùng cấp bậc, KHÁC lĩnh vực chuyên môn, cùng hoàn thành một nhiệm vụ"]
+        - [Virtual teams, "Dùng công nghệ máy tính nối các thành viên PHÂN TÁN về địa lý"]
+        - [Multiteam system, "≥ 2 đội phụ thuộc nhau chia sẻ mục tiêu chung lớn hơn – “team of teams”"]
+  - title: "Group decision making"
+    pr: high
+    cards:
+      - term: Groupthink
+        def: "Situations in which group pressures for conformity deter the group from critically appraising unusual, minority, or unpopular views."
+        src: slide
+        vi: "Áp lực đồng thuận khiến nhóm không dám phản biện ý kiến thiểu số. Cách giảm (lý thuyết chuẩn): nhóm nhỏ, leader không nêu ý kiến trước, chỉ định “devil's advocate”, bàn các phương án tiêu cực."
+        ex: "Cả nhóm im lặng đồng ý kế hoạch của trưởng nhóm dù vài người thấy rủi ro."
+        kw: [pressures for conformity, deter critical appraisal, minority / unpopular views]
+      - term: "Group decision-making techniques"
+        def: "Interacting groups: members interact face to face. Brainstorming: encourages any and all alternatives while withholding criticism. Nominal group technique: members meet face to face to pool judgments in a systematic but independent fashion."
+        src: slide
+        vi: "Brainstorming = càng nhiều ý càng tốt, KHÔNG phê bình. Nominal group = gặp mặt nhưng mỗi người viết ý ĐỘC LẬP rồi trình bày, xếp hạng → giảm áp lực nhóm."
+        ex: "Mỗi người ghi 3 ý tưởng ra giấy trước khi thảo luận và bỏ phiếu → nominal group technique."
+        kw: [face to face, withholding criticism, systematic but independent]
+      - term: Turning individuals into team players
+        def: "Selecting (hiring team players), Training (creating team players), Rewarding (providing incentives to be a good team player)."
+        src: slide
+        vi: "3 công cụ quản lý: tuyển – đào tạo – khen thưởng."
+        ex: "Thưởng thêm cho nhân viên được đồng đội đánh giá hợp tác tốt → rewarding."
+        kw: [selecting, training, rewarding]
+compare:
+  - title: "Formal vs Informal group"
+    head: [Tiêu chí, Formal, Informal]
+    rows:
+      - [Hình thành, Do cơ cấu tổ chức chỉ định, Tự phát]
+      - [Mục đích, Nhiệm vụ của tổ chức, Nhu cầu giao tiếp xã hội]
+    key: "“designated / organization's structure” → formal."
+  - title: "Role ambiguity vs Role conflict"
+    head: [Tiêu chí, Role ambiguity, Role conflict]
+    rows:
+      - [Vấn đề, Thiếu thông tin / không rõ cách đánh giá, Hai yêu cầu vai trò mâu thuẫn]
+      - [Câu nói, "“Tôi không biết phải làm gì”", "“Làm theo A thì không làm được B”"]
+    key: "Unclear → ambiguity; incompatible → conflict."
+  - title: "Social loafing vs Synergy vs Groupthink"
+    head: [Hiện tượng, Bản chất, Từ khóa]
+    rows:
+      - [Social loafing, Cá nhân bớt cố gắng khi làm chung, "1+1<2, less effort collectively"]
+      - [Synergy, Team tạo kết quả lớn hơn tổng, "1+1>2"]
+      - [Groupthink, Áp lực đồng thuận chặn phản biện, "conformity, unpopular views"]
+    key: "Giảm NỖ LỰC → loafing; giảm PHẢN BIỆN → groupthink."
+  - title: "Brainstorming vs Nominal group technique"
+    head: [Tiêu chí, Brainstorming, Nominal group technique]
+    rows:
+      - [Cách làm, Nói tự do mọi ý tưởng, Viết ý độc lập → trình bày → xếp hạng]
+      - [Phê bình, Cấm phê bình, "Thảo luận sau, có hệ thống"]
+      - [Ưu điểm, Nhiều ý tưởng, Giảm áp lực nhóm / tuân thủ]
+    key: "“systematic but independent” → nominal group."
+  - title: "Các loại team dễ nhầm"
+    head: [Team, "Cùng phòng?", Điểm quyết định]
+    rows:
+      - [Problem-solving, Có (same department), "Đề xuất cải tiến, không tự quản"]
+      - [Self-managed, Có (việc liên quan chặt), Nhận trách nhiệm GIÁM SÁT]
+      - [Cross-functional, KHÔNG (different work areas), "Cùng cấp bậc, khác chuyên môn"]
+      - [Virtual, Không quan trọng, Phân tán địa lý + công nghệ]
+      - [Multiteam system, Nhiều đội, Team of teams + superordinate goal]
+    key: "Khác phòng ban, cùng cấp → cross-functional; tự giám sát → self-managed."
+scenarios:
+  - s: "In a 12-member project group, several students contribute little because they think others will do the work."
+    th: Social loafing
+    kw: "less effort collectively, large size"
+    why: "Đóng góp ít khi làm chung."
+    not: "Groupthink là chặn phản biện, không phải giảm nỗ lực."
+  - s: "Team members argue about who should lead and which direction to take."
+    th: Storming stage
+    kw: "compete for status and control"
+    why: "Tranh giành quyền kiểm soát."
+    not: "Forming = dè dặt lịch sự; Norming = chuẩn mực đã hình thành."
+  - s: "Nobody challenged the leader's plan because they did not want to break the group's harmony."
+    th: Groupthink
+    kw: "pressure for conformity, no critical appraisal"
+    why: "Áp lực đồng thuận."
+    not: "Conformity là khái niệm rộng về điều chỉnh theo norms; groupthink là hệ quả trong RA QUYẾT ĐỊNH nhóm."
+  - s: "Employees from marketing, finance and engineering at the same level work together to launch a product."
+    th: Cross-functional team
+    kw: "same hierarchical level, different work areas"
+    why: "Khác chuyên môn, cùng cấp."
+    not: "Problem-solving team gồm người cùng phòng ban."
+  - s: "A new employee is unsure what is expected of her and how her performance will be evaluated."
+    th: Role ambiguity
+    kw: "insufficient information, unclear evaluation"
+    why: "Thiếu thông tin về vai trò."
+    not: "Role conflict cần HAI yêu cầu mâu thuẫn."
+  - s: "Each member writes down ideas independently, then presents and ranks them."
+    th: Nominal group technique
+    kw: "systematic but independent"
+    why: "Ý kiến độc lập trước khi thảo luận."
+    not: "Brainstorming là nói tự do ngay, không viết độc lập."
+  - s: "A manager rewards the whole team rather than individuals and creates friendly competition with other teams."
+    th: Encouraging cohesiveness
+    kw: "group rewards, competition with other groups"
+    why: "Hai trong 7 cách tăng cohesiveness."
+    not: "Không phải synergy (đề nói về cách tạo gắn kết)."
+memorize:
+  - "Group = two or more individuals, interacting and interdependent, to achieve particular objectives."
+  - "Formal (organization's structure) vs informal (need for social contact). Social identity: self-esteem tied to group."
+  - "6 group properties: Roles, Norms, Status, Size, Cohesiveness, Diversity."
+  - "Role ambiguity = insufficient information; Role conflict = one role makes another difficult."
+  - "Norms → conformity; reference groups; Asch study."
+  - "Status sources: power, ability to contribute, personal characteristics."
+  - "Social loafing = less effort collectively (1+1<2). Synergy 1+1>2."
+  - "Cohesiveness: smaller, agree on goals, more time, higher status/difficulty to join, competition with other groups, group rewards, physical isolation."
+  - "Life cycle: Forming – Storming – Norming – Performing – Adjourning."
+  - "Team effectiveness: Context, Composition, Process."
+  - "Teams: problem-solving (5–12, same dept), self-managed (10–15, supervisory duties), cross-functional, virtual, multiteam system."
+  - "Groupthink = conformity pressure deters critical appraisal. Techniques: interacting, brainstorming, nominal group."
+  - "Team players: selecting, training, rewarding."
+traps:
+  - {t: "Norming là lúc chuẩn mực HÌNH THÀNH; Performing mới là lúc làm việc hiệu quả nhất.", fix: "“norms emerge” → norming; “functional roles performed fluidly” → performing."}
+  - {t: "Problem-solving team KHÔNG có quyền tự quản; self-managed team mới nhận trách nhiệm giám sát.", fix: "Tìm chữ “supervisory responsibilities”."}
+  - {t: "Tăng cohesiveness bằng cách làm nhóm NHỎ hơn và thưởng cho NHÓM – không phải thưởng cá nhân.", fix: "“reward individuals” là đáp án sai."}
+  - {t: "Status là do NGƯỜI KHÁC trao (socially defined), không phải chức danh tự nhận.", fix: "Có chữ “given by others”."}
+  - {t: "Diversity không chỉ có hại: lúc đầu xung đột, về sau có thể sáng tạo hơn.", fix: "Chọn đáp án nêu cả hai mặt."}
+  - {t: "Adjourning là giai đoạn thứ 5 (giải tán), không phải “restarting”.", fix: "5 giai đoạn, kết thúc bằng adjourning."}
+check:
+  - "Role perception/expectations và psychological/economic contract chỉ được nêu tên trên slide (trang 9–10)."
+  - "Cách ngăn social loafing và cách giảm groupthink: slide chỉ đặt câu hỏi."

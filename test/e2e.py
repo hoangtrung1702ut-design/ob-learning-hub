@@ -257,7 +257,7 @@ def t2_refresh(b):
 def t3_switch(b):
     print('Nhóm 3 – Đổi chương khi đang làm dở: chỉ hỏi khi cần')
     ctx, page = new_page(b)
-    start_chapter(page, 1, count=5)
+    start_chapter(page, 3, count=5)
     start_chapter(page, 2, count=5)
     check('Chưa làm câu nào: chuyển chương không hỏi', page.locator('.dlg').count() == 0 and page.locator('.qtext').count() == 1 and S(page)['resume']['ids'][0].startswith('C2-'))
     ids = S(page)['resume']['ids']
@@ -283,7 +283,7 @@ def t3_switch(b):
     ctx.close()
     ctx, page = new_page(b)
     ready(page, '#mock'); page.click('#mkf button.btn.pri'); page.wait_for_selector('.qtext'); page.click('button.op >> nth=0')
-    start_chapter(page, 1, count=5)
+    start_chapter(page, 3, count=5)
     check('Bài thi chưa nộp đã chọn đáp án: luôn hỏi xác nhận', page.locator('.dlg').count() == 1 and 'Bài thi chưa nộp' in text(page, '.dlg'))
     check('Không có lỗi console', not page.errors, '; '.join(page.errors))
     ctx.close()
@@ -291,10 +291,10 @@ def t3_switch(b):
 
 def t4_mistakes(b):
     print('Nhóm 4 – Sổ tay câu sai; scenario hiện đầy đủ')
-    qid = 'C1-16'
+    qid = 'C3-31'
     q = QM[qid]
     ctx, page = new_page(b)
-    start_chapter(page, 1, mode='all', shuffle=False)
+    start_chapter(page, 3, mode='all', shuffle=False)
     ids = S(page)['resume']['ids']
     page.click(f'.pal button[data-go="{ids.index(qid)}"]')
     click_option(page, qid, False)
@@ -368,7 +368,7 @@ def t5_mock(b):
     res = text(page)
     c = st['mocks'][0]['c']
     check('Điểm và số câu đúng/sai/bỏ trống khớp nhau', f'{c}/40' in res and f'{round(c * 10 / 40, 1):g}/10' in res, res[:200])
-    check('Có phân tích theo từng chương (8 dòng)', page.locator('#bych tbody tr').count() == 8)
+    check(f'Có phân tích theo từng chương ({len(BANK["chapters"])} dòng)', page.locator('#bych tbody tr').count() == len(BANK['chapters']))
     check('Câu tự luận hiện đáp án mẫu, rubric và bài làm của sinh viên',
           page.locator('.essay-res').count() == 2 and page.locator('.essay-res .model').count() == 2 and 'Social loafing là khi cá nhân' in res)
     e1 = ids[40]
@@ -397,12 +397,12 @@ def t5_mock(b):
 
     ctx, page = new_page(b)
     ready(page, '#mock')
-    for v in ['1', '2', '3']:
+    for v in ['2', '3', '4']:
         page.uncheck(f'input[name=mch][value="{v}"]')
     page.click('#mkf button.btn.pri'); page.wait_for_selector('.qtext')
     ids = mock_ids(page)
-    check('Bỏ Chapter 1–3: vẫn đủ 40 + 2, không có câu từ chương bị bỏ',
-          sum(QM[i]['ty'] == 'mcq' for i in ids) == 40 and len(ids) == 42 and all(float(QM[i]['ch']) >= 4 for i in ids))
+    check('Bỏ Chapter 2–4: vẫn đủ 40 + 2, không có câu từ chương bị bỏ',
+          sum(QM[i]['ty'] == 'mcq' for i in ids) == 40 and len(ids) == 42 and all(float(QM[i]['ch']) >= 5 for i in ids))
     page.click('#submit2')
     check('Nộp sớm có hộp xác nhận ghi số câu chưa trả lời', '42' in text(page, '.dlg'))
     page.click('.dlg [data-yes]'); page.wait_for_selector('text=Kết quả:')
@@ -446,9 +446,9 @@ def t6_long_case(b):
 def t7_sync(b):
     print('Nhóm 7 – Đồng bộ trình duyệt ↔ máy chủ, không mất dữ liệu')
     mk = lambda t, c: dict(t=t, c=c, n=40, score=c / 4, dur=100, byCh={}, ids=[], es={})
-    local = state(q={'C1-01': rec(True, 1000), 'C1-02': rec(False, 5000, True)}, days={'2026-12-20': dict(n=2, c=1)},
-                  resume=session_of(['C1-01', 'C1-02', 'C1-03'], i=2, label='Máy này (mới hơn)'), rt=9000, mocks=[mk(100, 20)])
-    remote = state(q={'C2-01': rec(True, 2000), 'C1-02': rec(True, 1000)}, hist=[dict(t=50, label='x', mode='practice', n=1, c=1, dur=3)],
+    local = state(q={'C3-01': rec(True, 1000), 'C3-02': rec(False, 5000, True)}, days={'2026-12-20': dict(n=2, c=1)},
+                  resume=session_of(['C3-01', 'C3-02', 'C3-03'], i=2, label='Máy này (mới hơn)'), rt=9000, mocks=[mk(100, 20)])
+    remote = state(q={'C2-01': rec(True, 2000), 'C3-02': rec(True, 1000)}, hist=[dict(t=50, label='x', mode='practice', n=1, c=1, dur=3)],
                    resume=session_of(['C2-01', 'C2-02'], i=1, label='Máy chủ (cũ hơn)'), rt=4000, mocks=[mk(200, 30)])
     ctx, page = new_page(b, 'sb', local=local, remote=remote)
     ready(page)
@@ -457,11 +457,11 @@ def t7_sync(b):
     d = row['data']
     check('Chỉ dùng bảng progress_ob', set(page.evaluate('window.__tables')) == {'progress_ob'} and row['user_id'] == 'u1', page.evaluate('window.__tables'))
     check('Gộp đủ câu của cả hai phía; câu trùng lấy lần làm mới hơn',
-          set(d['q']) == {'C1-01', 'C1-02', 'C2-01'} and d['q']['C1-02']['t'] == 5000 and d['q']['C1-02']['wr'] is True)
+          set(d['q']) == {'C3-01', 'C3-02', 'C2-01'} and d['q']['C3-02']['t'] == 5000 and d['q']['C3-02']['wr'] is True)
     check('Lịch sử, ngày học, đề thi thử của cả hai phía đều còn', len(d['hist']) == 1 and '2026-12-20' in d['days'] and [m['t'] for m in d['mocks']] == [100, 200])
     check('Chọn phiên đang làm có thời điểm cập nhật mới hơn (máy này)', d['resume']['label'] == 'Máy này (mới hơn)' and 'Máy này' in text(page, '#resume'))
-    page.click('#resume'); page.wait_for_selector('.qtext'); answer(page, 'C1-03', True)
-    page.wait_for_function("(window.__saved.at(-1).data.q['C1-03']||{}).n===1", timeout=5000)
+    page.click('#resume'); page.wait_for_selector('.qtext'); answer(page, 'C3-03', True)
+    page.wait_for_function("(window.__saved.at(-1).data.q['C3-03']||{}).n===1", timeout=5000)
     check('Câu vừa làm được đẩy lên máy chủ', True)
     ready(page, '#stats')
     check('Sau khi tải lại, số liệu vẫn đủ 4 câu', f'4/{TOTAL}' in text(page))
@@ -504,7 +504,7 @@ def t7_sync(b):
     ctx, page = new_page(b)
     ready(page)
     page.evaluate("localStorage.setItem('pldc.v1','KHONG-DUNG-CHAM')")
-    start_chapter(page, 1, count=2); answer(page, S(page)['resume']['ids'][0], True)
+    start_chapter(page, 3, count=2); answer(page, S(page)['resume']['ids'][0], True)
     check('Chỉ ghi khóa ob.v1, không đụng khóa của web khác', page.evaluate("localStorage.getItem('pldc.v1')") == 'KHONG-DUNG-CHAM'
           and sorted(page.evaluate('Object.keys(localStorage)')) == ['ob.v1', 'pldc.v1'])
     ctx.close()
@@ -584,6 +584,68 @@ def t8_full(b):
     ctx.close()
 
 
+
+def t9_theory(b):
+    print('Nhóm 9 – Theory Review: đủ chương 2–7, đánh dấu đã học, chuyển thẳng sang quiz; bỏ Chapter 1')
+    chs = [c['n'] for c in BANK['chapters']]
+    check('Ngân hàng trên web không còn Chapter 0–1 (chương: %s)' % chs,
+          1 not in chs and 0 not in chs and not any(q['ch'] in (0, 1) for q in Q))
+    check('Mỗi chương trên web đều có tài liệu lý thuyết', set(BANK['theory']) == {str(c) for c in chs}, sorted(BANK['theory']))
+    ctx, page = new_page(b)
+    ready(page, '#chapters')
+    check('Trang Quiz theo chương không còn Chapter 1', 'Chapter 1.' not in text(page) and 'Introduction to OB' not in text(page))
+    ready(page, '#mock')
+    check('Thi thử không có ô chọn Chapter 1', page.locator('input[name=mch][value="1"]').count() == 0 and page.locator('input[name=mch]').count() == len(chs))
+    ready(page, '#theory')
+    check('Danh sách Theory Review có %d chương' % len(chs), page.locator('.feat').count() == len(chs))
+    ok_all, info = True, []
+    for c in chs:
+        key = str(c)
+        t = BANK['theory'][key]
+        ready(page, '#theory-' + key)
+        n_cards = page.locator('.tc').count()
+        n_exp = sum(len(s.get('cards', [])) for s in t['sections'])
+        n_sc = page.locator('.sc').count()
+        good = (n_cards == n_exp and n_sc == len(t['scenarios']) and page.locator('.mem li').count() == len(t['memorize'])
+                and page.locator('.traps li').count() == len(t['traps']) and page.locator('.mm-n').count() == len(t['map']['branches'])
+                and page.locator('table.cmp').count() >= len(t['compare']))
+        ok_all &= good
+        info.append(f'{key}:{n_cards}/{n_exp} thẻ,{n_sc} tình huống')
+    check('Mỗi chương hiển thị đủ thẻ, bảng so sánh, tình huống, must-memorize, bẫy', ok_all, '; '.join(info))
+    ready(page, '#theory-4')
+    total = page.locator('input[data-th]').count()
+    page.locator('input[data-th="4|ov"]').check()
+    page.locator('input[data-th="4|s0"]').check()
+    check('Đánh dấu đã học cập nhật thanh tiến độ', text(page, '#thp') == f'2/{total}', text(page, '#thp'))
+    page.reload(); page.wait_for_selector('.tb')
+    check('Tải lại trang vẫn giữ phần đã học', page.locator('input[data-th="4|s0"]').is_checked() and text(page, '#thp') == f'2/{total}')
+    check('Dữ liệu đã học lưu trong ob.v1', bool(S(page).get('th', {}).get('4', {}).get('s0', {}).get('v')))
+    page.locator('input[data-th="4|s0"]').uncheck()
+    check('Bỏ đánh dấu cũng được lưu', text(page, '#thp') == f'1/{total}')
+    page.click('.thend [data-thquiz]'); page.wait_for_selector('.qtext')
+    r = S(page)['resume']
+    check('Nút cuối chương mở ngay quiz Chapter 4 (20 câu, đúng chương)',
+          len(r['ids']) == 20 and all(QM[i]['ch'] == 4 for i in r['ids']) and r['back'] == '#theory-4', r['label'])
+    ready(page, '#theory')
+    check('Danh sách chương hiện tiến độ lý thuyết của Chapter 4', '1/%d' % total in text(page))
+    ready(page, '#theory-6.1')
+    page.click('.toc [data-jump="tb-trap"]'); page.wait_for_timeout(600)
+    check('Mục lục nhảy tới phần G', page.evaluate("document.getElementById('tb-trap').getBoundingClientRect().top < innerHeight"))
+    check('Không có lỗi console', not page.errors, '; '.join(page.errors))
+    ctx.close()
+    ctx, page = new_page(b, viewport=(390, 844))
+    over = []
+    for c in chs:
+        ready(page, '#theory-' + str(c))
+        if page.evaluate('document.documentElement.scrollWidth > innerWidth'):
+            over.append(str(c))
+    check('Điện thoại 390px: không trang lý thuyết nào tràn ngang', not over, ','.join(over))
+    ready(page, '#theory-5')
+    page.click('.thh [data-thquiz]'); page.wait_for_selector('.qtext')
+    check('Điện thoại: nút “Làm quiz chương này” hoạt động', all(QM[i]['ch'] == 5 for i in S(page)['resume']['ids']))
+    check('Không có lỗi console (điện thoại)', not page.errors, '; '.join(page.errors))
+    ctx.close()
+
 def main():
     srv = serve()
     only = os.environ.get('ONLY')
@@ -592,7 +654,7 @@ def main():
         if os.environ.get('CHROME'):
             kw['executable_path'] = os.environ['CHROME']
         browser = p.chromium.launch(**kw)
-        for n, fn in enumerate((t1_resume_essay, t2_refresh, t3_switch, t4_mistakes, t5_mock, t6_long_case, t7_sync, t8_full), 1):
+        for n, fn in enumerate((t1_resume_essay, t2_refresh, t3_switch, t4_mistakes, t5_mock, t6_long_case, t7_sync, t8_full, t9_theory), 1):
             if only and str(n) not in only.split(','):
                 continue
             try:

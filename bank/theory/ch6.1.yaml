@@ -1,0 +1,248 @@
+n: 6.1
+title: "Group and Team Leadership"
+minutes: 25
+topics: [Leadership & manager vs leader, Trait theories, "Behavioral theories (Ohio State, Michigan, Managerial grid)", "Contingency: Fiedler, Hersey–Blanchard, Path–goal", "Contemporary: LMX, charismatic, transactional vs transformational, authentic, servant", Trust, Power of a leader, Followership & 5 styles]
+map:
+  center: "Lãnh đạo hiệu quả đến từ đâu?"
+  branches:
+    - name: "WHO the leader is"
+      items: ["Trait theories: 7 traits; Big Five → extraversion", "→ predict leadership (emergence)"]
+    - name: "WHAT the leader does"
+      items: ["Behavioral theories: Ohio State (initiating structure / consideration)", "Michigan (employee- / production-oriented)", "Managerial grid (concern for people × production)", "→ leaders can be trained"]
+    - name: "WHEN / situation"
+      items: ["Fiedler: LMR, task structure, position power", "Hersey–Blanchard: Telling, Selling, Participating, Delegating × R1–R4", "Path–goal: directive, supportive, participative, achievement-oriented"]
+    - name: "CONTEMPORARY & relations"
+      items: ["LMX in-group / out-group", "Charismatic (4 characteristics)", "Transactional vs transformational (4 I's)", "Authentic, servant", "Trust & its outcomes", "Followership: alienated, yes-people, sheep, star, pragmatics"]
+links:
+  - "Trait → Behavioral → Contingency là tiến trình lịch sử: từ “sinh ra là lãnh đạo” → “học được hành vi” → “tùy tình huống”."
+  - "Ohio State, Michigan và Managerial grid đều chia 2 chiều: NHIỆM VỤ vs CON NGƯỜI."
+  - "Contingency theories = leader × followers × situation; Hersey–Blanchard tập trung vào FOLLOWERS (readiness)."
+  - "Followership và trust cho thấy lãnh đạo được tạo nên bởi cả leader lẫn follower."
+sections:
+  - title: "Leadership basics"
+    pr: high
+    cards:
+      - term: Leadership
+        def: "The ability to influence a group toward the achievement of a vision or set of goals. A leader is someone who has followers (Peter Drucker, 1974)."
+        src: slide
+        vi: "Cốt lõi là ẢNH HƯỞNG để đạt tầm nhìn/mục tiêu; ai cũng có thể là leader, bất cứ lúc nào."
+        ex: "Một thành viên không có chức danh vẫn dẫn dắt nhóm hoàn thành BTL."
+        kw: [ability to influence, vision or set of goals, has followers]
+      - term: Manager vs Leader
+        def: "Both are necessary for organizational success. Management and leadership are different modes, but managers and leaders can be the same people (Phil Dourado)."
+        src: slide
+        vi: "Hình slide: Manager – dựa vào quyền hạn, ra lệnh (“Go”), nói “I”, dùng người, đổ lỗi, biết cách làm. Leader – huấn luyện, tạo nhiệt huyết, nói “We”, sửa lỗi, chỉ cách làm, phát triển người, ghi công người khác, “Let's go”."
+        ex: "Một trưởng phòng vừa lập kế hoạch ngân sách (manager) vừa truyền cảm hứng cho đội (leader)."
+        kw: [both are necessary, different modes, can be the same people]
+  - title: "Trait & behavioral theories"
+    pr: high
+    cards:
+      - term: Trait theories of leadership
+        def: "Theories that consider personal qualities and characteristics that differentiate leaders from non-leaders."
+        src: slide
+        vi: "“They were born”. 7 traits: drive, desire to lead, honesty & integrity, self-confidence, intelligence, job-relevant knowledge, extraversion. Hạn chế: bỏ qua tương tác leader–member và yếu tố tình huống. Big Five: EXTRAVERSION dự đoán lãnh đạo tốt nhất, nhưng liên quan đến việc NỔI LÊN làm lãnh đạo hơn là hiệu quả. → Trait giúp DỰ ĐOÁN leadership."
+        ex: "Người tự tin, hướng ngoại thường được bầu làm trưởng nhóm."
+        kw: [personal qualities, differentiate leaders from non-leaders, extraversion, emerge, predict]
+      - term: Behavioral theories
+        def: "Theories proposing that specific behaviors differentiate leaders from non-leaders."
+        src: slide
+        vi: "Nếu lãnh đạo là HÀNH VI → có thể ĐÀO TẠO người thành leader."
+        ex: "Công ty mở khóa đào tạo kỹ năng giao việc và động viên cho trưởng nhóm."
+        kw: [specific behaviors, can train people to be leaders]
+    diagram:
+      type: table
+      title: "Behavioral studies – cùng 2 chiều Task vs People"
+      head: [Study, Task dimension, People dimension]
+      rows:
+        - [Ohio State University, Initiating structure (task oriented), Consideration (people oriented)]
+        - [University of Michigan, Production-oriented, Employee-oriented]
+        - [Blake & Mouton – Managerial grid, Concern for production (task), Concern for people]
+  - title: "Contingency theories"
+    pr: high
+    cards:
+      - term: The Fiedler model
+        def: "Effective leadership depends on matching leader style (task- or relationship-oriented) to situation favorableness, defined by leader–member relations, task structure and position power."
+        src: slide
+        vi: "Leader–member relations: mức tin tưởng, tôn trọng của nhân viên với leader (good/poor). Task structure: mức công việc được chuẩn hóa, cấu trúc (high/low). Position power: quyền với tuyển, sa thải, kỷ luật, thăng chức, tăng lương (strong/weak). Đồ thị slide: task-oriented hiệu quả ở tình huống RẤT THUẬN LỢI (I–III) và RẤT BẤT LỢI (VII–VIII); relationship-oriented hiệu quả ở tình huống TRUNG BÌNH (IV–VI)."
+        ex: "Quan hệ tốt, việc rõ ràng, quyền mạnh (Category I) → leader định hướng nhiệm vụ hiệu quả hơn."
+        kw: [leader–member relations, task structure, position power, situation favorableness]
+      - term: "Hersey & Blanchard's Situational Leadership Theory"
+        def: "A contingency theory that focuses on followers' readiness. Styles: Telling (high task–low relationship), Selling (high task–high relationship), Participating (low task–high relationship), Delegating (low task–low relationship)."
+        src: slide
+        vi: "R1: không có khả năng + không sẵn lòng → Telling. R2: không có khả năng nhưng sẵn lòng → Selling. R3: có khả năng nhưng không sẵn lòng → Participating. R4: có khả năng và sẵn lòng → Delegating."
+        ex: "Nhân viên giỏi nhưng chán việc (R3) → leader cùng bàn bạc, cùng ra quyết định (Participating)."
+        kw: [followers' readiness, able / willing, telling, selling, participating, delegating]
+      - term: Path–goal model
+        def: "Leader behaviors: Directive, Supportive, Participative, Achievement-oriented; effectiveness depends on environmental contingency factors (task structure, formal authority system, work group) and subordinate contingency factors (locus of control, experience, perceived ability)."
+        src: slide
+        vi: "Leader “dọn đường” để nhân viên đạt mục tiêu. Directive: chỉ rõ kỳ vọng, lịch, cách làm → khi việc MƠ HỒ, nhân viên THIẾU kinh nghiệm. Supportive: quan tâm, thân thiện → việc căng thẳng, lặp lại, khó chịu. Participative: tham khảo ý kiến → nhân viên có kinh nghiệm, muốn tham gia. Achievement-oriented: đặt mục tiêu thách thức → nhân viên giỏi, thích thử thách."
+        ex: "Nhân viên kho làm việc lặp lại mệt mỏi → leader supportive."
+        kw: [directive, supportive, participative, achievement-oriented, ambiguous tasks, stressful/repetitive]
+    diagram:
+      type: table
+      title: "Hersey–Blanchard: readiness → style"
+      head: [Readiness, "Able?", "Willing?", Style, Task / Relationship]
+      rows:
+        - [R1, Không, Không, Telling, High task – Low relationship]
+        - [R2, Không, Có, Selling, High task – High relationship]
+        - [R3, Có, Không, Participating, Low task – High relationship]
+        - [R4, Có, Có, Delegating, Low task – Low relationship]
+  - title: "Contemporary theories"
+    pr: high
+    cards:
+      - term: Leader–Member Exchange (LMX) theory
+        def: "Leaders form a special relationship with a small group of followers (the in-group), who are trusted and get more time and attention; all other followers are in the out-group, get less attention and have formal relationships with the leader."
+        src: slide
+        vi: "Leader ĐỐI XỬ KHÁC NHAU với từng nhóm follower: in-group (nhiều “exchanges”) vs out-group (ít)."
+        ex: "Sếp luôn giao việc hay và trò chuyện với 3 nhân viên thân tín."
+        kw: [in-group, out-group, more exchanges, differentiate among followers]
+      - term: Charismatic leadership
+        def: "Followers make attributions of heroic or extraordinary leadership abilities when they observe certain behaviors. Traits and personality are related to charisma; people can be trained to exhibit charismatic behaviors."
+        src: slide
+        vi: "4 đặc điểm: (1) Vision and articulation – tầm nhìn và diễn đạt được tầm nhìn; (2) Personal risk – dám chấp nhận rủi ro cá nhân; (3) Sensitivity to follower needs; (4) Unconventional behavior – hành vi khác thường."
+        ex: "Nhà sáng lập truyền cảm hứng bằng tầm nhìn lớn và tự bỏ tiền túi vào dự án."
+        kw: [heroic / extraordinary abilities, vision and articulation, personal risk, unconventional]
+      - term: Transactional leaders
+        def: "Leaders who guide or motivate their followers in the direction of established goals by clarifying role and task requirements (motivation with reward or punishment)."
+        src: slide
+        vi: "“Trao đổi”: hoàn thành → thưởng; không → phạt."
+        ex: "Đạt KPI tháng thì được thưởng 2 triệu."
+        kw: [established goals, clarifying role and task requirements, reward or punishment]
+      - term: Transformational leaders
+        def: "Leaders who inspire followers to transcend their own self-interests and who are capable of having a profound and extraordinary effect on followers."
+        src: slide
+        vi: "4 I: Inspirational motivation – mang lại ý nghĩa & thử thách; Intellectual stimulation – khuyến khích đổi mới, sáng tạo; Idealized influence – giành được tin tưởng, tôn trọng; Individualized consideration – làm mentor cho từng người."
+        ex: "Leader kèm cặp riêng từng thành viên theo mục tiêu phát triển → individualized consideration."
+        kw: [transcend self-interests, inspirational motivation, intellectual stimulation, idealized influence, individualized consideration]
+      - term: "Authentic leadership & Servant leadership"
+        def: "Authentic: leaders who know who they are, what they believe in and value, and act on those values openly and candidly; followers consider them ethical. Servant: going beyond the leader's own self-interest and focusing on opportunities to help followers grow and develop."
+        src: slide
+        vi: "Authentic = SỐNG THẬT với giá trị, minh bạch, đạo đức. Servant = PHỤC VỤ, giúp follower phát triển."
+        ex: "Trưởng nhóm nhường cơ hội thuyết trình cho thành viên mới để họ trưởng thành → servant."
+        kw: [know who they are, openly and candidly, ethical = authentic, help followers grow = servant]
+  - title: "Trust, power & followership"
+    pr: med
+    cards:
+      - term: Trust
+        def: "A positive expectation that another person will not act opportunistically."
+        src: slide
+        vi: "Follower tin rằng quyền lợi của mình không bị lạm dụng. Outcomes: khuyến khích chấp nhận rủi ro, chia sẻ thông tin, nhóm hiệu quả hơn, tăng năng suất."
+        ex: "Nhân viên dám báo lỗi sớm vì tin sếp không trù dập."
+        kw: [positive expectation, not act opportunistically, risk taking, information sharing, productivity]
+      - term: "Power of a leader (5 bases)"
+        def: "Slide quotes Aristotle (win minds with logic, hearts with emotion, respect by knowledge) and lists French & Raven's five power bases: legitimate, reward, coercive, expert, referent."
+        src: std
+        vi: "Legitimate = quyền từ chức vụ; Reward = quyền ban thưởng; Coercive = quyền trừng phạt; Expert = chuyên môn; Referent = được ngưỡng mộ, yêu mến."
+        ex: "Mọi người nghe theo chị kế toán trưởng vì chị giỏi thuế nhất → expert power."
+        kw: [legitimate, reward, coercive, expert, referent]
+        flag: "Slide liệt kê 5 nguồn quyền lực nhưng không giải nghĩa từng loại; giải nghĩa theo lý thuyết chuẩn."
+      - term: Followership
+        def: "Leadership is created by leaders and followers together (Eagly, 2005); 80% of organizational success comes from followers (Kelly, 1992)."
+        src: slide
+        vi: "Một người có thể là leader ở hệ thống này và follower ở hệ thống khác. Follower hiệu quả cần can đảm: nhận trách nhiệm, phục vụ, phản biện, tham gia, hành động có đạo đức (thậm chí rời đi), lắng nghe."
+        ex: "Thành viên dám góp ý sai sót trong kế hoạch của trưởng nhóm → courage to challenge."
+        kw: [leaders and followers together, 80% followers, courage to challenge]
+    diagram:
+      type: table
+      title: "5 styles of followership (Kelley)"
+      head: [Style, Active/Passive, Critical thinking, Hệ quả]
+      rows:
+        - [Alienated, Passive, Independent – critical, Không góp phần giải quyết vấn đề]
+        - [Yes-people, Active, Dependent – uncritical, Né xung đột]
+        - [The Sheep, Passive, Uncritical – để leader nghĩ, Ít chịu trách nhiệm]
+        - [Star followers, Active, Critical; risk taker; change agent, Tạo tác động tích cực]
+        - [Pragmatics, Linh hoạt, Có cả 4 kiểu, Dùng kiểu nào có lợi nhất]
+compare:
+  - title: "Trait vs Behavioral vs Contingency theories"
+    head: [Tiêu chí, Trait, Behavioral, Contingency]
+    rows:
+      - [Câu hỏi, "Leader LÀ ai?", "Leader LÀM gì?", "Khi NÀO phong cách nào hiệu quả?"]
+      - [Hàm ý, Dự đoán / tuyển chọn leader, Có thể đào tạo leader, Phong cách phải khớp tình huống]
+      - [Ví dụ, "7 traits, Big Five", "Ohio State, Michigan, Managerial grid", "Fiedler, Hersey–Blanchard, Path–goal"]
+    key: "“born” / personal qualities → trait; “can be trained” → behavioral; “depends on situation/followers” → contingency."
+  - title: "Fiedler vs Hersey–Blanchard vs Path–goal"
+    head: [Tiêu chí, Fiedler, Hersey–Blanchard, Path–goal]
+    rows:
+      - [Biến tình huống, "Leader–member relations, task structure, position power", Followers' readiness (R1–R4), "Environment (task structure, authority, work group) + subordinate (locus of control, experience, ability)"]
+      - [Phong cách, Task- vs relationship-oriented, "Telling, selling, participating, delegating", "Directive, supportive, participative, achievement-oriented"]
+      - ["Leader đổi style?", "Không – đổi leader / đổi tình huống", Có, Có]
+    key: "Có “readiness / able & willing” → Hersey–Blanchard. Có “position power” → Fiedler."
+  - title: "Transactional vs Transformational vs Charismatic"
+    head: [Tiêu chí, Transactional, Transformational, Charismatic]
+    rows:
+      - [Cơ chế, "Làm rõ vai trò, thưởng/phạt", "Truyền cảm hứng vượt lợi ích cá nhân", Follower gán cho leader năng lực phi thường]
+      - [Từ khóa, "established goals, reward/punishment", "4 I's, transcend self-interests", "vision, personal risk, unconventional"]
+    key: "Có “reward or punishment” → transactional; có “mentor / intellectual stimulation” → transformational."
+  - title: "Authentic vs Servant leadership"
+    head: [Tiêu chí, Authentic, Servant]
+    rows:
+      - [Trọng tâm, Sống đúng giá trị bản thân, Giúp follower phát triển]
+      - [Từ khóa, "know who they are, openly, ethical", "beyond self-interest, help followers grow"]
+    key: "“ethical, act on values candidly” → authentic."
+  - title: "Path–goal: chọn phong cách"
+    head: [Style, Dùng khi]
+    rows:
+      - [Directive, "Việc mơ hồ, nhân viên thiếu kinh nghiệm"]
+      - [Supportive, "Việc căng thẳng, lặp lại, khó chịu"]
+      - [Participative, "Nhân viên có kinh nghiệm, muốn tham gia quyết định"]
+      - [Achievement-oriented, "Nhân viên có năng lực, thích mục tiêu thách thức"]
+    key: "Đọc điều kiện của NHIỆM VỤ và NHÂN VIÊN rồi tra bảng."
+scenarios:
+  - s: "New interns are unable and unwilling to take responsibility; the leader tells them exactly what, how and when to do tasks."
+    th: "Hersey–Blanchard: R1 → Telling"
+    kw: "unable + unwilling; defines roles"
+    why: "Follower readiness thấp nhất."
+    not: "Path–goal directive cũng chỉ dẫn cụ thể nhưng đề nói về readiness → Hersey–Blanchard."
+  - s: "A leader inspires the team to put the company's mission above personal interests and mentors each member."
+    th: Transformational leadership
+    kw: "transcend self-interests, mentor"
+    why: "Inspirational motivation + individualized consideration."
+    not: "Transactional dùng thưởng/phạt; servant tập trung phục vụ phát triển follower nhưng đề nhấn vào truyền cảm hứng."
+  - s: "The manager spends more time with a few trusted employees and gives them the most interesting tasks."
+    th: Leader–member exchange (in-group)
+    kw: "special relationship, more attention"
+    why: "Phân biệt in-group/out-group."
+    not: "Không phải favoritism theo Chapter 2 (similar-to-me) vì đề nói về quan hệ leader–follower."
+  - s: "Workers on an assembly line feel bored and stressed; the supervisor shows concern and is friendly."
+    th: "Path–goal: supportive leader"
+    kw: "stressful, repetitive tasks"
+    why: "Supportive phù hợp việc căng thẳng, lặp lại."
+    not: "Participative cần nhân viên muốn tham gia quyết định."
+  - s: "Studies found leaders differ in initiating structure and consideration."
+    th: Ohio State studies (behavioral)
+    kw: "initiating structure, consideration"
+    why: "Hai chiều của Ohio State."
+    not: "Michigan dùng employee-/production-oriented; Fiedler dùng task structure (khác initiating structure)."
+  - s: "An employee carries out every order enthusiastically but never questions anything."
+    th: Yes-people (followership)
+    kw: "active, dependent, uncritical"
+    why: "Chủ động nhưng không phản biện."
+    not: "Sheep thì thụ động; star follower thì phản biện."
+  - s: "A leader is trusted, the task is highly structured, and she has strong power to reward and punish."
+    th: "Fiedler – highly favorable situation (Category I) → task-oriented style"
+    kw: "good relations, high structure, strong position power"
+    why: "Tình huống rất thuận lợi."
+    not: "Relationship-oriented hiệu quả ở tình huống trung bình."
+memorize:
+  - "Leadership = ability to influence a group toward a vision or set of goals. Leader = someone who has followers."
+  - "Manager vs leader: different modes, both necessary, can be the same people."
+  - "Trait: personal qualities; 7 traits (drive, desire to lead, honesty & integrity, self-confidence, intelligence, job-relevant knowledge, extraversion); extraversion predicts emergence."
+  - "Behavioral: can train leaders. Ohio State (initiating structure / consideration), Michigan (employee- / production-oriented), Managerial grid (people × production)."
+  - "Fiedler: leader–member relations, task structure, position power."
+  - "Hersey–Blanchard: R1 Telling, R2 Selling, R3 Participating, R4 Delegating."
+  - "Path–goal: directive, supportive, participative, achievement-oriented."
+  - "LMX: in-group vs out-group. Charismatic: vision & articulation, personal risk, sensitivity to follower needs, unconventional behavior."
+  - "Transactional = clarify roles, reward/punishment. Transformational 4 I's: inspirational motivation, intellectual stimulation, idealized influence, individualized consideration."
+  - "Authentic = know & act on own values, ethical. Servant = help followers grow."
+  - "Trust = positive expectation another will not act opportunistically."
+  - "Followership styles: alienated, yes-people, sheep, star followers, pragmatics."
+traps:
+  - {t: "Task structure (Fiedler) ≠ initiating structure (Ohio State).", fix: "Task structure là đặc điểm CÔNG VIỆC; initiating structure là HÀNH VI leader."}
+  - {t: "Selling = high task – HIGH relationship (R2); Participating = LOW task – high relationship (R3).", fix: "R2 cần cả chỉ dẫn và động viên."}
+  - {t: "Extraversion liên quan tới việc NỔI LÊN làm leader hơn là HIỆU QUẢ lãnh đạo.", fix: "Đáp án “extraversion guarantees effectiveness” là sai."}
+  - {t: "Charisma có thể được đào tạo (theo slide), không chỉ bẩm sinh.", fix: "“People can be trained to exhibit charismatic behaviors.”"}
+  - {t: "Transactional không xấu – nó làm rõ vai trò và mục tiêu đã định.", fix: "Đọc định nghĩa: “clarifying role and task requirements”."}
+  - {t: "Alienated follower vẫn có tư duy phản biện độc lập nhưng THỤ ĐỘNG.", fix: "Sheep = thụ động + không phản biện."}
+check:
+  - "5 nguồn quyền lực (legitimate, reward, coercive, expert, referent) không được giải nghĩa trên slide."
+  - "Giáo trình mở Saylor đặt tên 4 phong cách situational leadership là directing/coaching/supporting/delegating và ghép mức sẵn sàng khác slide. Tài liệu này theo slide và đáp án giảng viên (Telling–Selling–Participating–Delegating)."

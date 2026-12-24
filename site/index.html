@@ -24,6 +24,93 @@ a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--sky2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.feat4{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.thh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.thh>div:first-child{flex:1;min-width:min(100%,320px)}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px;background:var(--bg);padding:8px 0}
+@media(min-width:1400px){.toc{position:sticky;top:60px;z-index:5}}
+.toc .chip{border:0;cursor:pointer;font-size:13px;min-height:32px}
+.lnk{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
+h2.blk{display:flex;gap:10px;align-items:center;margin:30px 0 10px;font-size:20px;scroll-margin-top:120px}
+.tb{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc,var(--navy));border-radius:16px;box-shadow:var(--shadow);margin:14px 0;scroll-margin-top:120px}
+.tb>summary{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:14px 18px;cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+.tb>summary::-webkit-details-marker{display:none}
+.tb>summary::after{content:'▾';margin-left:auto;color:var(--mute);transition:transform .2s}
+.tb:not([open])>summary::after{transform:rotate(-90deg)}
+.tb .ico{font-size:20px}.tb .tt{flex:1 1 220px}
+.tbb{padding:0 18px 16px}
+.tbf{border-top:1px dashed var(--line);margin-top:14px;padding-top:10px}
+.learn{display:inline-flex;gap:8px;align-items:center;cursor:pointer;font-weight:600;font-size:14px;color:var(--ok);min-height:36px}
+.learn input{width:20px;height:20px;accent-color:var(--ok)}
+.chip.sm{font-size:12px;padding:2px 8px}
+.ovw{--acc:#6d4bd8}.core{--acc:var(--navy)}.cmpb{--acc:#a1458f}.dgb{--acc:#0f8a8a}.scb{--acc:#11865a}.memb{--acc:#c47a00}.trb{--acc:#c62f2f}
+.pr{font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:6px}
+.pr-h{background:var(--badbg);color:var(--bad)}.pr-m{background:var(--warnbg);color:var(--warn)}.pr-l{background:var(--sky);color:var(--mute)}
+.mm{display:grid;gap:14px}
+.mm-c{justify-self:center;text-align:center;background:var(--navy);color:#fff;border-radius:999px;padding:12px 22px;font-weight:700;max-width:760px;position:relative}
+.mm-b{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));position:relative;padding-top:14px;border-top:2px solid var(--line)}
+.mm-n{border-radius:14px;padding:12px 14px;background:var(--bgc);border-top:4px solid var(--bc);position:relative}
+.mm-n::before{content:'';position:absolute;top:-20px;left:50%;height:16px;border-left:2px solid var(--line)}
+.mm-n b{display:block;color:var(--bc);margin-bottom:4px}
+.mm-n ul{margin:0;padding-left:18px;font-size:14px;line-height:1.5}
+.c0{--bc:light-dark(#1d4ed8,#7aa7ff);--bgc:light-dark(#eef3ff,#16223d)}.c1{--bc:light-dark(#0f8a6a,#4fd1a5);--bgc:light-dark(#e8f7f1,#10291f)}.c2{--bc:light-dark(#b45309,#ffb35c);--bgc:light-dark(#fff4e5,#2e2010)}.c3{--bc:light-dark(#9d2f8a,#e88bd6);--bgc:light-dark(#fbeefa,#2b1428)}
+.links{margin:6px 0 0;padding-left:20px;line-height:1.6}
+.dg-t{font-size:15px;margin:18px 0 8px;color:light-dark(#0f2a5f,#9cc3f5)}
+.kws{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.kw{display:inline-block;background:light-dark(#fff3c4,#3b3210);color:light-dark(#6b4e00,#ffe08a);border-radius:6px;padding:2px 8px;font-size:13px;font-weight:600}
+.kl{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin-right:2px}
+.tcs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.tc{border:1px solid var(--line);border-radius:14px;padding:14px;background:light-dark(#fbfcff,#101a2b)}
+.tc h4{margin:0;font-size:16px;color:light-dark(#0f2a5f,#cfe0fb)}
+.tc p{margin:8px 0;line-height:1.55;font-size:15px}
+.tc .def{font-style:italic;background:var(--sky);border-radius:10px;padding:8px 10px;color:light-dark(#0f2a5f,#dbe8fb)}
+.tc .ex{font-size:14px;color:var(--mute)}
+.src{font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.src.s{background:var(--okbg);color:var(--ok)}.src.x{background:var(--warnbg);color:var(--warn)}
+.flag{background:var(--warnbg);color:light-dark(#5c3a00,#ffe0a8);border-radius:10px;padding:8px 10px;font-size:14px!important}
+.dg{border:1px solid var(--line);border-radius:14px;padding:4px 14px 14px;margin:12px 0}
+.flow{display:flex;align-items:stretch;gap:6px}
+.flow .st{flex:1 1 0;min-width:0;border-radius:12px;padding:10px;background:light-dark(#e6f6f5,#0f2a2a);border:1px solid light-dark(#b5e3df,#1f4d4b);display:flex;flex-direction:column;gap:4px}
+.flow .st b{font-size:14px}.flow .st span{font-size:13px;color:var(--mute);line-height:1.45}
+.flow .ar{flex:none;align-self:center;color:#0f8a8a;font-weight:800}.flow .ar::before{content:'→'}
+@media(max-width:760px){.flow{flex-direction:column}.flow .ar::before{content:'↓'}}
+.mx{display:grid;grid-template-columns:auto repeat(var(--c),minmax(0,1fr));gap:6px}
+.mx-h{font-weight:700;font-size:13px;text-align:center;align-self:end;color:var(--mute)}
+.mx-r{align-self:center;writing-mode:vertical-rl;transform:rotate(180deg);text-align:center}
+.mx-c{border-radius:12px;padding:10px;background:light-dark(#f0f4fb,#18243b);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.mx-c span{font-size:13px;color:var(--mute)}
+.mx-mid{text-align:center;font-weight:600;margin:8px 0 0}
+.pyr{display:flex;flex-direction:column;align-items:center;gap:4px}
+.pyr div{width:var(--w);min-width:min(100%,220px);text-align:center;border-radius:8px;padding:8px;background:light-dark(#e0ecff,#1a2c4f);display:flex;flex-direction:column}
+.pyr span{font-size:13px;color:var(--mute)}
+.lay div{padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.lay .l0{background:light-dark(#d9f2ff,#123048);border-radius:12px 12px 0 0}.lay .l1{background:light-dark(#b9dcf5,#0f2741)}.lay .l2{background:light-dark(#8fb8e6,#0b1d33);border-radius:0 0 12px 12px}
+.lay span{font-size:13px}
+.bx{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.bx div{border-radius:12px;padding:10px;background:light-dark(#eef3ff,#16223d);display:flex;flex-direction:column;gap:4px}
+.bx span{font-size:13px;color:var(--mute)}
+.cmpw{margin-bottom:8px}
+table.cmp{min-width:520px}
+table.cmp th[scope=row]{color:var(--ink);font-size:14px;white-space:nowrap}
+table.cmp td{font-size:14px}
+table.cmp thead th{background:light-dark(#f6eef5,#2a1a29);color:light-dark(#7a2c6c,#e8b4dd)}
+.key{background:light-dark(#fbeefa,#2b1428);border-radius:10px;padding:8px 12px;margin:8px 0 0;font-size:14px}
+.scs{display:grid;gap:8px}
+.sc{border:1px solid var(--line);border-radius:12px}
+.sc>summary{display:flex;gap:10px;padding:10px 12px;cursor:pointer;list-style:none;line-height:1.5}
+.sc>summary::-webkit-details-marker{display:none}
+.scn{flex:none;width:26px;height:26px;border-radius:8px;background:var(--okbg);color:var(--ok);display:grid;place-items:center;font-weight:800;font-size:13px}
+.sca{padding:0 12px 10px 48px}.sca p{margin:6px 0;font-size:14px;line-height:1.5}
+.sca .not{color:var(--mute)}
+.qtab td,.qtab th{font-size:13px}
+.mem{columns:2 340px;column-gap:28px;margin:0;padding-left:22px}
+.mem li{break-inside:avoid;margin:0 0 8px;line-height:1.5;font-size:15px}
+.traps{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.traps li{border-radius:12px;padding:10px 12px;background:var(--badbg);display:flex;flex-direction:column;gap:4px}
+.traps b{color:light-dark(#8a1f1f,#ffb3b3);font-size:15px}.traps span{font-size:14px;color:light-dark(#11583c,#9be3c2)}
+.thend{border:2px solid var(--navy)}
+@media print{header.top,.toc,.tbf,.btn{display:none!important}.tb{break-inside:avoid-page}}
+.kws .chip{white-space:normal;text-align:left}.tb>summary .tt{min-width:0;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -38,15 +125,15 @@ nav.main a{color:#dbe6fb;text-decoration:none;padding:8px 12px;border-radius:10p
 nav.main a:hover{background:rgba(255,255,255,.1)}
 nav.main a[aria-current=page]{background:#fff;color:var(--navy2)}
 .who{font-size:13px;color:#cfe0fb;white-space:nowrap;text-decoration:none;border:1px solid rgba(255,255,255,.25);padding:6px 10px;border-radius:999px}
-.topin{max-width:1320px;gap:12px;padding-inline:20px}nav.main a{padding:8px 10px}
-@media(max-width:1239px){.topin{gap:8px}.who{margin-left:auto}nav.main{order:3;flex-basis:100%;flex-wrap:wrap}}
+.topin{max-width:1360px;gap:12px;padding-inline:20px}nav.main a{padding:8px 9px}
+@media(max-width:1399px){.topin{gap:8px}.who{margin-left:auto}nav.main{order:3;flex-basis:100%;flex-wrap:wrap}}
 @media(max-width:720px){nav.main{flex-wrap:nowrap}}
 </style>
 <header class="top">
  <div class="topin">
   <a class="brand" href="#home"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#fff"/><path d="M20 13l-8 14h16z" fill="none" stroke="#0f2a5f" stroke-width="2.4" stroke-linejoin="round"/><circle cx="20" cy="12" r="5" fill="#9cc3f5" stroke="#0f2a5f" stroke-width="2"/><circle cx="11" cy="28" r="5" fill="#9cc3f5" stroke="#0f2a5f" stroke-width="2"/><circle cx="29" cy="28" r="5" fill="#9cc3f5" stroke="#0f2a5f" stroke-width="2"/></svg>OB Learning Hub</a>
   <nav class="main" id="nav">
-   <a href="#home">Trang chủ</a><a href="#chapters">Ôn theo chương</a><a href="#mock">Thi thử</a><a href="#mistakes">Sổ tay câu sai</a><a href="#stats">Thống kê</a><a href="#search">Tìm câu hỏi</a><a href="#about">Kiểm kê</a>
+   <a href="#home">Trang chủ</a><a href="#theory">Lý thuyết</a><a href="#chapters">Quiz theo chương</a><a href="#mock">Thi thử</a><a href="#mistakes">Sổ tay câu sai</a><a href="#stats">Thống kê</a><a href="#search">Tìm câu hỏi</a><a href="#about">Kiểm kê</a>
   </nav>
   <a class="who" id="who" href="#account">Chế độ khách</a>
  </div>
@@ -178,7 +265,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 
 /* ---------- state & storage ---------- */
 const KEY='ob.v1';
-const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,rt:0,prefs:{hideExp:false,shuffle:true},mocks:[]});
+const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,rt:0,prefs:{hideExp:false,shuffle:true},mocks:[],th:{}});
 let S=blank();
 function loadLocal(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.v===1)return Object.assign(blank(),x)}catch(e){}return null}
 function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -190,6 +277,7 @@ function merge(a,b){ // giữ dữ liệu nhiều hơn / mới hơn cho từng c
   r.days=Object.assign({},a.days);for(const [k,v] of Object.entries(b.days||{})){const o=r.days[k];if(!o||v.n>o.n)r.days[k]=v}
   const mk=new Map();for(const m of [...(b.mocks||[]),...(a.mocks||[])]){const o=mk.get(m.t);mk.set(m.t,o?Object.assign({},m,{es:Object.assign({},o.es,m.es)}):m)}
   r.mocks=[...mk.values()].sort((x,y)=>x.t-y.t).slice(-30);r.prefs=Object.assign({},blank().prefs,a.prefs);
+  r.th={};for(const src of [a.th||{},b.th||{}])for(const [ch,m] of Object.entries(src)){const o=r.th[ch]=r.th[ch]||{};for(const [k,v] of Object.entries(m||{}))if(v&&(!o[k]||(v.t||0)>(o[k].t||0)))o[k]=v}
   const ra=a.rt||(a.resume&&(a.resume.upd||a.resume.start))||0,rb=b.rt||(b.resume&&(b.resume.upd||b.resume.start))||0;
   if(rb>=ra){r.resume=b.resume||null;r.rt=b.rt||rb}else{r.resume=a.resume||null;r.rt=a.rt||ra}
   r.resume=cleanSession(r.resume);
@@ -319,11 +407,12 @@ V.home=()=>{
   const H=S.hist.slice(-5).reverse();const ws=weakTopics(topicStats()).slice(0,4);
   const nL=D.questions.filter(q=>q.src==='lecturer').length;
   return `<section class="hero"><div><h1>OB Learning Hub</h1><p>Ôn thi Organizational Behavior (IM2017, HCMUT): câu hỏi bám slide bài giảng, giải thích bằng tiếng Việt, thi thử ${D.mock.mcq} trắc nghiệm + ${D.mock.essay} tự luận ngắn trong ${D.mock.time} phút.</p>
-  <div class="row">${r&&!r.submitted?`<button class="btn w" id="resume">Tiếp tục: ${esc(r.label)} (câu ${r.i+1}/${r.ids.length})</button>`:`<a class="btn w" href="#chapters">Bắt đầu ôn tập</a>`}<a class="btn o" href="#mock">Thi thử</a></div>
+  <div class="row">${r&&!r.submitted?`<button class="btn w" id="resume">Tiếp tục: ${esc(r.label)} (câu ${r.i+1}/${r.ids.length})</button>`:`<a class="btn w" href="#chapters">Bắt đầu ôn tập</a>`}<a class="btn o" href="#theory">Học lý thuyết</a><a class="btn o" href="#mock">Thi thử</a></div>
   <div class="hstat"><div><b>${T}</b><span>câu hỏi</span></div><div><b>${D.chapters.length}</b><span>chương/phần</span></div><div><b>${nL}</b><span>câu ôn của giảng viên</span></div></div></div>
   <div>${ringSvg(a.done,T)}<p class="small" style="text-align:center;color:#cfe0fb;margin:8px 0 0">Tỷ lệ đúng ${a.acc}% · ${a.w} câu trong sổ tay</p></div></section>
-  <section class="sec grid g3">
-   ${[['#chapters','Ôn tập theo chương','Lọc theo chủ đề, độ khó, loại câu; đảo câu và phương án; xem giải thích ngay sau mỗi câu.','M8 10h24M8 18h24M8 26h16'],
+  <section class="sec grid g2 feat4">
+   ${[['#theory','Theory Review – lý thuyết','Tài liệu ôn cấp tốc Chapter 2–7: định nghĩa, bảng so sánh, sơ đồ, tình huống, must-memorize; học xong làm quiz ngay.','M9 9h9a4 4 0 0 1 4 4v18a3 3 0 0 0-3-3H9zM31 9h-9a4 4 0 0 0-4 4v18a3 3 0 0 1 3-3h10z'],
+      ['#chapters','Ôn tập theo chương','Lọc theo chủ đề, độ khó, loại câu; đảo câu và phương án; xem giải thích ngay sau mỗi câu.','M8 10h24M8 18h24M8 26h16'],
       ['#mock','Thi thử cuối kỳ','Đề trộn các chương, đồng hồ 70 phút, đáp án chỉ hiện sau khi nộp, phân tích theo chương.','M10 8h20v26H10zM15 15h10M15 21h10M15 27h6'],
       ['#mistakes','Sổ tay câu sai','Tự lưu câu sai; đúng 2 lần liên tiếp thì rời sổ tay.','M12 20l6 6 12-14']]
      .map(([h,t,d,p])=>`<a class="card feat" href="${h}"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="var(--sky)"/><path d="${p}" fill="none" stroke="var(--navy)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>${t}</h3><p class="mute" style="margin:0">${d}</p></a>`).join('')}
@@ -360,7 +449,7 @@ V.chapter=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n),s=chS
  <div class="card"><h2>Tiến độ chương</h2><div class="grid g2"><div><div class="kpi">${s.done}/${s.total}</div><span class="small mute">câu đã làm</span></div><div><div class="kpi">${s.acc}%</div><span class="small mute">tỷ lệ đúng</span></div></div>
  <div class="bar" style="margin:14px 0"><i style="width:${pct(s.done,s.total)}%"></i></div>
  <h3 style="margin-top:18px">Chủ đề trong chương</h3><ul class="small" style="padding-left:20px;margin:0">${topics.map(t=>`<li>${esc(t)} <span class="mute">(${qs.filter(q=>q.tp===t).length})</span></li>`).join('')}</ul>
- <p style="margin-top:14px"><a class="btn soft sm" href="#learn-${n}">Xem kiến thức trọng tâm của chương</a></p></div></div>`};
+ <p style="margin-top:14px">${TH(n)?`<a class="btn pri sm" href="#theory-${n}">Học lý thuyết Chapter ${n}</a> `:''}<a class="btn soft sm" href="#learn-${n}">Ghi nhớ theo chủ đề câu hỏi</a></p></div></div>`};
 function startChapter(n,f){const m=f.querySelector('input[name=m]:checked').value,cnt=Math.max(1,+$('#cnt').value||20),dif=+$('#dif').value,ty=$('#tyf').value,tp=$('#tpf').value,src=$('#srcf').value,test=$('#testm').checked;
  S.prefs.shuffle=$('#shufc').checked;
  let ids=qsOf(n).filter(q=>(!dif||q.d===dif)&&(!ty||q.ty===ty)&&(!tp||q.tp===tp)&&srcOk(q,src)).map(q=>q.id);
@@ -553,15 +642,97 @@ V.account=()=>{const sbOn=!!(window.OB_CONFIG||{}).supabaseUrl;
  return `<h1 class="pg">Tài khoản & lưu trữ</h1><div class="card">${body}</div>`};
 V.notfound=()=>`<div class="card empty"><h2>Không tìm thấy trang</h2><a class="btn pri" href="#home">Về trang chủ</a></div>`;
 
+/* ---------- Theory Review – Exam Crash Course ---------- */
+const TH=n=>(D.theory||{})[String(n)];
+const thUnits=t=>['ov',...t.sections.map((_,i)=>'s'+i),'cmp','dg','scn','mem','trap'];
+const thDone=(n,k)=>!!(((S.th||{})[String(n)]||{})[k]||{}).v;
+function thStat(n){const t=TH(n);if(!t)return {done:0,total:0,p:0};const u=thUnits(t);const done=u.filter(k=>thDone(n,k)).length;return {done,total:u.length,p:pct(done,u.length)}}
+function thMark(n,k,v){S.th=S.th||{};const c=S.th[String(n)]=S.th[String(n)]||{};c[k]={v:v?1:0,t:Date.now()};save()}
+const PR={high:['pr-h','HIGH PRIORITY'],med:['pr-m','MEDIUM'],low:['pr-l','LOW']};
+const thKw=a=>(a||[]).map(k=>`<span class="kw">${esc(k)}</span>`).join('');
+function thDone_(n,k,label){return `<label class="learn"><input type="checkbox" data-th="${n}|${k}" ${thDone(n,k)?'checked':''}><span>${label||'Đã học'}</span></label>`}
+function thTable(t,cls){return `<div class="scroll"><table class="cmp ${cls||''}"><thead><tr>${t.head.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r=>`<tr>${r.map((c,i)=>i===0?`<th scope="row">${esc(c)}</th>`:`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
+function thDiagram(d){
+ const T=`<h3 class="dg-t">${esc(d.title)}</h3>`;
+ if(d.type==='flow')return T+`<div class="flow">${d.steps.map((s,i)=>`${i?'<span class="ar" aria-hidden="true"></span>':''}<div class="st"><b>${esc(s.t)}</b>${s.d?`<span>${esc(s.d)}</span>`:''}</div>`).join('')}</div>`;
+ if(d.type==='matrix')return T+`<div class="mx" style="--c:${d.cols.length}"><div></div>${d.cols.map(c=>`<div class="mx-h">${esc(c)}</div>`).join('')}${d.rows.map((r,i)=>`<div class="mx-h mx-r">${esc(r)}</div>${d.cells[i].map(c=>`<div class="mx-c"><b>${esc(c.t)}</b><span>${esc(c.d)}</span></div>`).join('')}`).join('')}</div>${d.center?`<p class="mx-mid">${esc(d.center)}</p>`:''}`;
+ if(d.type==='pyramid')return T+`<div class="pyr">${d.levels.map((l,i)=>`<div style="--w:${46+i*13}%"><b>${esc(l.t)}</b><span>${esc(l.d)}</span></div>`).join('')}</div>`;
+ if(d.type==='layers')return T+`<div class="lay">${d.levels.map((l,i)=>`<div class="l${i}"><b>${i+1}. ${esc(l.t)}</b><span>${esc(l.d)}</span></div>`).join('')}</div>`;
+ if(d.type==='boxes')return T+`<div class="bx">${d.items.map(b=>`<div><b>${esc(b.t)}</b><span>${esc(b.d)}</span></div>`).join('')}</div>`;
+ if(d.type==='table')return T+thTable(d);
+ return ''}
+function thCard(c){return `<article class="tc">
+ <div class="row between" style="align-items:flex-start;gap:8px"><h4>${esc(c.term)}</h4><span class="src ${c.src==='slide'?'s':'x'}" title="${c.src==='slide'?'Nội dung trực tiếp từ slide giảng viên':'Bổ sung từ lý thuyết OB chuẩn, không có nguyên văn trên slide'}">${c.src==='slide'?'Slide':'Bổ sung'}</span></div>
+ <p class="def" lang="en">${esc(c.def)}</p>
+ <p class="vi">${esc(c.vi)}</p>
+ ${c.ex?`<p class="ex"><b>Ví dụ:</b> ${esc(c.ex)}</p>`:''}
+ <div class="kws"><span class="kl">Exam keywords</span>${thKw(c.kw)}</div>
+ ${c.flag?`<p class="flag"><b>Cần kiểm tra:</b> ${esc(c.flag)}</p>`:''}</article>`}
+const thBlock=(n,k,cls,ico,title,body,open=true)=>`<details class="tb ${cls}" id="tb-${k}" ${open?'open':''}><summary><span class="ico" aria-hidden="true">${ico}</span><span class="tt">${title}</span>${thDone(n,k)?'<span class="chip ok sm">Đã học</span>':''}</summary><div class="tbb">${body}<div class="tbf">${thDone_(n,k,'Đánh dấu đã học phần này')}</div></div></details>`;
+
+V.theory=()=>{const chs=D.chapters.filter(c=>TH(c.n));
+ const all=chs.map(c=>thStat(c.n));const d=all.reduce((a,s)=>a+s.done,0),T=all.reduce((a,s)=>a+s.total,0);
+ return `<h1 class="pg">Theory Review – Exam Crash Course</h1>
+ <p class="mute">Organizational Behavior – tài liệu ôn thi cấp tốc theo từng chương (Chapter 2 – 7; Chapter 0 và 1 không thuộc phạm vi thi). Mỗi chương đọc khoảng 15–25 phút rồi làm quiz ngay.</p>
+ <div class="card sec"><div class="row between"><b>Tiến độ lý thuyết</b><span class="small mute">${d}/${T} phần đã học</span></div><div class="bar" style="margin-top:8px"><i style="width:${pct(d,T)}%"></i></div>
+ <p class="small mute" style="margin:10px 0 0">Mỗi chương có 7 khối: A. Tổng quan · B. Lý thuyết trọng tâm · C. Bảng so sánh · D. Mô hình & sơ đồ · E. Nhận diện tình huống · F. Must memorize · G. Bẫy thường gặp. Nhãn <span class="src s">Slide</span> = từ slide giảng viên, <span class="src x">Bổ sung</span> = giải thích thêm theo lý thuyết OB chuẩn.</p></div>
+ <div class="grid g3 sec">${chs.map(c=>{const t=TH(c.n),s=thStat(c.n),q=chStat(c.n);return `<div class="card feat">
+  <div class="row between"><span class="chip">Chapter ${c.n}</span><span class="small mute">≈ ${t.minutes} phút</span></div>
+  <h3 style="margin:10px 0 6px">${esc(t.title)}</h3>
+  <p class="small mute" style="margin:0 0 10px">${t.topics.slice(0,5).map(esc).join(' · ')}${t.topics.length>5?' …':''}</p>
+  <div class="row between small"><span>Lý thuyết</span><span>${s.done}/${s.total}</span></div><div class="bar"><i style="width:${s.p}%"></i></div>
+  <div class="row between small" style="margin-top:8px"><span>Quiz đã làm</span><span>${q.done}/${q.total} · đúng ${q.acc}%</span></div><div class="bar"><i style="width:${pct(q.done,q.total)}%;background:var(--ok)"></i></div>
+  <div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap"><a class="btn pri sm" href="#theory-${c.n}">${s.done?'Học tiếp':'Học lý thuyết'}</a><button class="btn soft sm" data-thquiz="${c.n}">Làm quiz</button></div></div>`}).join('')}</div>`};
+
+V.theoryCh=arg=>{const n=+arg;const t=TH(n),c=chName(n);if(!t||!c)return V.notfound();const s=thStat(n);
+ const i=D.chapters.findIndex(x=>x.n===n);const nx=D.chapters.slice(i+1).find(x=>TH(x.n));const pv=D.chapters.slice(0,i).reverse().find(x=>TH(x.n));
+ const dgs=t.sections.filter(x=>x.diagram);
+ const toc=[['ov','A. Tổng quan'],['core','B. Lý thuyết'],['cmp','C. So sánh'],['dg','D. Sơ đồ'],['scn','E. Tình huống'],['mem','F. Must memorize'],['trap','G. Bẫy']];
+ const ov=`<div class="mm"><div class="mm-c">${esc(t.map.center)}</div><div class="mm-b">${t.map.branches.map((b,j)=>`<div class="mm-n c${j%4}"><b>${esc(b.name)}</b><ul>${b.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div></div>
+  <h3 class="dg-t">Các chủ đề chính</h3><div class="kws">${t.topics.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>
+  <h3 class="dg-t">Mối liên hệ giữa các chủ đề</h3><ul class="links">${t.links.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+ const core=t.sections.map((x,j)=>{const [pc,pl]=PR[x.pr]||PR.med;return `<details class="tb core" id="tb-s${j}" open><summary><span class="ico" aria-hidden="true">📘</span><span class="tt">B${j+1}. ${esc(x.title)}</span><span class="pr ${pc}">${pl}</span>${thDone(n,'s'+j)?'<span class="chip ok sm">Đã học</span>':''}</summary><div class="tbb">
+  ${(x.cards||[]).length?`<div class="tcs">${x.cards.map(thCard).join('')}</div>`:''}
+  ${x.diagram&&!(x.cards||[]).length?`<div class="dg">${thDiagram(x.diagram)}</div>`:x.diagram?`<p class="small mute">Sơ đồ của phần này: xem <button class="lnk" data-jump="tb-dg">D. Mô hình & sơ đồ</button>.</p>`:''}
+  <div class="tbf">${thDone_(n,'s'+j,'Đánh dấu đã học phần này')}</div></div></details>`}).join('');
+ const cmp=t.compare.map(x=>`<div class="cmpw"><h3 class="dg-t">⚖️ ${esc(x.title)}</h3>${thTable(x)}<p class="key"><b>Điểm quyết định đáp án:</b> ${esc(x.key)}</p></div>`).join('');
+ const dg=dgs.filter(x=>(x.cards||[]).length).map(x=>`<div class="dg">${thDiagram(x.diagram)}<p class="small mute" style="margin:6px 0 0">Thuộc phần: ${esc(x.title)}</p></div>`).join('')||'<p class="mute">Các sơ đồ của chương nằm ngay trong phần B.</p>';
+ const scn=`<p class="small mute" style="margin-top:0">Đọc tình huống tiếng Anh, tự đoán lý thuyết rồi bấm để xem đáp án.</p><div class="scs">${t.scenarios.map((x,j)=>`<details class="sc"><summary><span class="scn">${j+1}</span><span lang="en">${esc(x.s)}</span></summary><div class="sca">
+  <p><b>→ ${esc(x.th)}</b></p><p><span class="kl">Keyword</span> <span class="kw">${esc(x.kw)}</span></p><p>${esc(x.why)}</p><p class="not"><b>Vì sao không phải lý thuyết gần giống:</b> ${esc(x.not)}</p></div></details>`).join('')}</div>
+  <h3 class="dg-t">Bảng nhận diện nhanh</h3>${thTable({head:['Scenario / Keywords','Relevant theory','How to recognize'],rows:t.scenarios.map(x=>[x.kw,x.th,x.why])},'qtab')}`;
+ const mem=`<ol class="mem">${t.memorize.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+ const trap=`<ul class="traps">${t.traps.map(x=>`<li><b>⚠ ${esc(x.t)}</b><span>✔ ${esc(x.fix)}</span></li>`).join('')}</ul>`;
+ return `<p><a href="#theory" class="small">← Theory Review</a></p>
+ <div class="thh"><div><span class="chip">Chapter ${n} · ≈ ${t.minutes} phút</span><h1 class="pg" style="margin:8px 0 4px">${esc(t.title)}</h1>
+  <div class="row small" style="gap:10px"><span>Đã học <b id="thp">${s.done}/${s.total}</b> phần</span><div class="bar" style="flex:1;min-width:120px"><i id="thbar" style="width:${s.p}%"></i></div></div></div>
+  <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn pri" data-thquiz="${n}">Làm quiz chương này</button><a class="btn soft" href="#chapter-${n}">Tùy chọn quiz</a></div></div>
+ <nav class="toc" aria-label="Mục lục chương">${toc.map(([k,l])=>`<button class="chip" data-jump="tb-${k==='core'?'s0':k}">${l}</button>`).join('')}</nav>
+ ${thBlock(n,'ov','ovw','🧭','A. Chapter overview',ov)}
+ <h2 class="blk" id="tb-core"><span aria-hidden="true">📘</span> B. Core knowledge – Lý thuyết trọng tâm</h2>${core}
+ ${thBlock(n,'cmp','cmpb','⚖️','C. Comparison tables – Bảng so sánh',cmp)}
+ ${thBlock(n,'dg','dgb','🗺️','D. Models, frameworks & diagrams',dg)}
+ ${thBlock(n,'scn','scb','🎯','E. Application & scenario recognition',scn)}
+ ${thBlock(n,'mem','memb','🧠','F. MUST MEMORIZE BEFORE EXAM',mem)}
+ ${thBlock(n,'trap','trb','⚠️','G. Common traps & confusing concepts',trap)}
+ ${(t.check||[]).length?`<div class="note sec"><b>Nội dung cần kiểm tra lại với giảng viên</b><ul style="margin:6px 0 0">${t.check.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+ <div class="card sec thend"><h2 style="margin-top:0">Học xong Chapter ${n}?</h2><p class="mute">Làm ngay 20 câu ngẫu nhiên của chương này để kiểm tra (đáp án và giải thích hiện sau mỗi câu).</p>
+  <div class="row" style="gap:8px;flex-wrap:wrap"><button class="btn pri" data-thquiz="${n}">Làm quiz Chapter ${n} ngay</button><a class="btn soft" href="#chapter-${n}">Chọn chế độ quiz khác</a>${nx?`<a class="btn" href="#theory-${nx.n}">Lý thuyết Chapter ${nx.n} →</a>`:''}${pv?`<a class="btn" href="#theory-${pv.n}">← Chapter ${pv.n}</a>`:''}</div></div>`};
+function thQuiz(n){const ids=shuf(qsOf(n).map(q=>q.id)).slice(0,20);newSession({mode:'practice',label:'Chapter '+n+' – Quiz sau lý thuyết',ids,back:'#theory-'+n})}
+function thRefresh(n){const s=thStat(n);const p=$('#thp'),b=$('#thbar');if(p)p.textContent=s.done+'/'+s.total;if(b)b.style.width=s.p+'%'}
+app.addEventListener('change',e=>{const c=e.target.closest('input[data-th]');if(!c)return;const [n,k]=c.dataset.th.split('|');thMark(n,k,c.checked);thRefresh(+n);
+ const sm=c.closest('details')?.querySelector('summary');if(sm){const ex=sm.querySelector('.chip.ok');if(c.checked&&!ex)sm.insertAdjacentHTML('beforeend','<span class="chip ok sm">Đã học</span>');if(!c.checked&&ex)ex.remove()}
+ if(c.checked){const d=c.closest('details');if(d&&!d.classList.contains('ovw'))d.open=false}});
+app.addEventListener('click',e=>{const j=e.target.closest('[data-jump]');if(j){const el=document.getElementById(j.dataset.jump);if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView({block:'start'})}return}
+ const q=e.target.closest('[data-thquiz]');if(q&&!q.disabled){thQuiz(+q.dataset.thquiz)}});
 /* ---------- router ---------- */
 function errView(e){console.error(e);return `<div class="card empty"><h2>Đã xảy ra lỗi khi hiển thị trang</h2><p class="mute">${esc(e&&e.message||e)}</p><p class="small mute">Tiến độ của bạn vẫn được giữ nguyên.</p><div class="row" style="justify-content:center"><a class="btn pri" href="#home">Về trang chủ</a><button class="btn" onclick="location.reload()">Tải lại trang</button></div></div>`}
 function route(){if(!D)return;const h=(location.hash||'#home').slice(1);let html;clearInterval(tick);
  const [k,arg]=h.split(/-(.+)/);
- try{if(k==='chapter')html=V.chapter(+arg);else if(k==='learn')html=V.learn(+arg);
+ try{if(k==='chapter')html=V.chapter(+arg);else if(k==='learn')html=V.learn(+arg);else if(k==='theory')html=arg?V.theoryCh(arg):V.theory();
  else if(V[k]&&k!=='notfound')html=V[k]();else html=V.notfound()}catch(e){html=errView(e)}
  if(location.hash.slice(1)!==h&&(location.hash||'#home').slice(1)!==h)return; // trang đã chuyển hướng trong lúc dựng
  app.innerHTML=html;$('#who').textContent=user.label;
- for(const a of document.querySelectorAll('nav.main a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+(k==='chapter'||k==='learn'?'chapters':k==='quiz'||k==='result'?(SS&&SS.exam==='mock'?'mock':'chapters'):k));
+ for(const a of document.querySelectorAll('nav.main a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+(k==='theory'?'theory':k==='chapter'||k==='learn'?'chapters':k==='quiz'||k==='result'?(SS&&SS.exam==='mock'?'mock':'chapters'):k));
  if(k==='quiz'&&SS&&SS.mode==='exam'&&!SS.submitted)tick=setInterval(updTimer,1000);
  if(k!=='quiz')scrollTo(0,0)}
 function render(){const y=scrollY;let html;try{html=V.quiz()}catch(e){html=errView(e)}app.innerHTML=html;$('#who').textContent=user.label;if(SS&&SS.mode==='exam'&&!SS.submitted){clearInterval(tick);tick=setInterval(updTimer,1000)}scrollTo(0,y)}

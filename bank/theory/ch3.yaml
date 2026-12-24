@@ -1,0 +1,288 @@
+n: 3
+title: "Values, Attitudes, Emotions and Cognitive Dissonance"
+minutes: 20
+topics: [Personal values & value system, Terminal vs instrumental values, Values in the workforce & culture, Hofstede-style cultural dimensions, Emotions & moods, Emotional intelligence, "Attitudes (ABC model)", Cognitive dissonance, Job attitudes]
+map:
+  center: "Bên trong một người: điều gì quan trọng (values) → cảm thấy gì (emotions) → đánh giá & hành động ra sao (attitudes)"
+  branches:
+    - name: VALUES
+      items: [Definition, "Attributes: content & intensity → value system", Terminal vs instrumental, "Driving factors: economy, technology, education, social events", "Culture: high/low context, 6 cultural dimensions"]
+    - name: EMOTIONS & MOODS
+      items: [Emotion vs mood, Six basic emotions (Ekman), Emotional dissonance, Sources of emotion & mood, "Emotional intelligence (perceive – understand – regulate; Goleman 5)"]
+    - name: ATTITUDES
+      items: ["ABC model: Cognitive – Affective – Behavioral", Cognitive dissonance & desire to reduce it, "Job attitudes: satisfaction, involvement, psychological empowerment, organizational commitment, POS, engagement"]
+links:
+  - "Values là nền móng → định hình attitudes, motivation và cả perception (Chapter 2)."
+  - "Attitudes có thành phần cảm xúc (Affective) → liên quan emotions & moods."
+  - "Khi attitude ≠ behavior → cognitive dissonance; khi cảm xúc thật ≠ cảm xúc thể hiện → emotional dissonance."
+  - "Job satisfaction là một job attitude → được phân tích sâu ở Chapter 4."
+sections:
+  - title: "Personal values & value system"
+    pr: high
+    cards:
+      - term: Values
+        def: "Values carry an individual's ideas about what is right, good, or desirable (Robbins et al., 2017)."
+        src: slide
+        vi: "Điều mình cho là ĐÚNG, TỐT, ĐÁNG MONG MUỐN – “điều gì quan trọng nhất với tôi?”. Values giải thích cảm xúc, động lực và ảnh hưởng thái độ, hành vi."
+        ex: "Coi trọng “security” → chọn công ty nhà nước ổn định thay vì startup lương cao."
+        kw: [right, good, desirable, what is important to me]
+      - term: "Attributes of values: Content vs Intensity"
+        def: "Content attribute – that the mode of conduct or end-state is important. Intensity attribute – just how important that content is."
+        src: slide
+        vi: "Content = giá trị ĐÓ có quan trọng; Intensity = quan trọng ĐẾN MỨC NÀO. Xếp hạng theo intensity → value system."
+        ex: "Cả An và Bình đều coi trọng gia đình (content), nhưng An xếp gia đình trên sự nghiệp (intensity)."
+        kw: [content = is important, intensity = how important, ranking]
+      - term: Value system
+        def: "A hierarchy based on a ranking of an individual's values in terms of their intensity."
+        src: slide
+        vi: "Thứ bậc giá trị. Values tương đối ỔN ĐỊNH, BỀN; là nền tảng hiểu attitudes, motivation và ảnh hưởng perception."
+        ex: "Danh sách của bạn: 1. Sức khỏe 2. Gia đình 3. Tự do 4. Tiền."
+        kw: [hierarchy, ranking, intensity, stable and enduring]
+  - title: "Terminal vs instrumental values"
+    pr: high
+    cards:
+      - term: Terminal values
+        def: "Desirable end-states of existence; the goals a person would like to achieve during his or her lifetime."
+        src: slide
+        vi: "ĐÍCH ĐẾN của đời người. Ví dụ slide: a comfortable life, an exciting life, a sense of accomplishment, a world of peace, a world of beauty."
+        ex: "Muốn “một cuộc sống sung túc” khi về già."
+        kw: [end-states, goals, lifetime]
+      - term: Instrumental values
+        def: "Preferable modes of behavior or means of achieving one's terminal values."
+        src: slide
+        vi: "PHƯƠNG TIỆN / cách hành xử để đến đích. Ví dụ slide: ambitious, broadminded, capable, cheerful, clean."
+        ex: "Chăm chỉ (ambitious) để đạt cuộc sống sung túc."
+        kw: [modes of behavior, means]
+  - title: "Values in the workforce & culture"
+    pr: med
+    cards:
+      - term: "Driving factors of personal values"
+        def: "Economic conditions, technological development, education, social and historical events."
+        src: slide
+        vi: "Khó khăn kinh tế → coi trọng an toàn, ổn định; thịnh vượng → coi trọng thể hiện bản thân, ý nghĩa. Chuyển đổi số → linh hoạt, phản hồi liên tục, làm việc từ xa. Học vấn cao → tư duy phản biện, học suốt đời. Chiến tranh, khủng hoảng, đại dịch, toàn cầu hóa → định hình thế giới quan từng thế hệ."
+        ex: "Thế hệ lớn lên sau đại dịch coi trọng làm việc linh hoạt (remote)."
+        kw: [scarcity → security, prosperity → self-expression, digital → flexibility]
+      - term: "High-context vs Low-context cultures"
+        def: "High-context: rely heavily on nonverbal and subtle situational cues. Low-context: rely heavily on words to convey meaning."
+        src: slide
+        vi: "High-context: “nói ít hiểu nhiều”, coi trọng ngữ cảnh, quan hệ (VN, Nhật, Trung Quốc). Low-context: nói thẳng, rõ ràng bằng lời, hợp đồng chi tiết (Mỹ, Đức)."
+        ex: "Đối tác Nhật nói “chúng tôi sẽ cân nhắc” = thường là từ chối."
+        kw: [nonverbal, subtle situational cues, words convey meaning]
+      - term: "Cultural dimensions (6)"
+        def: "Power distance; Individualism vs collectivism; Masculinity vs femininity; Uncertainty avoidance; Time orientation; Indulgence vs restraint."
+        src: slide
+        vi: "Power distance: chấp nhận quyền lực phân bố KHÔNG đều (cao = chênh lệch lớn). Individualism: tách khỏi nhóm / Collectivism: thuộc về nhóm. Masculinity: thành tích, quyền lực, kiểm soát, quyết đoán, vật chất (quantity of life) / Femininity: quan hệ, cảm xúc tốt, bình đẳng nam nữ (quality of life). Uncertainty avoidance: cao = né tránh bất định, thấp = đón nhận. Long-term: tương lai, tiết kiệm, kiên trì / Short-term: hiện tại. Indulgence: thoải mái hưởng thụ / Restraint: kiềm chế bằng chuẩn mực xã hội chặt."
+        ex: "Nhân viên không dám góp ý sếp vì “sếp luôn đúng” → high power distance."
+        kw: [power distributed unequally, belong to the group, quantity vs quality of life, threatened by uncertain situations, thrift and persistence, gratification of desires]
+  - title: "Emotions & moods"
+    pr: high
+    cards:
+      - term: Emotions
+        def: "Intense feelings that are directed at someone or something (an object)."
+        src: slide
+        vi: "Mạnh, CÓ ĐỐI TƯỢNG, do sự kiện cụ thể, rất ngắn (giây/phút), thể hiện rõ trên nét mặt, hướng tới hành động."
+        ex: "Tức giận khi bị đồng nghiệp nhận công của mình."
+        kw: [intense, directed at someone or something, specific event, brief, facial expressions, action-oriented]
+      - term: Moods
+        def: "Feelings that tend to be less intense than emotions and that lack a contextual stimulus."
+        src: slide
+        vi: "Nhẹ hơn, KHÔNG có tác nhân rõ, kéo dài hơn (giờ/ngày), chung chung (positive/negative affect), ít biểu hiện trên mặt, mang tính nhận thức (cognitive)."
+        ex: "Cả buổi sáng thấy uể oải mà không rõ vì sao."
+        kw: [less intense, lack a contextual stimulus, longer, positive/negative affect, cognitive]
+      - term: "Six basic emotions (Ekman)"
+        def: "Anger, fear, sadness, happiness, disgust, surprise."
+        src: slide
+        vi: "Sáu cảm xúc cơ bản được nhận ra qua nét mặt ở mọi nền văn hóa."
+        ex: "Ngạc nhiên khi được thăng chức bất ngờ → surprise."
+        kw: [anger, fear, sadness, happiness, disgust, surprise]
+        flag: "Slide ghi tên “Paul Eckman”; tên đúng là Paul Ekman."
+      - term: Emotional dissonance
+        def: "Inconsistencies between the emotions people feel and the emotions they project."
+        src: slide
+        vi: "Cảm xúc THẬT ≠ cảm xúc THỂ HIỆN ra ngoài (thường gặp ở nghề dịch vụ)."
+        ex: "Nhân viên quầy đang buồn vẫn phải tươi cười với khách."
+        kw: [feel vs project, inconsistency]
+      - term: "Sources of emotion and mood"
+        def: "Personality, time of day, day of the week, weather, stress, social activities, sleep, exercise, age, sex."
+        src: slide
+        vi: "10 nguồn trong slide. Ví dụ hình slide: positive affect thường cao nhất cuối tuần và thấp vào thứ Hai."
+        ex: "Thiếu ngủ trước ngày thi → mood xấu, dễ cáu."
+        kw: [time of day, day of week, weather, sleep, exercise, stress]
+      - term: Emotional intelligence (EI)
+        def: "A person's ability to (1) perceive emotions in the self and others, (2) understand the meaning of these emotions, and (3) regulate his or her own emotions accordingly (Robbins & Judge, 2017)."
+        src: slide
+        vi: "Goleman (1995): 5 thành phần – Self-awareness, Self-regulation, Motivation, Empathy, Social skills. Trích Bennis trong slide: EI quan trọng hơn IQ cho thành công trong công việc."
+        ex: "Trưởng nhóm nhận ra thành viên đang căng thẳng và điều chỉnh cách giao việc → empathy, social skills."
+        kw: [perceive, understand, regulate, self-awareness, self-regulation, empathy, social skills]
+    diagram:
+      type: boxes
+      title: "Goleman's 5 components of EI"
+      items:
+        - {t: Self-awareness, d: "hiểu cảm xúc của chính mình"}
+        - {t: Self-regulation, d: "kiểm soát cảm xúc, xung động"}
+        - {t: Motivation, d: "tự tạo động lực"}
+        - {t: Empathy, d: "thấu hiểu cảm xúc người khác"}
+        - {t: Social skills, d: "quản lý các mối quan hệ"}
+  - title: "Attitudes & cognitive dissonance"
+    pr: high
+    cards:
+      - term: Attitudes
+        def: "Evaluative statements or judgments either favorable or unfavorable concerning objects, people, or events."
+        src: slide
+        vi: "Đánh giá TÍCH CỰC hoặc TIÊU CỰC về một đối tượng; phản ánh cảm nhận của bạn về nó."
+        ex: "“Tôi thích làm việc nhóm” là một attitude."
+        kw: [evaluative statements, favorable or unfavorable, objects people events]
+      - term: Cognitive dissonance
+        def: "Any incompatibility between two or more attitudes or between behavior and attitudes."
+        src: slide
+        vi: "Con người muốn NHẤT QUÁN; khi thái độ mâu thuẫn nhau hoặc hành vi trái thái độ thì khó chịu và muốn giảm bớt."
+        ex: "Biết hút thuốc có hại nhưng vẫn hút; ghét ai đó nhưng vẫn phải cư xử thân thiện."
+        kw: [incompatibility, attitudes vs behavior, seek consistency]
+      - term: "Desire to reduce dissonance depends on"
+        def: "The importance of the elements creating the dissonance; the degree of influence the individual believes he or she has over the elements; the rewards that may be involved."
+        src: slide
+        vi: "3 yếu tố: Importance (vấn đề quan trọng không?), Influence (mình có kiểm soát được không?), Rewards (có phần thưởng bù lại không?)."
+        ex: "Lương rất cao (reward) → nhân viên ít khó chịu dù công việc trái giá trị."
+        kw: [importance, degree of influence, rewards]
+    diagram:
+      type: flow
+      title: "ABC model of attitude"
+      steps:
+        - {t: "C – Cognitive", d: "evaluation: niềm tin, nhận định (“họ khác mình, họ xấu”)"}
+        - {t: "A – Affective", d: "feeling: cảm xúc (“sợ, ghét”)"}
+        - {t: "B – Behavioral", d: "action: ý định / hành động (“tránh chơi với họ”)"}
+  - title: "Job attitudes"
+    pr: high
+    cards:
+      - term: Job satisfaction
+        def: "A positive feeling about one's job resulting from an evaluation of its characteristics."
+        src: slide
+        vi: "Cảm nhận tích cực về công việc sau khi đánh giá các đặc điểm của nó."
+        ex: "Hài lòng vì công việc thú vị, sếp tốt."
+        kw: [positive feeling, evaluation of its characteristics]
+      - term: Job involvement
+        def: "The degree to which a person identifies with a job, actively participates in it, and considers performance important to their self-worth."
+        src: slide
+        vi: "Gắn với CÔNG VIỆC: coi kết quả làm việc là giá trị bản thân."
+        ex: "Kỹ sư thấy tự hào/tự ti theo chất lượng code mình viết."
+        kw: [identifies with a job, performance important to self-worth]
+      - term: Psychological empowerment
+        def: "Employees' belief in the degree to which they affect their work environment, their competence, the meaningfulness of their job, and their perceived autonomy."
+        src: slide
+        vi: "Niềm tin mình có ẢNH HƯỞNG, có NĂNG LỰC, việc có Ý NGHĨA và mình được TỰ CHỦ."
+        ex: "Nhân viên được tự quyết cách phục vụ khách và thấy việc mình quan trọng."
+        kw: [affect work environment, competence, meaningfulness, autonomy]
+      - term: Organizational commitment
+        def: "The degree to which an employee identifies with a particular organization and its goals and wishes to maintain membership (affective, normative, continuance commitment)."
+        src: slide
+        vi: "Gắn với TỔ CHỨC. Affective = gắn bó vì yêu thích, đồng cảm mục tiêu; Normative = ở lại vì thấy có nghĩa vụ, đạo đức; Continuance = ở lại vì rời đi tốn kém (mất lương, phúc lợi)."
+        ex: "Ở lại vì sợ mất thâm niên và bảo hiểm → continuance."
+        kw: [identifies with organization, maintain membership, affective / normative / continuance]
+        flag: "Slide chỉ nêu tên 3 loại commitment; phần giải nghĩa từng loại theo lý thuyết chuẩn (Meyer & Allen, Robbins & Judge)."
+      - term: Perceived organizational support (POS)
+        def: "The degree to which employees believe an organization values their contribution and cares about their well-being."
+        src: slide
+        vi: "Nhân viên tin rằng TỔ CHỨC trân trọng đóng góp và quan tâm đời sống của họ."
+        ex: "Công ty hỗ trợ khi nhân viên ốm dài ngày → POS cao."
+        kw: [values their contribution, cares about well-being]
+      - term: Employee engagement
+        def: "An individual's involvement with, satisfaction with, and enthusiasm for the work he or she does."
+        src: slide
+        vi: "Gộp: tham gia + hài lòng + NHIỆT HUYẾT với công việc."
+        ex: "Chủ động đề xuất cải tiến, làm việc hăng say."
+        kw: [involvement, satisfaction, enthusiasm]
+compare:
+  - title: "Terminal vs Instrumental values"
+    head: [Tiêu chí, Terminal, Instrumental]
+    rows:
+      - [Bản chất, Đích đến (end-states), Phương tiện / cách hành xử (means)]
+      - [Dạng từ, "Danh từ: a comfortable life, freedom, peace", "Tính từ: ambitious, honest, capable, clean"]
+    key: "Câu trả lời là “mục tiêu cả đời” → terminal; “phẩm chất/cách làm” → instrumental."
+  - title: "Emotion vs Mood"
+    head: [Tiêu chí, Emotion, Mood]
+    rows:
+      - [Cường độ, Mạnh (intense), Nhẹ hơn]
+      - [Nguyên nhân, Sự kiện cụ thể – có đối tượng, Chung chung – lack a contextual stimulus]
+      - [Thời gian, Giây – phút, Giờ – ngày]
+      - [Biểu hiện, Nét mặt rõ; action-oriented, Ít biểu hiện; cognitive]
+    key: "Có “directed at someone/something” → emotion. “không rõ lý do” → mood."
+  - title: "Cognitive dissonance vs Emotional dissonance"
+    head: [Tiêu chí, Cognitive dissonance, Emotional dissonance]
+    rows:
+      - [Mâu thuẫn giữa, Attitude ↔ attitude hoặc attitude ↔ behavior, Cảm xúc cảm thấy ↔ cảm xúc thể hiện]
+      - [Ví dụ, "Biết thuốc lá hại vẫn hút", Buồn nhưng vẫn cười với khách]
+    key: "Có “feel vs project/display” → emotional; có “believe/attitude vs behavior” → cognitive."
+  - title: "Các job attitudes dễ nhầm"
+    head: [Attitude, Gắn với, Từ khóa quyết định]
+    rows:
+      - [Job satisfaction, Công việc – cảm nhận, positive feeling / evaluation]
+      - [Job involvement, Công việc – bản sắc, identifies with JOB / self-worth]
+      - [Psychological empowerment, Niềm tin về bản thân trong công việc, competence / meaningfulness / autonomy]
+      - [Organizational commitment, Tổ chức, identifies with ORGANIZATION / maintain membership]
+      - [POS, Niềm tin về tổ chức, organization values contribution / cares]
+      - [Employee engagement, Công việc – năng lượng, enthusiasm]
+    key: "JOB → involvement; ORGANIZATION → commitment; organization CARES → POS."
+  - title: "High-context vs Low-context"
+    head: [Tiêu chí, High-context, Low-context]
+    rows:
+      - [Truyền đạt bằng, "Nonverbal, ngữ cảnh, quan hệ", Lời nói / chữ viết rõ ràng]
+      - [Câu khẩu hiệu slide, "“I just say less and you must understand more”", "“Listen what I say… no implication”"]
+    key: "Đọc giữa các dòng → high-context."
+scenarios:
+  - s: "Minh believes fast food is unhealthy but eats it every day and feels uncomfortable about it."
+    th: Cognitive dissonance
+    kw: "belief vs behavior, uncomfortable"
+    why: "Thái độ và hành vi không nhất quán."
+    not: "Emotional dissonance là cảm xúc thật vs cảm xúc thể hiện."
+  - s: "A flight attendant feels exhausted and upset but keeps smiling at passengers."
+    th: Emotional dissonance
+    kw: "feel vs project"
+    why: "Cảm xúc thể hiện khác cảm xúc thật."
+    not: "Không phải mood vì đề nhấn vào sự mâu thuẫn, không phải loại cảm xúc."
+  - s: "An employee stays with the company mainly because leaving would mean losing her pension."
+    th: Continuance commitment
+    kw: "cost of leaving"
+    why: "Ở lại vì chi phí rời đi."
+    not: "Affective = vì yêu thích; normative = vì cảm thấy có nghĩa vụ."
+  - s: "Staff believe the company values their contribution and cares about their well-being."
+    th: Perceived organizational support (POS)
+    kw: "organization values / cares"
+    why: "Đúng nguyên văn định nghĩa POS."
+    not: "Organizational commitment là cảm nhận của nhân viên về việc muốn ở lại."
+  - s: "In this country, employees accept that managers have much more power and rarely question them."
+    th: High power distance
+    kw: "accept unequal power"
+    why: "Chấp nhận quyền lực phân bố không đều."
+    not: "Collectivism nói về thuộc về nhóm, không về quyền lực."
+  - s: "A team leader notices a member's frustration and calmly changes the way she gives feedback."
+    th: Emotional intelligence
+    kw: "perceive others' emotions, regulate own"
+    why: "Nhận biết – hiểu – điều tiết cảm xúc."
+    not: "Không phải emotional dissonance (không có cảm xúc giả)."
+  - s: "Lan wants 'a sense of accomplishment' in life and believes being 'capable' is the way to get it."
+    th: "Terminal (accomplishment) vs Instrumental (capable)"
+    kw: "end-state vs means"
+    why: "Đích đến vs phương tiện."
+    not: "Không phải value system (đề không nói xếp hạng)."
+memorize:
+  - "Values = ideas about what is right, good, or desirable. Attributes: content & intensity → value system (hierarchy by intensity), relatively stable."
+  - "Terminal = desirable end-states; Instrumental = preferable modes of behavior / means."
+  - "High-context = nonverbal, subtle cues; Low-context = words."
+  - "6 dimensions: power distance, individualism–collectivism, masculinity–femininity, uncertainty avoidance, long/short-term orientation, indulgence–restraint."
+  - "Emotions = intense, directed at someone/something; Moods = less intense, lack contextual stimulus."
+  - "Ekman 6: anger, fear, sadness, happiness, disgust, surprise."
+  - "Emotional dissonance = feel ≠ project."
+  - "EI = perceive, understand, regulate. Goleman: self-awareness, self-regulation, motivation, empathy, social skills."
+  - "Attitude = evaluative statement, favorable/unfavorable. ABC = Cognitive (evaluation), Affective (feeling), Behavioral (action)."
+  - "Cognitive dissonance = incompatibility between attitudes or between behavior and attitudes. Reduce depends on importance, influence, rewards."
+  - "Job attitudes: job satisfaction, job involvement, psychological empowerment, organizational commitment (affective/normative/continuance), POS, employee engagement."
+traps:
+  - {t: "Cognitive component = EVALUATION/niềm tin, không phải “behavior”.", fix: "Cognitive = nghĩ; Affective = cảm; Behavioral = làm."}
+  - {t: "Masculinity trong cultural dimension ≠ nam giới; là coi trọng thành tích, vật chất (quantity of life).", fix: "Femininity = quality of life, quan hệ."}
+  - {t: "Job involvement (công việc) ≠ organizational commitment (tổ chức).", fix: "Tìm danh từ: job hay organization."}
+  - {t: "Mood thiếu tác nhân rõ ràng; nếu có đối tượng cụ thể thì là emotion.", fix: "“at someone/something” → emotion."}
+  - {t: "Values tương đối ỔN ĐỊNH; attitudes dễ thay đổi hơn.", fix: "Câu “values change daily” là sai."}
+  - {t: "Desire to reduce dissonance KHÔNG phụ thuộc vào “personality type” theo slide.", fix: "Chỉ 3 yếu tố: importance, influence, rewards."}
+check:
+  - "Slide trang 20 chỉ có chữ “3 : 1*” và slide trang 24 chỉ có chữ “HCSTH” – không rõ nội dung, chưa đưa vào tài liệu. Nên hỏi lại giảng viên."
+  - "Ba loại organizational commitment chỉ được nêu tên trên slide (trang 38)."

@@ -1,0 +1,308 @@
+n: 6.2
+title: "Conflict Management, Negotiation and Communication"
+minutes: 20
+topics: [Conflict & functional vs dysfunctional, Conflict and unit performance, Types of conflict, The conflict process (5 stages), Conflict-handling intentions (Thomas–Kilmann), "Negotiation: distributive vs integrative, BATNA", Third-party negotiations, Communication & functions, Communication process & channels, Barriers & cultural barriers, Johari window]
+map:
+  center: "Khi con người trong nhóm bất đồng: xung đột → thương lượng → giao tiếp"
+  branches:
+    - name: CONFLICT
+      items: [Definition, Functional vs dysfunctional, Inverted-U with unit performance, "Types: relationship, task, process; dyadic, intragroup, intergroup", "5-stage process", "5 intentions: competing, collaborating, avoiding, accommodating, compromising"]
+    - name: NEGOTIATION
+      items: [Distributive vs integrative bargaining, BATNA, Individual differences, "Third parties: mediator, arbitrator, conciliator"]
+    - name: COMMUNICATION
+      items: [Definition, "5 functions", "Process: sender – encoding – channel – decoding – receiver – noise – feedback", "Modes: oral, written, nonverbal", Channel richness, "Barriers: filtering, selective perception, information overload, emotions, language, silence, apprehension, lying", "High vs low context", "Johari window"]
+links:
+  - "Stage I của conflict process có nguồn COMMUNICATION → giao tiếp kém là nguyên nhân xung đột."
+  - "Negotiation là một cách giải quyết conflict; integrative bargaining tương ứng tinh thần collaborating."
+  - "Selective perception (Chapter 2) và high/low context (Chapter 3) xuất hiện lại như communication barriers."
+sections:
+  - title: "Conflict basics"
+    pr: high
+    cards:
+      - term: Conflict
+        def: "A process that begins when one party perceives that another party has negatively affected, or is about to negatively affect, something that the first party cares about."
+        src: slide
+        vi: "Xung đột bắt đầu từ NHẬN THỨC (perceives) rằng lợi ích mình quan tâm bị ảnh hưởng xấu – kể cả khi chưa xảy ra."
+        ex: "Bạn nghĩ đồng đội sắp nhận phần việc mình muốn làm → xung đột đã bắt đầu."
+        kw: [process, perceives, negatively affected, cares about]
+      - term: "Functional vs Dysfunctional conflict"
+        def: "Functional: supports the goals of the group and improves its performance. Dysfunctional: hinders group performance."
+        src: slide
+        vi: "Functional outcomes: cải thiện chất lượng quyết định, kích thích sáng tạo & đổi mới, khơi gợi quan tâm, tò mò. Dysfunctional: đối đầu không kiểm soát → bất mãn → phá vỡ gắn kết → nhóm tan rã."
+        ex: "Tranh luận gay gắt về phương án kỹ thuật giúp chọn giải pháp tốt hơn → functional."
+        kw: [supports goals / improves performance, hinders performance, creativity, destruction of the group]
+      - term: Conflict and unit performance
+        def: "Inverted-U relationship: too low conflict → stagnation; optimal (moderate) level → highest performance; too high → chaos."
+        src: slide
+        vi: "Không có xung đột cũng KHÔNG tốt: nhóm trì trệ, ít ý tưởng mới."
+        ex: "Nhóm luôn “dạ vâng” không ai phản biện → hiệu suất thấp."
+        kw: [inverted-U, optimal level, stagnation, chaos]
+      - term: Types of conflict
+        def: "Relationship conflict (interpersonal relationships); Task conflict (content and goals of the work); Process conflict (how work gets done). By parties: dyadic (two people), intragroup (within a group), intergroup (between groups)."
+        src: slide
+        vi: "Relationship = ghét nhau, va chạm cá nhân. Task = bất đồng làm CÁI GÌ. Process = bất đồng làm THẾ NÀO (ai làm, phân công, lịch)."
+        ex: "Nhóm cãi nhau ai làm slide, ai thuyết trình → process conflict."
+        kw: [relationship, task = content and goals, process = how work gets done, dyadic, intragroup, intergroup]
+  - title: "The conflict process (5 stages)"
+    pr: high
+    cards:
+      - term: "Stage I – Potential opposition or incompatibility"
+        def: "Antecedent conditions: Communication (semantic difficulties, misunderstandings, noise), Structure (group size, specialization, member–goal compatibility, leadership styles, reward systems), Personal variables (personality, emotions, values)."
+        src: slide
+        vi: "Điều kiện TIỀM ẨN tạo cơ hội xung đột."
+        ex: "Hệ thống thưởng khuyến khích cạnh tranh giữa các thành viên → structure."
+        kw: [communication, structure, personal variables, antecedent conditions]
+      - term: "Stage II – Cognition and personalization"
+        def: "Perceived conflict: awareness that conditions create opportunities for conflict. Felt conflict: emotional involvement creating anxiety, tenseness, frustration, or hostility."
+        src: slide
+        vi: "Perceived = BIẾT có mâu thuẫn; Felt = CẢM THẤY căng thẳng, bực bội."
+        ex: "Bạn bắt đầu mất ngủ vì bực đồng nghiệp → felt conflict."
+        kw: [awareness = perceived, emotional involvement / anxiety = felt]
+      - term: "Stage III – Intentions (Thomas–Kilmann, 1974)"
+        def: "Competing, Collaborating, Avoiding, Accommodating, Compromising – positioned on assertiveness (satisfy own concerns) × cooperativeness (satisfy others' concerns)."
+        src: slide
+        vi: "Competing: thỏa mãn lợi ích mình bất chấp bên kia (assertive cao, cooperative thấp). Collaborating: thỏa mãn ĐẦY ĐỦ lợi ích mọi bên (cao – cao). Avoiding: rút khỏi xung đột (thấp – thấp). Accommodating: đặt lợi ích đối phương lên trên mình (thấp – cao). Compromising: mỗi bên nhượng một phần (trung bình – trung bình)."
+        ex: "Hai bạn chia đôi thời lượng thuyết trình, mỗi người mất một ít → compromising."
+        kw: [assertiveness, cooperativeness, regardless of impact = competing, fully satisfy all = collaborating, withdraw = avoiding, place opponent's interests above = accommodating, give up something = compromising]
+        flag: "Định nghĩa Compromising trên slide trang 12 bị cắt; phần “each party is willing to give up something” theo Robbins & Judge."
+      - term: "Stage IV – Behavior & Stage V – Outcomes"
+        def: "Behavior: overt conflict – statements, actions and reactions (e.g., demand → argue → threaten → threaten back). Outcomes: functional (increased group performance) or dysfunctional (decreased group performance)."
+        src: slide
+        vi: "Stage IV là xung đột LỘ RA bằng hành vi của hai bên; Stage V là kết quả tăng hoặc giảm hiệu suất nhóm."
+        ex: "Bạn yêu cầu, tôi phản bác, bạn dọa, tôi dọa lại → Stage IV."
+        kw: [overt conflict, party's behavior, other's reaction, increased / decreased performance]
+    diagram:
+      type: flow
+      title: "The conflict process"
+      steps:
+        - {t: "I. Potential opposition", d: "communication, structure, personal variables"}
+        - {t: "II. Cognition & personalization", d: "perceived conflict, felt conflict"}
+        - {t: "III. Intentions", d: "competing, collaborating, compromising, avoiding, accommodating"}
+        - {t: "IV. Behavior", d: "overt conflict: party's behavior ↔ other's reaction"}
+        - {t: "V. Outcomes", d: "increased or decreased group performance"}
+  - title: "Thomas–Kilmann grid"
+    pr: high
+    diagram:
+      type: matrix
+      title: "Conflict-handling intentions"
+      cols: ["Uncooperative", "Cooperative"]
+      rows: ["Assertive", "Unassertive"]
+      cells:
+        - [{t: COMPETING, d: "win–lose, lợi ích của tôi"}, {t: COLLABORATING, d: "win–win, thỏa mãn đầy đủ mọi bên"}]
+        - [{t: AVOIDING, d: "rút lui, né tránh"}, {t: ACCOMMODATING, d: "nhường, đặt lợi ích bên kia lên trên"}]
+      center: "COMPROMISING – ở giữa: mỗi bên nhượng một phần"
+  - title: "Negotiation"
+    pr: high
+    cards:
+      - term: Negotiation
+        def: "A process in which two or more parties exchange goods or services and attempt to agree on the exchange rate for them."
+        src: slide
+        vi: "Thỏa thuận “tỷ giá trao đổi” giữa các bên."
+        ex: "Thương lượng lương khi nhận việc."
+        kw: [exchange goods or services, agree on the exchange rate]
+      - term: Distributive bargaining
+        def: "Negotiation that seeks to divide up a fixed amount of resources; a win–lose situation."
+        src: slide
+        vi: "Chia CÁI BÁNH CỐ ĐỊNH: mục tiêu lấy càng nhiều càng tốt; tập trung vào LẬP TRƯỜNG (positions); lợi ích đối lập; ít chia sẻ thông tin; quan hệ ngắn hạn."
+        ex: "Mặc cả giá xe máy cũ với người lạ."
+        kw: [fixed amount, win–lose, positions, short term, low information sharing]
+      - term: Integrative bargaining
+        def: "Negotiation that seeks one or more settlements that can create a win–win solution."
+        src: slide
+        vi: "LÀM BÁNH TO HƠN: tập trung LỢI ÍCH (interests – “vì sao vấn đề này quan trọng với bạn?”), lợi ích tương hợp, chia sẻ thông tin nhiều, quan hệ dài hạn."
+        ex: "Công ty và nhà cung cấp lâu năm cùng tìm cách giảm chi phí vận chuyển để cả hai có lợi."
+        kw: [win–win, expand the pie, interests, long term, high information sharing]
+      - term: BATNA
+        def: "The best alternative to a negotiated agreement; the lowest value acceptable to you for a negotiated agreement."
+        src: slide
+        vi: "Phương án tốt nhất nếu đàm phán thất bại → ngưỡng tối thiểu để chấp nhận."
+        ex: "Đã có offer 15 triệu ở công ty khác → không nhận dưới 15 triệu ở đây."
+        kw: [best alternative, lowest value acceptable]
+      - term: "Individual differences in negotiation"
+        def: "Personality, moods/emotions, culture, gender…"
+        src: slide
+        vi: "Các yếu tố cá nhân ảnh hưởng tới cách và kết quả đàm phán."
+        ex: "Người dễ lo âu thường đưa đề nghị thấp hơn khi deal lương."
+        kw: [personality, emotions, culture, gender]
+      - term: Third-party negotiations
+        def: "Mediator: a neutral third party who facilitates a negotiated solution using reasoning, persuasion, and suggestions for alternatives. Arbitrator: a third party with the authority to dictate an agreement. Conciliator: a trusted third party who provides an informal communication link between the negotiator and the opponent."
+        src: slide
+        vi: "Mediator = gợi ý, thuyết phục, KHÔNG có quyền quyết. Arbitrator = có QUYỀN ÁP ĐẶT thỏa thuận. Conciliator = cầu nối liên lạc KHÔNG chính thức."
+        ex: "Trọng tài lao động ra phán quyết hai bên phải tuân theo → arbitrator."
+        kw: [neutral, facilitates = mediator, authority to dictate = arbitrator, informal communication link = conciliator]
+  - title: "Communication"
+    pr: high
+    cards:
+      - term: Communication
+        def: "The transfer and the understanding of meaning. Interpersonal communication: between two or more people. Organizational communication: all the patterns, networks, and systems of communication within an organization."
+        src: slide
+        vi: "Phải có cả TRUYỀN và HIỂU; gửi đi mà người nhận không hiểu thì chưa phải giao tiếp."
+        ex: "Email gửi rồi nhưng khách hiểu sai yêu cầu → giao tiếp chưa thành công."
+        kw: [transfer and understanding of meaning, interpersonal, organizational]
+      - term: "Five functions of communication"
+        def: "Management, feedback, emotional sharing, persuasion, information exchange."
+        src: slide
+        vi: "Quản lý (chỉ đạo, quy định), phản hồi, chia sẻ cảm xúc, thuyết phục, trao đổi thông tin."
+        ex: "Đồng nghiệp tâm sự áp lực công việc → emotional sharing."
+        kw: [management, feedback, emotional sharing, persuasion, information exchange]
+      - term: "Modes of communication"
+        def: "Oral (meetings, video call, telephone), Written (letters, PowerPoint, e-mail, instant messaging, blogs), Nonverbal (body movements, intonation, facial expressions, physical distance)."
+        src: slide
+        vi: "Phi ngôn ngữ gồm cả ngữ điệu và khoảng cách."
+        ex: "Nói “được thôi” với giọng khó chịu → thông điệp nonverbal."
+        kw: [oral, written, nonverbal, intonation, physical distance]
+      - term: "Information (channel) richness"
+        def: "Low channel richness: formal reports, bulletins, memos, letters, prerecorded speeches, e-mail, voice mail. High: live speeches, telephone, video conferences, face-to-face conversations (richest)."
+        src: slide
+        vi: "Thông điệp phức tạp, nhạy cảm, mơ hồ → dùng kênh GIÀU (face-to-face). Thông tin thường lệ → kênh nghèo được."
+        ex: "Thông báo cắt giảm nhân sự nên gặp trực tiếp chứ không gửi memo."
+        kw: [face-to-face = richest, memos / formal reports = low, non-routine → rich channel]
+      - term: "Barriers to effective communication"
+        def: "Filtering, selective perception, information overload, emotions, language, silence, communication apprehension, lying."
+        src: slide
+        vi: "Filtering: người GỬI cố ý chỉnh thông tin cho dễ nghe (báo cáo sếp điều sếp muốn nghe). Selective perception: người NHẬN nghe/thấy theo nhu cầu, kinh nghiệm. Information overload: thông tin vượt khả năng xử lý. Communication apprehension: lo âu quá mức khi giao tiếp nói/viết."
+        ex: "Trưởng nhóm giấu bớt lỗi khi báo cáo giám đốc → filtering."
+        kw: [sender manipulates = filtering, receiver selectively sees = selective perception, exceeds processing capacity = overload, anxiety = apprehension]
+      - term: "Cultural barriers: high vs low context"
+        def: "High-context cultures rely heavily on nonverbal and subtle situational cues; low-context cultures rely essentially on words."
+        src: slide
+        vi: "High: “I just say less and you must understand more.” Low: “Listen to what I say… no implication here!”"
+        ex: "Người Đức đọc email theo đúng nghĩa đen, người Nhật đọc ẩn ý."
+        kw: [nonverbal, subtle cues, words]
+      - term: Johari window
+        def: "A psychological tool (Joseph Luft & Harry Ingham, 1955) with four areas: Open (known to self & others), Blind (not known to self, known to others), Hidden (known to self, not to others), Unknown (known to neither)."
+        src: slide
+        vi: "Feedback (người khác góp ý) thu hẹp vùng BLIND; Exposure (tự bộc lộ) thu hẹp vùng HIDDEN; shared discovery khám phá vùng UNKNOWN → mở rộng vùng OPEN."
+        ex: "Đồng nghiệp chỉ ra bạn hay ngắt lời người khác mà bạn không biết → vùng Blind giảm nhờ feedback."
+        kw: [open, blind, hidden, unknown, feedback, exposure, self-disclosure]
+    diagram:
+      type: flow
+      title: "Communication process"
+      steps:
+        - {t: Sender, d: "message to be sent → encoding"}
+        - {t: Channel, d: "formal or informal; bị NOISE gây nhiễu"}
+        - {t: Receiver, d: "message received → decoding"}
+        - {t: Feedback, d: "quay lại người gửi để kiểm tra hiểu đúng"}
+  - title: "Implications for managers"
+    pr: low
+    cards:
+      - term: Communication implications for managers
+        def: "Communication mode partly determines effectiveness; obtain feedback; written communication creates more misunderstandings than oral – use in-person meetings when possible; fit strategy to audience and message; mind barriers such as gender and culture."
+        src: slide
+        vi: "Tóm tắt các lời khuyên quản lý."
+        ex: ""
+        kw: [feedback, written → more misunderstandings, in-person meetings]
+compare:
+  - title: "Functional vs Dysfunctional conflict"
+    head: [Tiêu chí, Functional, Dysfunctional]
+    rows:
+      - [Tác động, Hỗ trợ mục tiêu & cải thiện hiệu suất, Cản trở hiệu suất]
+      - [Kết quả, "Quyết định tốt hơn, sáng tạo, tò mò", "Bất mãn, phá vỡ gắn kết, nhóm tan rã"]
+    key: "Đánh giá theo TÁC ĐỘNG lên hiệu suất nhóm, không theo mức độ to tiếng."
+  - title: "Task vs Process vs Relationship conflict"
+    head: [Loại, Bất đồng về, Ví dụ]
+    rows:
+      - [Task, Nội dung & mục tiêu công việc (WHAT), Chọn đề tài A hay B]
+      - [Process, "Cách làm (HOW): phân công, lịch, quy trình", Ai làm slide]
+      - [Relationship, Quan hệ cá nhân, Ghét tính cách nhau]
+    key: "WHAT → task; HOW / WHO DOES → process; PERSONAL → relationship."
+  - title: "Perceived vs Felt conflict"
+    head: [Tiêu chí, Perceived, Felt]
+    rows:
+      - [Bản chất, Nhận biết (awareness), Cảm xúc (emotional involvement)]
+      - [Dấu hiệu, "“Mình thấy có mâu thuẫn”", "Lo âu, căng thẳng, bực bội, thù địch"]
+    key: "Có cảm xúc tiêu cực → felt."
+  - title: "Distributive vs Integrative bargaining"
+    head: [Đặc điểm, Distributive, Integrative]
+    rows:
+      - [Goal, Get as much of the pie as possible, Expand the pie]
+      - [Motivation, Win–lose, Win–win]
+      - [Focus, Positions, Interests]
+      - [Interests, Opposed, Congruent]
+      - [Information sharing, Low, High]
+      - [Duration of relationship, Short term, Long term]
+    key: "“fixed pie / positions / one-time deal” → distributive."
+  - title: "Mediator vs Arbitrator vs Conciliator"
+    head: [Bên thứ ba, "Quyền quyết định?", Vai trò]
+    rows:
+      - [Mediator, Không, "Trung lập; lý lẽ, thuyết phục, gợi ý phương án"]
+      - [Arbitrator, CÓ – dictate, Áp đặt thỏa thuận]
+      - [Conciliator, Không, Cầu nối liên lạc không chính thức đáng tin]
+    key: "“authority” → arbitrator; “informal communication link” → conciliator."
+  - title: "Filtering vs Selective perception"
+    head: [Tiêu chí, Filtering, Selective perception]
+    rows:
+      - [Ai gây ra, NGƯỜI GỬI, NGƯỜI NHẬN]
+      - [Cách, Cố ý chỉnh thông tin cho dễ nghe, "Nghe/thấy theo nhu cầu, kinh nghiệm"]
+    key: "Sender → filtering; receiver → selective perception."
+  - title: "Accommodating vs Compromising vs Collaborating"
+    head: [Intention, Kết quả cho tôi, Kết quả cho bên kia]
+    rows:
+      - [Accommodating, Thua (nhường), Thắng]
+      - [Compromising, Thắng một phần, Thắng một phần]
+      - [Collaborating, Thắng đầy đủ, Thắng đầy đủ]
+    key: "“both give up something” → compromising; “fully satisfy all” → collaborating."
+scenarios:
+  - s: "Two departments cannot agree; they bring in a third party whose decision both must accept."
+    th: Arbitrator
+    kw: "authority to dictate"
+    why: "Có quyền áp đặt."
+    not: "Mediator chỉ gợi ý, thuyết phục."
+  - s: "A buyer and seller who will never meet again haggle over the price of a used car."
+    th: Distributive bargaining
+    kw: "fixed pie, short-term, win–lose"
+    why: "Chia nguồn lực cố định."
+    not: "Integrative cần quan hệ dài hạn, mở rộng lợi ích."
+  - s: "Team members disagree about who should do which part of the report and when."
+    th: Process conflict
+    kw: "how work gets done"
+    why: "Bất đồng về cách làm/phân công."
+    not: "Task conflict là bất đồng về nội dung, mục tiêu."
+  - s: "A manager gives in to a colleague's request to keep the relationship good, even though it hurts his own plan."
+    th: Accommodating
+    kw: "place opponent's interests above own"
+    why: "Nhường lợi ích."
+    not: "Avoiding là rút lui, không xử lý."
+  - s: "A supervisor reports only good news to the director so the director will view the project favorably."
+    th: Filtering
+    kw: "sender purposely manipulates information"
+    why: "Người gửi chỉnh thông tin."
+    not: "Selective perception do người nhận."
+  - s: "A colleague tells you that you often interrupt others in meetings, which you never noticed."
+    th: "Johari window – Blind area reduced by feedback"
+    kw: "not known to self, known to others"
+    why: "Feedback thu hẹp vùng mù."
+    not: "Hidden là điều mình biết nhưng giấu người khác."
+  - s: "A company must announce layoffs and wants to minimize misunderstanding."
+    th: Rich channel (face-to-face)
+    kw: "sensitive, non-routine message"
+    why: "Kênh giàu thông tin phù hợp thông điệp nhạy cảm."
+    not: "Memo/email là kênh nghèo."
+  - s: "Before negotiating salary, Linh notes that another firm has already offered her 15 million VND."
+    th: BATNA
+    kw: "best alternative, lowest acceptable value"
+    why: "Phương án dự phòng tốt nhất làm ngưỡng."
+    not: "Không phải anchoring (đây là ngưỡng của chính mình, không phải bị neo vào con số đối phương)."
+memorize:
+  - "Conflict = process beginning when one party perceives another has negatively affected (or is about to) something it cares about."
+  - "Functional (supports goals, improves performance) vs dysfunctional (hinders). Inverted-U with unit performance."
+  - "Types: relationship, task, process; dyadic, intragroup, intergroup."
+  - "Process: I Potential opposition (communication, structure, personal variables) → II Cognition & personalization (perceived, felt) → III Intentions → IV Behavior → V Outcomes."
+  - "Intentions: competing, collaborating, avoiding, accommodating, compromising (assertiveness × cooperativeness)."
+  - "Negotiation: distributive (fixed pie, win–lose, positions, short term) vs integrative (win–win, interests, long term). BATNA = best alternative / lowest acceptable value."
+  - "Third parties: mediator (facilitates), arbitrator (dictates), conciliator (informal link)."
+  - "Communication = transfer and understanding of meaning. 5 functions: management, feedback, emotional sharing, persuasion, information exchange."
+  - "Process: sender – encoding – channel – decoding – receiver; noise; feedback. Formal & informal channels."
+  - "Channel richness: face-to-face richest; memos, formal reports lowest."
+  - "Barriers: filtering, selective perception, information overload, emotions, language, silence, communication apprehension, lying; culture (high vs low context)."
+  - "Johari: open, blind, hidden, unknown; feedback ↓ blind, exposure ↓ hidden."
+traps:
+  - {t: "Conflict bắt đầu từ NHẬN THỨC, không cần thiệt hại đã xảy ra (“is about to”).", fix: "Đáp án yêu cầu “actual harm” là sai."}
+  - {t: "Avoiding = thấp–thấp; Accommodating = không quyết đoán nhưng HỢP TÁC cao.", fix: "Thuộc lưới 2 trục."}
+  - {t: "Mức xung đột tối ưu là VỪA PHẢI, không phải bằng 0.", fix: "Inverted-U."}
+  - {t: "Arbitrator có quyền quyết; mediator thì không.", fix: "“dictate” → arbitrator."}
+  - {t: "Integrative bargaining tập trung vào INTERESTS, distributive vào POSITIONS.", fix: "“Can you explain why this issue is so important to you?” → integrative."}
+  - {t: "Written communication tạo NHIỀU hiểu lầm hơn oral (theo slide).", fix: "Nên gặp trực tiếp khi có thể."}
+  - {t: "Filtering do người gửi; information overload do lượng thông tin.", fix: "Hỏi ai/cái gì gây ra rào cản."}
+check:
+  - "Định nghĩa Compromising trên slide (trang 12) bị cắt chữ."

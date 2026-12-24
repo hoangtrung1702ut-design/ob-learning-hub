@@ -132,26 +132,82 @@ def inventory(bank):
     return '\n'.join(L)
 
 
+THEORY_LISTS = ('items', 'kw', 'topics', 'memorize', 'links', 'head', 'check')
+
+
+def load_theory(chapter_ns):
+    """Đọc bank/theory/*.yaml (tài liệu lý thuyết), kiểm tra cấu trúc. Trả về (theory, lỗi)."""
+    import yaml
+    out, errs = {}, []
+    def leaf_str(x, path):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if k in THEORY_LISTS and isinstance(v, list):
+                    for i, it in enumerate(v):
+                        if not isinstance(it, str) and not (isinstance(it, dict) and 't' in it):
+                            errs.append(f'{path}.{k}[{i}] không phải chuỗi: {it!r}')
+                leaf_str(v, f'{path}.{k}')
+        elif isinstance(x, list):
+            for i, v in enumerate(x):
+                leaf_str(v, f'{path}[{i}]')
+    for p in sorted(glob.glob(os.path.join(BANK, 'theory', '*.yaml'))):
+        with open(p, encoding='utf-8') as f:
+            d = yaml.safe_load(f)
+        name = os.path.basename(p)
+        n = d.get('n')
+        if n not in chapter_ns:
+            errs.append(f'{name}: chương {n} không có trên web')
+            continue
+        for k in ('title', 'map', 'sections', 'compare', 'scenarios', 'memorize', 'traps'):
+            if not d.get(k):
+                errs.append(f'{name}: thiếu phần {k}')
+        leaf_str(d, name)
+        tables = [t for t in d.get('compare', [])] + [s['diagram'] for s in d.get('sections', []) if (s.get('diagram') or {}).get('type') == 'table']
+        for t in tables:
+            for r in t.get('rows', []):
+                if len(r) != len(t['head']) or not all(isinstance(c, str) for c in r):
+                    errs.append(f'{name}: bảng "{t["title"]}" có dòng sai số cột: {r}')
+        for s in d.get('sections', []):
+            dg = s.get('diagram') or {}
+            if dg.get('type') == 'matrix' and (len(dg['cells']) != len(dg['rows']) or any(len(r) != len(dg['cols']) for r in dg['cells'])):
+                errs.append(f'{name}: ma trận "{dg["title"]}" sai kích thước')
+            for c in s.get('cards', []):
+                for k in ('term', 'def', 'vi', 'kw'):
+                    if not c.get(k):
+                        errs.append(f'{name}: thẻ "{c.get("term")}" thiếu {k}')
+        for sc in d.get('scenarios', []):
+            if not all(sc.get(k) for k in ('s', 'th', 'kw', 'why', 'not')):
+                errs.append(f'{name}: tình huống thiếu trường: {sc.get("s", "")[:40]}')
+        out[str(n)] = d
+    missing = [n for n in chapter_ns if str(n) not in out]
+    errs += [f'Chương {n} chưa có tài liệu lý thuyết' for n in missing]
+    return out, errs
+
+
 def main():
     meta, refs = load('meta.json'), load('refs.json')
+    excluded = set(meta.get('excluded', []))
+    meta['chapters'] = [c for c in meta['chapters'] if c['n'] not in excluded]
     questions = []
     order = [c['n'] for c in meta['chapters']]
     for p in sorted(glob.glob(os.path.join(BANK, 'ch*.json'))):
         with open(p, encoding='utf-8') as f:
-            questions += json.load(f)
+            questions += [q for q in json.load(f) if q['ch'] not in excluded]
     questions.sort(key=lambda q: (order.index(q['ch']) if q['ch'] in order else 99, q['ty'] != 'mcq', q['id']))
     for q in questions:
         r = [k for k, topics in refs['byTopic'].items() if q['tp'] in topics]
         if r:
             q['ref'] = r
     errs = validate(questions, meta)
+    theory, terrs = load_theory(order)
+    errs += terrs
     errs += [f'Chủ đề trong refs.json không tồn tại: {t}' for ts in refs['byTopic'].values() for t in ts
-             if not any(q['tp'] == t for q in questions)]
+             if not any(q['tp'] == t for q in questions) and not t.startswith('C1:')]
     if errs:
         print('\n'.join(errs))
         sys.exit(f'{len(errs)} lỗi – chưa dựng site/bank.json')
     bank = dict(course=meta['course'], mock=meta['mock'], chapters=meta['chapters'], questions=questions,
-                refs=refs['refs'], sources=dict(course_page=refs['course_page'], books=refs['books'], notes=refs['notes']))
+                theory=theory, refs=refs['refs'], sources=dict(course_page=refs['course_page'], books=refs['books'], notes=refs['notes']))
     os.makedirs(os.path.join(ROOT, 'site'), exist_ok=True)
     with open(os.path.join(ROOT, 'site', 'bank.json'), 'w', encoding='utf-8') as f:
         json.dump(bank, f, ensure_ascii=False, separators=(',', ':'))

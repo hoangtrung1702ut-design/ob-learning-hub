@@ -1,0 +1,263 @@
+n: 7
+title: "Organizational Culture, Change and Stress"
+minutes: 20
+topics: [Organizational culture & 7 characteristics, "Schein's 3 layers", Dominant culture / subcultures / core values, Strong vs weak culture, Individual–organization fit, Creating & sustaining culture, Forces for change, Resistance & overcoming resistance, "Lewin's 3-step model", "Kotter's 8-step plan", "Stress at work: sources, consequences, performance, management"]
+map:
+  center: "Cấp độ TỔ CHỨC: văn hóa định hình hành vi → thay đổi phải vượt qua văn hóa → thay đổi & áp lực gây stress"
+  branches:
+    - name: ORGANIZATIONAL CULTURE
+      items: [Definition, "7 characteristics", "Schein: artifacts → espoused values → basic assumptions", "Dominant culture, subcultures, core values", "Strong vs weak", "Individual–organization fit", "Founders; socialization; stories, rituals, symbols, language"]
+    - name: CHANGE
+      items: [Definition, "6 forces for change", "Resistance to change", "8 tactics to overcome resistance", "Lewin: unfreeze – move – refreeze", "Kotter's 8 steps"]
+    - name: STRESS
+      items: [Definition, "Sources: environmental, organizational, personal", "Moderators: individual differences, cultural differences", "Consequences: physiological, psychological, behavioral", "Inverted-U with performance", "Managing: individual vs organizational approaches"]
+links:
+  - "Văn hóa mạnh giúp ổn định hành vi nhưng có thể trở thành rào cản khi tổ chức cần THAY ĐỔI."
+  - "Lewin's refreezing / Kotter's step 8 = gắn thay đổi vào văn hóa."
+  - "Thay đổi và bất định (economic, technological) là nguồn gây stress."
+sections:
+  - title: "Organizational culture"
+    pr: high
+    cards:
+      - term: Organizational culture
+        def: "A system of shared meaning held by members that distinguishes the organization from other organizations."
+        src: slide
+        vi: "Ý nghĩa CHUNG mà các thành viên cùng hiểu, làm tổ chức này KHÁC tổ chức khác."
+        ex: "Google nổi tiếng văn hóa sáng tạo, thoải mái; ngân hàng truyền thống thì quy củ."
+        kw: [system of shared meaning, distinguishes the organization]
+      - term: "Seven primary characteristics of culture"
+        def: "Innovation and risk taking; Attention to detail; Outcome orientation; People orientation; Team orientation; Aggressiveness; Stability."
+        src: slide
+        vi: "Dùng để mô tả văn hóa. Ví dụ slide: Organization A (ghi chép mọi quyết định, né rủi ro, “if it ain't broke, don't fix it”, nhiều quy tắc, quan tâm năng suất bất kể tinh thần, làm việc cá nhân) vs Organization B (khuyến khích rủi ro, thất bại là bài học, ít quy tắc, tin nhân viên, làm việc theo đội)."
+        ex: "Công ty khen thưởng người dám thử ý tưởng mới dù thất bại → innovation & risk taking cao."
+        kw: [innovation and risk taking, attention to detail, outcome, people, team, aggressiveness, stability]
+      - term: "Dominant culture, Subcultures, Core values"
+        def: "Dominant culture: expresses the core values shared by a majority of members. Subcultures: mini-cultures within an organization, typically defined by department designations and geographical separation. Core values: the primary or dominant values accepted throughout the organization."
+        src: slide
+        vi: "Tổ chức không nhất thiết có văn hóa đồng nhất: cả công ty chung core values, nhưng phòng R&D có thể “thoáng” hơn phòng kế toán."
+        ex: "Chi nhánh Hà Nội và TP.HCM cùng công ty nhưng có lối làm việc khác nhau → subcultures."
+        kw: [majority, core values, mini-cultures, department, geographical separation]
+      - term: "Strong culture"
+        def: "A culture in which the core values are intensely held and widely shared."
+        src: slide
+        vi: "Strong culture: ảnh hưởng LỚN tới hành vi thành viên; turnover THẤP; giảm nhu cầu formalization (quy định chính thức) để làm việc hiệu quả. Nhược điểm (lý thuyết chuẩn): cản trở thay đổi, đa dạng và sáp nhập."
+        ex: "Nhân viên tự giác giữ chuẩn phục vụ mà không cần sổ tay quy định."
+        kw: [intensely held, widely shared, lower turnover, reduce need for formalization]
+      - term: Individual–organization fit
+        def: "Whether the applicant's or employee's attitudes and behavior are compatible with the culture; it strongly influences who gets a job offer, a favorable performance review, or a promotion."
+        src: slide
+        vi: "Mức PHÙ HỢP giữa con người và văn hóa → ảnh hưởng tuyển dụng, đánh giá, thăng chức."
+        ex: "Ứng viên giỏi nhưng thích làm một mình bị loại khỏi công ty đề cao teamwork."
+        kw: [compatible with the culture, job offer, performance review, promotion]
+      - term: "Creating & sustaining culture"
+        def: "The ultimate source of culture is its founders (then top managers). Socialization: a process that adapts employees to the organization's culture. Culture is transmitted through stories, rituals, symbols, language."
+        src: slide
+        vi: "Socialization giúp giảm “sốc” khi công việc mới khác kỳ vọng."
+        ex: "Buổi họp mừng sinh nhật công ty mỗi năm → ritual; câu chuyện nhà sáng lập khởi nghiệp trong gara → story."
+        kw: [founders, socialization, stories, rituals, symbols, language]
+    diagram:
+      type: layers
+      title: "Schein (1980): 3 layers of organizational culture"
+      levels:
+        - {t: Artifacts, d: "things you can see and touch – logo, trang phục, văn phòng, nghi thức (dễ thấy nhất)"}
+        - {t: Espoused values, d: "what is understood to be valued – giá trị tuyên bố: teamwork, quality, integrity, mission"}
+        - {t: Basic assumptions, d: "underlying core beliefs – niềm tin ngầm định, khó thấy, khó thay đổi nhất"}
+  - title: "Organizational change & forces for change"
+    pr: high
+    cards:
+      - term: Change
+        def: "Making things different; the transition from one relatively stable state to another."
+        src: slide
+        vi: "“Change or die!”"
+        ex: "Kodak chậm chuyển sang máy ảnh số và tụt hậu (ví dụ trong slide)."
+        kw: [making things different, transition from one stable state to another]
+      - term: Six forces for change
+        def: "Nature of the workforce; Technology; Economic shocks; Competition; Social trends; World politics."
+        src: slide
+        vi: "Workforce: đa văn hóa, thay đổi nhân khẩu, nhập cư, outsourcing. Technology: máy tính nhanh, rẻ, di động; mạng xã hội. Economic shocks: thị trường nhà đất, khủng hoảng tài chính, suy thoái. Competition: đối thủ toàn cầu, sáp nhập. Social trends: ý thức môi trường, thái độ cởi mở với LGBT, đa nhiệm & kết nối. World politics: quan hệ quốc gia, hiệp định, chiến tranh, thay lãnh đạo quốc gia."
+        ex: "Hiệp định thương mại mới buộc doanh nghiệp đổi chuỗi cung ứng → world politics."
+        kw: [workforce, technology, economic shocks, competition, social trends, world politics]
+  - title: "Resistance to change"
+    pr: high
+    cards:
+      - term: Resistance to change
+        def: "Any employee behaviors designed to discredit, delay, or prevent the implementation of change."
+        src: slide
+        vi: "Hành vi làm mất uy tín, trì hoãn, ngăn cản thay đổi."
+        ex: "Nhân viên cố tình nhập liệu chậm trên phần mềm mới để chứng minh nó tệ."
+        kw: [discredit, delay, prevent, implementation of change]
+      - term: "Tactics for overcoming resistance (8)"
+        def: "Communication; Participation; Building support and commitment; Developing positive relationships; Implementing changes fairly; Manipulation and cooptation; Selecting people who accept change; Coercion."
+        src: slide
+        vi: "Từ “mềm” đến “cứng”: giải thích lý do (communication), cho tham gia (participation), hỗ trợ/đào tạo (support), xây quan hệ tin cậy, thực hiện công bằng, thao túng/lôi kéo người chủ chốt (manipulation & cooptation), tuyển người sẵn sàng thay đổi, ép buộc (coercion)."
+        ex: "Mời trưởng nhóm phản đối mạnh nhất vào ban dự án để “mua” sự ủng hộ → cooptation."
+        kw: [communication, participation, support, positive relationships, fairly, manipulation and cooptation, selecting, coercion]
+        flag: "Slide gộp “Manipulation and Cooptation” và không giải nghĩa; phân biệt theo Robbins & Judge: manipulation = bóp méo thông tin; cooptation = lôi kéo người phản đối vào vai trò trong quyết định."
+  - title: "Change models"
+    pr: high
+    diagram:
+      type: flow
+      title: "Lewin's three-step change model"
+      steps:
+        - {t: "1. Unfreezing", d: "xác định cần thay đổi gì; bảo đảm lãnh đạo ủng hộ; tạo nhu cầu thay đổi; hiểu & xử lý lo ngại"}
+        - {t: "2. Movement (change)", d: "truyền thông thường xuyên; dập tin đồn; trao quyền hành động; cho mọi người tham gia"}
+        - {t: "3. Refreezing", d: "neo thay đổi vào văn hóa; duy trì; hỗ trợ & đào tạo; ăn mừng thành công"}
+    cards:
+      - term: "Kotter's eight-step plan"
+        def: "1 Establish a sense of urgency; 2 Form a coalition with enough power; 3 Create a new vision and strategies; 4 Communicate the vision; 5 Empower others to act (remove barriers, encourage risk taking); 6 Plan, create and reward short-term wins; 7 Consolidate improvements, reassess, adjust; 8 Reinforce the changes by linking new behaviors to organizational success."
+        src: slide
+        vi: "Mở rộng Lewin: bước 1–4 ≈ unfreezing; 5–7 ≈ movement; 8 ≈ refreezing."
+        ex: "CEO công bố thị phần giảm 20% để mọi người thấy phải thay đổi ngay → step 1 (urgency)."
+        kw: [sense of urgency, coalition, vision, communicate, empower, short-term wins, consolidate, reinforce]
+        flag: "Việc ghép Kotter với 3 bước Lewin là cách đối chiếu theo Robbins & Judge, slide không ghi."
+  - title: "Stress at work"
+    pr: high
+    cards:
+      - term: Stress
+        def: "An unpleasant psychological process that occurs in response to environmental pressures."
+        src: slide
+        vi: "Quá trình tâm lý KHÓ CHỊU khi đối mặt áp lực môi trường."
+        ex: "Deadline dồn dập trong tuần thi."
+        kw: [unpleasant psychological process, environmental pressures]
+      - term: "Potential sources of stress"
+        def: "Environmental factors (economic uncertainty, political uncertainty, technological change); Organizational factors (task demands, role demands, interpersonal demands); Personal factors (family problems, economic problems)."
+        src: slide
+        vi: "Nguồn gây stress → được ĐIỀU TIẾT bởi individual differences (perception, job experience, social support, personality traits) và cultural differences → experienced stress."
+        ex: "Vai trò không rõ ràng ở công ty (role demands) → organizational factor."
+        kw: [environmental, organizational = task / role / interpersonal demands, personal = family / economic problems]
+      - term: "Consequences of stress"
+        def: "Physiological symptoms (immediate effects, illness, chronic health conditions); Psychological symptoms (anxiety, lower emotional well-being, lower job satisfaction); Behavioral symptoms (lower job performance, higher absenteeism, higher turnover)."
+        src: slide
+        vi: "Ba nhóm triệu chứng: cơ thể – tâm lý – hành vi."
+        ex: "Nghỉ làm nhiều hơn, xin nghỉ việc → behavioral."
+        kw: [physiological, psychological = anxiety / lower satisfaction, behavioral = performance / absenteeism / turnover]
+      - term: Stress and job performance
+        def: "Inverted-U: low stress → low performance; moderate stress → highest performance; high stress → performance drops."
+        src: slide
+        vi: "Một chút áp lực giúp tập trung; quá nhiều thì sụp."
+        ex: "Có deadline vừa phải giúp bạn làm nhanh hơn; dồn 5 deadline một ngày thì hỏng."
+        kw: [inverted-U, moderate stress, highest performance]
+      - term: "Managing stress"
+        def: "Individual approaches: time-management techniques, physical exercise, relaxation techniques, social support networks. Organizational approaches: selection, placement and training; goal-setting; redesigning jobs; employee involvement; organizational communication; employee sabbaticals."
+        src: slide
+        vi: "Cá nhân tự làm vs tổ chức làm. Sabbatical = kỳ nghỉ dài khỏi công việc."
+        ex: "Công ty cho nghỉ phép 3 tháng sau 5 năm làm việc → sabbatical (organizational)."
+        kw: [time management, exercise, relaxation, social support = individual, selection, goal-setting, job redesign, involvement, communication, sabbaticals = organizational]
+    diagram:
+      type: flow
+      title: "Stress model (slide p.43)"
+      steps:
+        - {t: Potential sources, d: "environmental, organizational, personal"}
+        - {t: Moderators, d: "individual differences (perception, job experience, social support, personality); cultural differences"}
+        - {t: Experienced stress, d: ""}
+        - {t: Consequences, d: "physiological, psychological, behavioral"}
+compare:
+  - title: "Strong vs Weak culture"
+    head: [Tiêu chí, Strong culture, Weak culture]
+    rows:
+      - [Core values, Intensely held & widely shared, "Ít người chia sẻ, mức độ yếu"]
+      - [Ảnh hưởng hành vi, Rất lớn, Yếu]
+      - [Turnover, Thấp, Cao hơn]
+      - [Formalization, Ít cần quy định chính thức, Cần nhiều quy định hơn]
+      - [Nhược điểm (chuẩn), "Khó thay đổi, khó đa dạng, khó sáp nhập", "Thiếu định hướng chung"]
+    key: "“intensely held AND widely shared” – cần cả hai."
+  - title: "Dominant culture vs Subculture"
+    head: [Tiêu chí, Dominant culture, Subculture]
+    rows:
+      - [Phạm vi, Đa số thành viên, Phòng ban / vùng địa lý]
+      - [Nội dung, Core values chung, Core values + giá trị riêng của nhóm]
+    key: "“department / geographical separation” → subculture."
+  - title: "Schein: 3 layers"
+    head: [Layer, "Thấy được?", Ví dụ]
+    rows:
+      - [Artifacts, "Có – nhìn, chạm", "Logo, đồng phục, văn phòng mở"]
+      - [Espoused values, Được tuyên bố, "Mission, giá trị “teamwork, quality”"]
+      - [Basic assumptions, Ngầm định, Niềm tin sâu xa không ai nói ra]
+    key: "Mission statement = espoused value, không phải artifact (dù được in ra)."
+  - title: "Lewin vs Kotter"
+    head: [Tiêu chí, Lewin, Kotter]
+    rows:
+      - [Số bước, "3: unfreeze – move – refreeze", "8 bước chi tiết"]
+      - [Điểm bắt đầu, Unfreezing (tạo nhu cầu thay đổi), Sense of urgency]
+      - [Điểm kết thúc, Refreezing (neo vào văn hóa), Reinforce changes]
+    key: "“short-term wins”, “coalition” → Kotter."
+  - title: "Sources vs Moderators vs Consequences of stress"
+    head: [Nhóm, Gồm]
+    rows:
+      - [Sources, "Environmental (economic, political, technological); Organizational (task, role, interpersonal demands); Personal (family, economic problems)"]
+      - [Moderators, "Individual differences (perception, job experience, social support, personality); cultural differences"]
+      - [Consequences, "Physiological; psychological (anxiety, lower satisfaction); behavioral (performance, absenteeism, turnover)"]
+    key: "Social support là MODERATOR (individual difference), không phải nguồn stress."
+  - title: "Individual vs Organizational stress management"
+    head: [Individual, Organizational]
+    rows:
+      - [Time management, "Selection, placement & training"]
+      - [Physical exercise, Goal-setting]
+      - [Relaxation, Redesigning jobs]
+      - [Social support networks, "Employee involvement; organizational communication; sabbaticals"]
+    key: "Ai thực hiện? Cá nhân hay công ty."
+scenarios:
+  - s: "New hires attend an orientation program, hear stories about the founder and learn company slogans."
+    th: Socialization (stories, language)
+    kw: "adapt employees to culture"
+    why: "Giúp nhân viên mới hòa nhập văn hóa."
+    not: "Individual–organization fit nói về mức phù hợp khi tuyển/đánh giá."
+  - s: "Core values are shared by almost every employee and strongly guide behavior, so few written rules are needed."
+    th: Strong culture
+    kw: "intensely held, widely shared, less formalization"
+    why: "Đúng 3 đặc điểm slide."
+    not: "Dominant culture chỉ nói đa số chia sẻ, không nói mức ảnh hưởng."
+  - s: "Employees deliberately slow down using the new system to show it doesn't work."
+    th: Resistance to change
+    kw: "discredit, delay"
+    why: "Hành vi nhằm cản trở thay đổi."
+    not: "Neglect (Chapter 4) là phản ứng với bất mãn công việc nói chung."
+  - s: "Management invites the loudest critic of the change to join the steering committee."
+    th: Cooptation
+    kw: "give resisters a role in the decision"
+    why: "Lôi kéo người phản đối."
+    not: "Participation là cho nhiều người cùng tham gia một cách chân thành."
+  - s: "After the merger, the company celebrates successes and builds the new processes into training and culture."
+    th: "Lewin – Refreezing (Kotter step 8)"
+    kw: "anchor the changes into the culture"
+    why: "Ổn định thay đổi."
+    not: "Movement là giai đoạn đang triển khai."
+  - s: "A CEO shows data that market share fell 20% to convince everyone change is needed now."
+    th: "Kotter step 1 – sense of urgency (≈ Lewin unfreezing)"
+    kw: "compelling reason for change"
+    why: "Tạo cảm giác cấp bách."
+    not: "Communicate the vision (step 4) là sau khi đã có tầm nhìn."
+  - s: "An employee's frequent absences and decision to quit are linked to high stress."
+    th: Behavioral consequences of stress
+    kw: "absenteeism, turnover"
+    why: "Nhóm triệu chứng hành vi."
+    not: "Psychological = anxiety, lower satisfaction."
+  - s: "The company gives long-serving staff a three-month paid leave."
+    th: "Employee sabbatical (organizational approach)"
+    kw: "extended period away from work"
+    why: "Cách tổ chức quản lý stress."
+    not: "Không phải relaxation technique của cá nhân."
+memorize:
+  - "Organizational culture = system of shared meaning that distinguishes the organization."
+  - "7 characteristics: innovation & risk taking, attention to detail, outcome, people, team, aggressiveness, stability."
+  - "Schein: artifacts (see & touch) → espoused values → basic assumptions."
+  - "Dominant culture (majority's core values), subcultures (departments, geography), core values."
+  - "Strong culture = core values intensely held & widely shared → great influence, lower turnover, less formalization."
+  - "Individual–organization fit → job offer, review, promotion. Founders = ultimate source. Socialization. Stories, rituals, symbols, language."
+  - "Change = transition from one relatively stable state to another. 6 forces: workforce, technology, economic shocks, competition, social trends, world politics."
+  - "Resistance = behaviors to discredit, delay or prevent change. 8 tactics: communication, participation, building support, positive relationships, implementing fairly, manipulation & cooptation, selecting people who accept change, coercion."
+  - "Lewin: unfreezing → movement → refreezing."
+  - "Kotter: urgency, coalition, vision, communicate, empower, short-term wins, consolidate, reinforce."
+  - "Stress = unpleasant psychological process in response to environmental pressures."
+  - "Sources: environmental, organizational (task/role/interpersonal), personal. Moderators: individual & cultural differences. Consequences: physiological, psychological, behavioral. Inverted-U with performance."
+  - "Managing stress: individual (time mgmt, exercise, relaxation, social support) vs organizational (selection, goals, job redesign, involvement, communication, sabbaticals)."
+traps:
+  - {t: "Mission / values statement thuộc ESPOUSED VALUES, không phải artifacts.", fix: "Artifacts = thứ nhìn, chạm được."}
+  - {t: "Strong culture làm GIẢM nhu cầu formalization.", fix: "Đáp án “requires more rules” là sai."}
+  - {t: "Social support là biến điều tiết (individual differences), không phải nguồn stress.", fix: "Thuộc sơ đồ: sources → moderators → consequences."}
+  - {t: "Stress không phải lúc nào cũng xấu cho hiệu suất: mức vừa phải là tốt nhất (inverted-U).", fix: "Chọn “moderate”."}
+  - {t: "Kotter bước 1 là sense of urgency, không phải “create a vision”.", fix: "Thứ tự: urgency → coalition → vision."}
+  - {t: "Subculture không có nghĩa là văn hóa yếu; nó vẫn giữ core values.", fix: "Subculture = mini-culture theo phòng ban/địa lý."}
+check:
+  - "Slide “Pros and cons of strong/weak culture” (trang 17) chỉ có tiêu đề; nhược điểm của strong culture lấy theo lý thuyết chuẩn."
+  - "Slide gộp “Manipulation and Cooptation”."

@@ -6,7 +6,6 @@ File này do `build.py` sinh ra, không sửa tay.
 
 | Chapter | Tên | MCQ | Tự luận | Easy | Medium | Hard | Giảng viên | Biên soạn mới | Có đối chiếu ngoài |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | Introduction to OB | 40 | 3 | 13 | 15 | 12 | 0 | 43 | 0 |
 | 2 | Personality, Perception, Learning Style | 40 | 3 | 10 | 17 | 13 | 0 | 43 | 13 |
 | 3 | Values, Attitudes, Emotions | 40 | 3 | 11 | 21 | 8 | 0 | 43 | 0 |
 | 4 | Job Satisfaction & Motivation | 40 | 3 | 7 | 20 | 13 | 5 | 38 | 9 |
@@ -14,20 +13,9 @@ File này do `build.py` sinh ra, không sửa tay.
 | 6.1 | Leadership | 40 | 3 | 7 | 22 | 11 | 3 | 40 | 15 |
 | 6.2 | Conflict, Negotiation, Communication | 40 | 3 | 11 | 20 | 9 | 4 | 39 | 7 |
 | 7 | Culture, Change & Stress | 40 | 3 | 13 | 16 | 11 | 1 | 42 | 7 |
-| **Tổng** | | 320 | 24 | 82 | 148 | 90 | 20 | 324 | 70 |
+| **Tổng** | | 280 | 21 | 69 | 133 | 78 | 20 | 281 | 70 |
 
 ## Bản đồ nội dung
-
-### Chapter 1. Introduction to Organizational Behavior
-
-- **Chủ đề chính:** Organization, management and behavior; Goals and levels of OB; Contributing disciplines; Basic OB model; Challenges in today’s workplace
-- **Định nghĩa:** Organization; Organizational Behavior; OCB / productivity / turnover
-- **Lý thuyết / mô hình:** Basic OB model (inputs → processes → outcomes)
-- **Phân loại:** Three levels: individual, group, organization; Goals: describe, understand, predict, control
-- **Cặp dễ nhầm:** Intuition vs systematic study; Inputs vs processes vs outcomes; Contributing disciplines and their level of analysis
-- **Trọng tâm có thể thi:** OB model variables; Disciplines; Levels of analysis
-- **Câu ôn của giảng viên:** không có
-- **Cần làm rõ:** không
 
 ### Chapter 2. Personality, Perception and Learning Style
 
@@ -110,15 +98,6 @@ File này do `build.py` sinh ra, không sửa tay.
 
 | Chapter | Chủ đề | Easy | Medium | Hard | Tổng |
 |---|---|---|---|---|---|
-| 1 | Organization, management, behavior | 3 | 1 | 0 | 4 |
-| 1 | OB definition and core topics | 1 | 2 | 1 | 4 |
-| 1 | Goals of OB | 1 | 1 | 1 | 3 |
-| 1 | Three levels of analysis | 1 | 1 | 1 | 3 |
-| 1 | Intuition vs systematic study | 1 | 2 | 1 | 4 |
-| 1 | Contributing disciplines | 2 | 4 | 1 | 7 |
-| 1 | Today's workplace | 2 | 2 | 3 | 7 |
-| 1 | Limitations of OB | 1 | 0 | 2 | 3 |
-| 1 | Basic OB model | 1 | 4 | 3 | 8 |
 | 2 | Personality and determinants | 2 | 1 | 0 | 3 |
 | 2 | Situation strength | 2 | 1 | 1 | 4 |
 | 2 | MBTI | 1 | 1 | 2 | 4 |
